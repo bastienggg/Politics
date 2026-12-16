@@ -55,7 +55,7 @@ export function DuplicateSeller({ rows }: { rows: Row[] }) {
               <div className="flex min-w-0 flex-1 flex-col">
                 <span className="truncate text-libelle-l text-encre-900">{card.name}</span>
                 <span className="text-corps-s text-encre-600">
-                  {extra} en double · {price} l’unité
+                  {extra} en double · {price} jetons l’unité
                 </span>
               </div>
               <div className="flex items-center gap-1">

@@ -30,7 +30,7 @@ export function filtersToQuery(f: Filters) {
 
 const chip = (active: boolean) =>
   cn(
-    "inline-flex h-10 items-center rounded-full px-4 text-libelle-m transition",
+    "inline-flex h-10 shrink-0 items-center rounded-full px-4 text-libelle-m transition",
     active ? "bg-encre-900 text-white" : "border-[1.5px] border-bordure bg-white text-encre-900",
   );
 
@@ -41,7 +41,7 @@ export function CollectionFilters({ filters }: { filters: Filters }) {
 
   return (
     <>
-      <div className="flex gap-2 overflow-x-auto">
+      <div className="-mx-6 flex gap-2 overflow-x-auto px-6 [scrollbar-width:none]">
         <button type="button" onClick={() => setOpen(true)} aria-label="Filtres" className={cn(chip(active > 0), "relative w-10 justify-center px-0")}>
           <SlidersHorizontal className="size-5" />
           {active > 0 && (

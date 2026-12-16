@@ -10,5 +10,6 @@ export const getPlayer = cache(async () => {
     where: { id: user.id },
     select: { tokens: true, loginStreak: true, username: true, emblem: true },
   });
-  return { ...user, ...fresh };
+  const unread = await db.notification.count({ where: { userId: user.id, readAt: null } });
+  return { ...user, ...fresh, unread };
 });

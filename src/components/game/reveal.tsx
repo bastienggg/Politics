@@ -81,9 +81,11 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
             {step === total - 1 ? "Voir le résumé" : "Carte suivante"}
           </button>
         )}
-        <button type="button" onClick={() => setStep(total)} className="py-2 text-libelle-l text-white">
-          Tout révéler
-        </button>
+        {step < total - 1 && (
+          <button type="button" onClick={() => setStep(total)} className="py-2 text-libelle-l text-white">
+            Tout révéler
+          </button>
+        )}
       </div>
     </main>
   );
@@ -109,7 +111,7 @@ function Recap({ cards, stock }: { cards: Drawn[]; stock: number }) {
             {fresh} nouvelle{fresh > 1 ? "s" : ""} carte{fresh > 1 ? "s" : ""}, {doubles} doublon{doubles > 1 ? "s" : ""}
           </p>
         </div>
-        <ul className="grid grid-cols-3 justify-items-center gap-x-2.5 gap-y-4">
+        <ul className="-mx-2 grid grid-cols-3 justify-items-center gap-x-2 gap-y-4">
           {cards.map(({ card, isNew }, i) => (
             <li key={i} className="flex flex-col items-center gap-1.5">
               <Link href={`/collection/${card.slug}`}>
@@ -146,7 +148,7 @@ function Recap({ cards, stock }: { cards: Drawn[]; stock: number }) {
         {stock > 0 && (
           <Link href="/boosters/ouverture" className={cn(button.base, button.kraft, button.l)}>
             <Mail className="size-[22px]" />
-            Ouvrir le booster suivant
+            Ouvrir le booster suivant ({stock} en stock)
           </Link>
         )}
         <Link href="/collection" className={cn("py-2 text-libelle-l text-white", stock === 0 && cn(button.base, button.kraft, button.l, "text-encre-900"))}>
