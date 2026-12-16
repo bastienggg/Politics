@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* ─────────────────────────────────────────────────────────────
+   Politics : tokens repris des variables du Figma
+   (encre, tampon, kraft, fond, bords politiques, raretés)
+   ───────────────────────────────────────────────────────────── */
+
+@theme {
+  /* Encre (texte) */
+  --color-encre-900: #1e1238;
+  --color-encre-600: #5a4e77;
+  --color-encre-400: #7d7396;
+
+  /* Tampon (violet de marque) */
+  --color-tampon-100: #e0d6fa;
+  --color-tampon-500: #5b34c4;
+  --color-tampon-700: #41219a;
+
+  /* Kraft (enveloppes des boosters) */
+  --color-kraft-500: #d9a866;
+  --color-kraft-700: #8f6130;
+
+  /* Fonds et bordures */
+  --color-papier: #ece9f4;
+  --color-creux: #ddd8ea;
+  --color-bordure: #d2cbe2;
+
+  /* États */
+  --color-erreur: #b3261e;
+  --color-erreur-fond: #fadcd9;
+
+  /* Bords politiques */
+  --color-bord-extreme-gauche: #8e1a33;
+  --color-bord-gauche: #dd3f68;
+  --color-bord-ecologie: #2b8f55;
+  --color-bord-centre: #e39a12;
+  --color-bord-droite: #2c78d4;
+  --color-bord-extreme-droite: #22336b;
+  --color-bord-hors-clivage: #75698a;
+
+  /* Raretés */
+  --color-rarete-commune: #b9b1cc;
+  --color-rarete-rare: #4fb3bf;
+  --color-rarete-epique: #8a4fe0;
+  --color-rarete-legendaire: #e8b53a;
+
+  /* Rayons */
+  --radius-carte: 14px;
+  --radius-panneau: 20px;
+
+  /* Styles de texte du Figma : Titre, Libellé, Corps (Gabarito) et Affiche (Barlow Condensed) */
+  --text-titre-l: 28px;
+  --text-titre-l--line-height: 1.12;
+  --text-titre-l--letter-spacing: -0.5px;
+  --text-titre-l--font-weight: 800;
+  --text-titre-s: 18px;
+  --text-titre-s--line-height: 1.25;
+  --text-titre-s--font-weight: 700;
+  --text-libelle-l: 17px;
+  --text-libelle-l--line-height: 1.2;
+  --text-libelle-l--font-weight: 700;
+  --text-libelle-m: 15px;
+  --text-libelle-m--line-height: 1.25;
+  --text-libelle-m--font-weight: 600;
+  --text-libelle-s: 13px;
+  --text-libelle-s--line-height: 1.25;
+  --text-libelle-s--font-weight: 600;
+  --text-libelle-xs: 11px;
+  --text-libelle-xs--line-height: 1.25;
+  --text-libelle-xs--font-weight: 600;
+  --text-corps-l: 17px;
+  --text-corps-l--line-height: 1.45;
+  --text-corps-m: 15px;
+  --text-corps-m--line-height: 1.45;
+  --text-corps-s: 13px;
+  --text-corps-s--line-height: 1.4;
+  --text-affiche-xl: 56px;
+  --text-affiche-xl--line-height: 0.92;
+  --text-affiche-xl--letter-spacing: -1px;
+  --text-affiche-xl--font-weight: 800;
+  --text-affiche-l: 40px;
+  --text-affiche-l--line-height: 0.95;
+  --text-affiche-l--letter-spacing: -0.5px;
+  --text-affiche-l--font-weight: 800;
+  --text-affiche-s: 20px;
+  --text-affiche-s--line-height: 1.05;
+  --text-affiche-s--font-weight: 700;
+  --text-affiche-xs: 16px;
+  --text-affiche-xs--line-height: 1.05;
+  --text-affiche-xs--font-weight: 700;
+}
+
+/* Correspondance avec les variables de shadcn/ui */
+@theme inline {
+  --font-sans: var(--font-gabarito);
+  --font-heading: var(--font-gabarito);
+  --font-affiche: var(--font-barlow-condensed);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #ece9f4; /* fond/papier */
+  --foreground: #1e1238; /* encre/900 */
+  --card: #ffffff;
+  --card-foreground: #1e1238;
+  --popover: #ffffff;
+  --popover-foreground: #1e1238;
+  --primary: #5b34c4; /* tampon/500 */
+  --primary-foreground: #ffffff;
+  --secondary: #ffffff;
+  --secondary-foreground: #1e1238;
+  --muted: #ddd8ea; /* fond/creux */
+  --muted-foreground: #5a4e77; /* encre/600 */
+  --accent: #e0d6fa; /* tampon/100 */
+  --accent-foreground: #41219a;
+  --destructive: #b3261e;
+  --border: #d2cbe2; /* bordure/fine */
+  --input: #d2cbe2;
+  --ring: #5b34c4;
+  --radius: 14px; /* rayon/14 */
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-foreground font-sans text-corps-m;
+  }
+}

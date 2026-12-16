@@ -1,0 +1,379 @@
+// Politics : jeu de cartes à collectionner de personnalités politiques françaises.
+// Schéma Prisma 7 (client généré dans src/generated/prisma, driver adapter pg).
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ─────────────────────────────────────────────────────────────
+// Énumérations du jeu
+// ─────────────────────────────────────────────────────────────
+
+/// Bord politique : les 7 groupes de l'hémicycle.
+enum PoliticalSide {
+  EXTREME_GAUCHE
+  GAUCHE
+  ECOLOGIE
+  CENTRE
+  DROITE
+  EXTREME_DROITE
+  HORS_CLIVAGE
+}
+
+/// Rareté : probabilités 60 / 28 / 10 / 2 % (voir src/lib/game/config.ts).
+enum Rarity {
+  COMMUNE
+  RARE
+  EPIQUE
+  LEGENDAIRE
+}
+
+enum Era {
+  REVOLUTION
+  TROISIEME_REPUBLIQUE
+  QUATRIEME_REPUBLIQUE
+  CINQUIEME_REPUBLIQUE
+}
+
+enum BoosterSource {
+  TIMER
+  WELCOME
+  MISSION
+}
+
+enum ListingStatus {
+  ACTIVE
+  SOLD
+  EXPIRED
+  CANCELLED
+}
+
+enum TokenTransactionType {
+  WELCOME
+  DAILY_LOGIN
+  QUICK_SELL
+  MARKET_SALE
+  MARKET_PURCHASE
+  MISSION_REWARD
+  ADMIN
+}
+
+enum MissionKind {
+  DAILY
+  GOAL
+}
+
+enum NotificationType {
+  BOOSTER_READY
+  LISTING_SOLD
+  LISTING_EXPIRING
+  LISTING_EXPIRED
+  WISHLIST_LISTED
+  MISSION_COMPLETED
+  SYSTEM
+}
+
+// ─────────────────────────────────────────────────────────────
+// Comptes (modèles requis par Better Auth + champs du jeu)
+// ─────────────────────────────────────────────────────────────
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  /// Pseudo public (écran « Pseudo et avatar »). Null tant que l'onboarding n'est pas fini.
+  username         String?   @unique
+  /// Identifiant de l'emblème choisi.
+  emblem           String?
+  /// Solde de jetons (cache du grand livre TokenTransaction, mis à jour dans la même transaction).
+  tokens           Int       @default(0)
+  termsAcceptedAt  DateTime?
+  ageConfirmedAt   DateTime?
+  onboardedAt      DateTime?
+
+  /// Dernière attribution de booster par le minuteur (un toutes les 3 h).
+  lastBoosterGrantAt DateTime?
+  /// Série de connexion quotidienne (J1 à J7).
+  loginStreak        Int       @default(0)
+  lastDailyRewardAt  DateTime?
+
+  notifyBoosterReady Boolean @default(true)
+  notifySales        Boolean @default(true)
+
+  sessions          Session[]
+  accounts          Account[]
+  cards             UserCard[]
+  boosters          Booster[]
+  transactions      TokenTransaction[]
+  listings          Listing[]          @relation("ListingSeller")
+  purchases         Listing[]          @relation("ListingBuyer")
+  missions          UserMission[]
+  notifications     Notification[]
+  showcase          ShowcaseSlot[]
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ─────────────────────────────────────────────────────────────
+// Catalogue des cartes
+// ─────────────────────────────────────────────────────────────
+
+model Personality {
+  id           String        @id @default(cuid())
+  slug         String        @unique
+  /// Nom affiché sur la carte (« Simone Veil »).
+  name         String
+  /// Nom court pour les listes (« Veil »).
+  shortName    String
+  side         PoliticalSide
+  rarity       Rarity
+  era          Era
+  /// Parti ou famille politique affichée (« UDF »).
+  party        String?
+  /// Phrase d'accroche de la fiche.
+  tagline      String?
+  /// Résumé biographique rédigé d'après Wikipédia.
+  biography    String?
+  birthYear    Int?
+  deathYear    Int?
+  /// Ordre dans le bord politique, pour placer le siège dans l'hémicycle.
+  seatOrder    Int           @default(0)
+
+  wikidataId   String?       @unique
+  wikipediaUrl String?
+  imageUrl     String?
+  imageCredit  String?
+  imageLicense String?
+
+  createdAt    DateTime      @default(now())
+  updatedAt    DateTime      @updatedAt
+
+  career       CareerStep[]
+  owners       UserCard[]
+  boosterCards BoosterCard[]
+  listings     Listing[]
+  showcase     ShowcaseSlot[]
+
+  @@index([side])
+  @@index([rarity])
+  @@index([era])
+}
+
+/// Étape du parcours (« 1974–1979 · Ministre de la Santé »).
+model CareerStep {
+  id            String      @id @default(cuid())
+  personalityId String
+  personality   Personality @relation(fields: [personalityId], references: [id], onDelete: Cascade)
+  period        String
+  title         String
+  position      Int
+
+  @@index([personalityId, position])
+}
+
+// ─────────────────────────────────────────────────────────────
+// Collection et boosters
+// ─────────────────────────────────────────────────────────────
+
+/// Exemplaires possédés d'une personnalité. Les exemplaires mis en vente
+/// sont retirés de `quantity` (séquestre) et rendus si l'annonce expire.
+model UserCard {
+  id              String      @id @default(cuid())
+  userId          String
+  user            User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  personalityId   String
+  personality     Personality @relation(fields: [personalityId], references: [id], onDelete: Restrict)
+  quantity        Int         @default(0)
+  firstObtainedAt DateTime    @default(now())
+  updatedAt       DateTime    @updatedAt
+
+  @@unique([userId, personalityId])
+  @@index([personalityId])
+}
+
+model Booster {
+  id        String        @id @default(cuid())
+  userId    String
+  user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  source    BoosterSource @default(TIMER)
+  grantedAt DateTime      @default(now())
+  /// Null tant que le booster est en stock.
+  openedAt  DateTime?
+  cards     BoosterCard[]
+
+  @@index([userId, openedAt])
+}
+
+/// Carte tirée à l'ouverture d'un booster (tirage fait côté serveur).
+model BoosterCard {
+  id            String      @id @default(cuid())
+  boosterId     String
+  booster       Booster     @relation(fields: [boosterId], references: [id], onDelete: Cascade)
+  personalityId String
+  personality   Personality @relation(fields: [personalityId], references: [id], onDelete: Restrict)
+  position      Int
+  /// Vrai si l'utilisateur ne possédait pas encore cette carte au moment du tirage.
+  isNew         Boolean
+
+  @@unique([boosterId, position])
+}
+
+/// Cartes mises en avant sur le profil (« Ma vitrine »).
+model ShowcaseSlot {
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  position      Int
+  personalityId String
+  personality   Personality @relation(fields: [personalityId], references: [id], onDelete: Cascade)
+
+  @@id([userId, position])
+}
+
+// ─────────────────────────────────────────────────────────────
+// Jetons et marché
+// ─────────────────────────────────────────────────────────────
+
+/// Grand livre des jetons : chaque gain ou dépense est une ligne.
+model TokenTransaction {
+  id        String               @id @default(cuid())
+  userId    String
+  user      User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      TokenTransactionType
+  /// Positif pour un gain, négatif pour une dépense.
+  amount    Int
+  label     String
+  listingId String?
+  listing   Listing?             @relation(fields: [listingId], references: [id], onDelete: SetNull)
+  createdAt DateTime             @default(now())
+
+  @@index([userId, createdAt])
+}
+
+model Listing {
+  id            String        @id @default(cuid())
+  sellerId      String
+  seller        User          @relation("ListingSeller", fields: [sellerId], references: [id], onDelete: Cascade)
+  personalityId String
+  personality   Personality   @relation(fields: [personalityId], references: [id], onDelete: Restrict)
+  price         Int
+  /// Frais de marché (5 %) retenus au vendeur à la vente.
+  fee           Int           @default(0)
+  status        ListingStatus @default(ACTIVE)
+  createdAt     DateTime      @default(now())
+  expiresAt     DateTime
+  buyerId       String?
+  buyer         User?         @relation("ListingBuyer", fields: [buyerId], references: [id], onDelete: SetNull)
+  soldAt        DateTime?
+  closedAt      DateTime?
+
+  transactions  TokenTransaction[]
+
+  @@index([personalityId, status, price])
+  @@index([sellerId, status])
+  @@index([status, expiresAt])
+  @@index([personalityId, soldAt])
+}
+
+// ─────────────────────────────────────────────────────────────
+// Missions et notifications
+// ─────────────────────────────────────────────────────────────
+
+model Mission {
+  id             String        @id @default(cuid())
+  code           String        @unique
+  kind           MissionKind
+  title          String
+  description    String?
+  target         Int
+  rewardTokens   Int           @default(0)
+  rewardBoosters Int           @default(0)
+  position       Int           @default(0)
+  active         Boolean       @default(true)
+  progress       UserMission[]
+}
+
+model UserMission {
+  id          String    @id @default(cuid())
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  missionId   String
+  mission     Mission   @relation(fields: [missionId], references: [id], onDelete: Cascade)
+  /// « 2026-12-16 » pour une mission quotidienne, « goal » pour un grand objectif.
+  periodKey   String
+  progress    Int       @default(0)
+  completedAt DateTime?
+  claimedAt   DateTime?
+
+  @@unique([userId, missionId, periodKey])
+}
+
+model Notification {
+  id        String           @id @default(cuid())
+  userId    String
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  type      NotificationType
+  title     String
+  body      String?
+  href      String?
+  readAt    DateTime?
+  createdAt DateTime         @default(now())
+
+  @@index([userId, createdAt])
+}
