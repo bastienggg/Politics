@@ -36,7 +36,8 @@ export const PASSWORD_MAX = 128;
 export const passwordSchema = z
   .string()
   .min(PASSWORD_MIN, `${PASSWORD_MIN} caractères minimum.`)
-  .max(PASSWORD_MAX, `${PASSWORD_MAX} caractères maximum.`);
+  .max(PASSWORD_MAX, `${PASSWORD_MAX} caractères maximum.`)
+  .regex(/\d/, "Ajoute au moins un chiffre.");
 
 export const displayNameSchema = singleLine(1, 50);
 
@@ -59,6 +60,9 @@ export const signUpSchema = z.object({
   name: displayNameSchema,
   email: emailSchema,
   password: passwordSchema,
+  // Cases obligatoires de l'écran « Créer un compte ».
+  ageConfirmed: z.literal(true, { error: "Il faut avoir 15 ans ou plus." }),
+  acceptTerms: z.literal(true, { error: "Accepte les conditions pour continuer." }),
 });
 
 /** URL externe : https uniquement. */

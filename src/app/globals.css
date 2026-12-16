@@ -19,6 +19,7 @@
   --color-tampon-700: #41219a;
 
   /* Kraft (enveloppes des boosters) */
+  --color-kraft-300: #efcf9f;
   --color-kraft-500: #d9a866;
   --color-kraft-700: #8f6130;
 
@@ -26,10 +27,15 @@
   --color-papier: #ece9f4;
   --color-creux: #ddd8ea;
   --color-bordure: #d2cbe2;
+  /* Scène sombre (ouverture des boosters, accueil) */
+  --color-scene: #24123f;
+  --color-scene-2: #38205e;
 
   /* États */
   --color-erreur: #b3261e;
   --color-erreur-fond: #fadcd9;
+  --color-succes: #1c7c4c;
+  --color-succes-fond: #d3efdf;
 
   /* Bords politiques */
   --color-bord-extreme-gauche: #8e1a33;
@@ -84,6 +90,9 @@
   --text-affiche-l--line-height: 0.95;
   --text-affiche-l--letter-spacing: -0.5px;
   --text-affiche-l--font-weight: 800;
+  --text-affiche-m: 30px;
+  --text-affiche-m--line-height: 1;
+  --text-affiche-m--font-weight: 800;
   --text-affiche-s: 20px;
   --text-affiche-s--line-height: 1.05;
   --text-affiche-s--font-weight: 700;

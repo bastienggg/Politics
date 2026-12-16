@@ -7,7 +7,7 @@ import { admin, emailOTP } from "better-auth/plugins";
 import { db } from "@/lib/db";
 import { sendEmail } from "@/lib/email";
 import { GAME } from "@/lib/game/config";
-import { emailSchema, otpSchema, PASSWORD_MAX, PASSWORD_MIN, signUpSchema } from "@/lib/validation";
+import { emailSchema, otpSchema, PASSWORD_MAX, PASSWORD_MIN, passwordSchema, signUpSchema } from "@/lib/validation";
 
 const baseURL = process.env.BETTER_AUTH_URL ?? "http://localhost:3000";
 
@@ -28,6 +28,11 @@ const validateAuthInput = createAuthMiddleware(async (ctx) => {
     case "/request-password-reset":
     case "/email-otp/send-verification-otp": {
       if (!emailSchema.safeParse(body.email).success) fail("Adresse e-mail invalide.");
+      break;
+    }
+    case "/reset-password": {
+      const parsed = passwordSchema.safeParse(body.newPassword);
+      if (!parsed.success) fail(parsed.error.issues[0].message);
       break;
     }
     case "/email-otp/verify-email": {
@@ -110,6 +115,8 @@ export const auth = betterAuth({
   // Après l'écran « Code de vérification », on enchaîne directement sur « Pseudo et avatar ».
   emailVerification: {
     autoSignInAfterVerification: true,
+    // Un compte non vérifié qui tente de se connecter reçoit un nouveau code.
+    sendOnSignIn: true,
   },
 
   socialProviders,
@@ -131,7 +138,13 @@ export const auth = betterAuth({
           await db.$transaction([
             db.user.update({
               where: { id: user.id },
-              data: { tokens: { increment: GAME.welcomeTokens }, lastBoosterGrantAt: new Date() },
+              data: {
+                tokens: { increment: GAME.welcomeTokens },
+                lastBoosterGrantAt: new Date(),
+                // L'inscription par e-mail exige ces deux cases (voir validateAuthInput).
+                termsAcceptedAt: new Date(),
+                ageConfirmedAt: new Date(),
+              },
             }),
             db.tokenTransaction.create({
               data: {
