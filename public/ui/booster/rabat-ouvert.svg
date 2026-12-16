@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="260" height="120" viewBox="0 0 260 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rabat ouvert" clip-path="url(#clip0_0_8)">
+<path id="Vector" d="M0 78L118 4C126 -0.666666 134 -0.666666 142 4L260 78V120H0V78Z" fill="#8F6130"/>
+<path id="Vector_2" d="M12 80L120 12C126.667 8 133.333 8 140 12L248 80V120H12V80Z" fill="#5B34C4"/>
+</g>
+<defs>
+<clipPath id="clip0_0_8">
+<rect width="260" height="120" fill="white"/>
+</clipPath>
+</defs>
+</svg>

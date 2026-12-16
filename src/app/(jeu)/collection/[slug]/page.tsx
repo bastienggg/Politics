@@ -1,0 +1,161 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Card, RarityBadge, SideBadge } from "@/components/game/card";
+import { button, BackHeader } from "@/components/game/chrome";
+import { db } from "@/lib/db";
+import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { ERAS, RARITIES } from "@/lib/game/config";
+import { getPlayer } from "@/lib/game/player";
+import { cn } from "@/lib/utils";
+
+// Données propres au joueur : rendu à chaque requête.
+export const instant = false;
+
+const findCard = async (slug: string) => (await getCatalogue()).find((c) => c.slug === slug);
+
+export async function generateMetadata({ params }: PageProps<"/collection/[slug]">): Promise<Metadata> {
+  const card = await findCard((await params).slug);
+  return { title: card?.name ?? "Carte" };
+}
+
+const dateFr = (d: Date) => d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
+
+/** 18 Fiche carte, 19 Biographie, 20 Carte manquante. */
+export default async function CardSheetPage({ params, searchParams }: PageProps<"/collection/[slug]">) {
+  const { slug } = await params;
+  const tab = (await searchParams).onglet === "biographie" ? "biographie" : "carte";
+  const user = await getPlayer();
+  const card = await findCard(slug);
+  if (!card) notFound();
+  const owned = (await getOwned(user.id)).get(card.id);
+  const rarity = RARITIES[card.rarity];
+
+  if (!owned) {
+    return (
+      <>
+        <BackHeader title={`N° ${String(card.number).padStart(3, "0")}`} href="/collection" />
+        <div className="flex flex-col items-center gap-5 px-6 pt-3">
+          <div className="flex h-[430px] w-[300px] flex-col items-center justify-center gap-2 rounded-[18px] border-2 border-dashed border-encre-400 bg-creux px-8 text-center text-encre-600">
+            <span className="font-affiche text-affiche-l text-encre-900">?</span>
+            <span className="text-titre-s text-encre-900">Pas encore dans ta collection</span>
+            <span className="text-corps-m">
+              Une carte {rarity.label.toLowerCase()} : {Math.round(rarity.probability * 100)} % des tirages.
+            </span>
+          </div>
+          <Link href="/boosters" className={cn(button.base, button.primary, button.l)}>
+            Ouvrir un booster
+          </Link>
+        </div>
+      </>
+    );
+  }
+
+  const details = await db.personality.findUniqueOrThrow({
+    where: { id: card.id },
+    select: {
+      biography: true,
+      wikipediaUrl: true,
+      imageCredit: true,
+      imageLicense: true,
+      career: { orderBy: { position: "asc" }, select: { period: true, title: true } },
+    },
+  });
+
+  return (
+    <>
+      <BackHeader title={card.name} href="/collection" />
+      <div className="flex flex-col gap-5 px-6 pt-2">
+        <nav className="flex rounded-[14px] bg-creux p-1" aria-label="Onglets de la fiche">
+          {(["carte", "biographie"] as const).map((t) => (
+            <Link
+              key={t}
+              href={t === "carte" ? `/collection/${slug}` : `/collection/${slug}?onglet=biographie`}
+              replace
+              scroll={false}
+              aria-current={tab === t ? "page" : undefined}
+              className={cn(
+                "flex h-[38px] flex-1 items-center justify-center rounded-[10px] text-libelle-m",
+                tab === t ? "bg-white text-encre-900 shadow-sm" : "text-encre-600",
+              )}
+            >
+              {t === "carte" ? "Carte" : "Biographie"}
+            </Link>
+          ))}
+        </nav>
+
+        {tab === "carte" ? (
+          <>
+            <div className="flex justify-center">
+              <Card card={card} priority />
+            </div>
+            <dl className="flex flex-col divide-y divide-bordure rounded-[20px] bg-white px-4">
+              <Row label="Exemplaires" value={String(owned.quantity)} />
+              <Row label="Vente rapide" value={`${rarity.quickSellPrice} jetons`} />
+              <Row label="Obtenue le" value={dateFr(owned.firstObtainedAt)} />
+            </dl>
+            {owned.quantity > 1 && (
+              <Link href="/collection/doublons" className={cn(button.base, button.primary, button.l)}>
+                Vendre un exemplaire
+              </Link>
+            )}
+          </>
+        ) : (
+          <>
+            <div className="flex flex-wrap items-center gap-2">
+              <SideBadge side={card.side} />
+              <RarityBadge rarity={card.rarity} label={rarity.label} />
+              <span className="text-libelle-xs text-encre-600">{ERAS[card.era].label}</span>
+              {card.party && <span className="text-libelle-xs text-encre-600">· {card.party}</span>}
+            </div>
+            {details.biography && <p className="text-corps-l whitespace-pre-line text-encre-900">{details.biography}</p>}
+            {details.career.length > 0 && (
+              <section className="flex flex-col gap-3">
+                <h2 className="text-titre-s text-encre-900">Parcours</h2>
+                <ol>
+                  {details.career.map((step, i) => (
+                    <li key={i} className="flex gap-3">
+                      <span className="flex flex-col items-center pt-1.5">
+                        <span className="size-3 rounded-full bg-tampon-500" />
+                        {i < details.career.length - 1 && <span className="w-0.5 flex-1 bg-bordure" />}
+                      </span>
+                      <span className="flex flex-col pb-4">
+                        <span className="font-affiche text-affiche-s text-encre-600">{step.period}</span>
+                        <span className="text-corps-m text-encre-900">{step.title}</span>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+            <section className="flex flex-col gap-2 rounded-[14px] bg-white p-4 text-corps-s text-encre-600">
+              <p>Résumé rédigé d’après Wikipédia (CC BY-SA).</p>
+              {details.imageCredit && (
+                <p>
+                  Photo : {details.imageCredit}
+                  {details.imageLicense ? `, ${details.imageLicense}` : ""}, Wikimedia Commons.
+                </p>
+              )}
+              <div className="flex gap-5 pt-1">
+                {details.wikipediaUrl && (
+                  <a href={details.wikipediaUrl} target="_blank" rel="noopener noreferrer" className="text-libelle-m text-tampon-500">
+                    Lire l’article
+                  </a>
+                )}
+              </div>
+            </section>
+          </>
+        )}
+      </div>
+    </>
+  );
+}
+
+function Row({ label, value }: { label: string; value: string }) {
+  return (
+    <div className="flex items-center justify-between py-3.5">
+      <dt className="text-corps-m text-encre-600">{label}</dt>
+      <dd className="text-libelle-m text-encre-900">{value}</dd>
+    </div>
+  );
+}

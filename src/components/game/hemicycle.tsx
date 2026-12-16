@@ -1,0 +1,67 @@
+import type { PoliticalSide } from "@/generated/prisma/enums";
+import { SIDE_FILL } from "./card";
+
+export type Seat = { side: PoliticalSide; owned: boolean };
+
+const INNER = 0.42;
+
+/** Positions des sièges, de gauche à droite, pour `count` sièges. */
+function layout(count: number) {
+  const ROWS = count > 80 ? 8 : 6; // garder en phase avec Hemicycle
+  const radii = Array.from({ length: ROWS }, (_, i) => INNER + ((1 - INNER) * i) / (ROWS - 1));
+  const total = radii.reduce((a, b) => a + b, 0);
+  const perRow = radii.map((r) => Math.max(2, Math.round((count * r) / total)));
+  // Ajuste la dernière rangée pour tomber pile sur le nombre de sièges.
+  perRow[ROWS - 1] += count - perRow.reduce((a, b) => a + b, 0);
+
+  const seats: { x: number; y: number; angle: number; row: number }[] = [];
+  radii.forEach((r, row) => {
+    const n = perRow[row];
+    for (let k = 0; k < n; k++) {
+      const angle = Math.PI * (1 - k / (n - 1));
+      // Arrondi : serveur et navigateur doivent produire exactement le même SVG.
+      const round = (v: number) => Math.round(v * 10_000) / 10_000;
+      seats.push({ x: round(r * Math.cos(angle)), y: round(r * Math.sin(angle)), angle, row });
+    }
+  });
+  seats.sort((a, b) => b.angle - a.angle || b.row - a.row);
+  return seats;
+}
+
+/**
+ * Hémicycle de la collection : un siège par personnalité, coloré selon son
+ * bord, pâle tant que la carte n'est pas obtenue.
+ */
+export function Hemicycle({
+  seats,
+  className,
+  label,
+  fill,
+}: {
+  seats: Seat[];
+  className?: string;
+  label?: string;
+  /** Couleur unique des sièges occupés (minuteur), sinon celle du bord. */
+  fill?: string;
+}) {
+  const points = layout(seats.length);
+  // Rayon d'un siège : 40 % de l'écart entre deux rangées.
+  const rows = seats.length > 80 ? 8 : 6;
+  const dot = Math.round(((1 - INNER) / (rows - 1)) * 0.4 * 10_000) / 10_000;
+  return (
+    <svg viewBox="-1.07 -1.07 2.14 1.14" className={className} role="img" aria-label={label}>
+      {points.map((p, i) => {
+        const seat = seats[i];
+        return (
+          <circle
+            key={i}
+            cx={p.x}
+            cy={-p.y}
+            r={dot}
+            fill={seat.owned ? (fill ?? SIDE_FILL[seat.side]) : "#ddd8ea"}
+          />
+        );
+      })}
+    </svg>
+  );
+}

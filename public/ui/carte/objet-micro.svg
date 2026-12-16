@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="240" height="200" viewBox="0 0 240 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Objet/micro">
+<path id="Vector" d="M156 54C156 34.1177 139.882 18 120 18C100.118 18 84 34.1177 84 54V86C84 105.882 100.118 122 120 122C139.882 122 156 105.882 156 86V54Z" fill="white"/>
+<path id="Vector_2" d="M96 40H144" stroke-width="5" stroke-linecap="round" stroke="#1E1238"/>
+<path id="Vector_3" d="M96 56H144" stroke-width="5" stroke-linecap="round" stroke="#1E1238"/>
+<path id="Vector_4" d="M96 72H144" stroke-width="5" stroke-linecap="round" stroke="#1E1238"/>
+<path id="Vector_5" d="M96 88H144" stroke-width="5" stroke-linecap="round" stroke="#1E1238"/>
+<path id="Vector_6" d="M156 64H84V74H156V64Z" fill="#D9A866"/>
+<path id="Vector_7" d="M64 84V98C64 112.852 69.9 127.096 80.402 137.598C90.9041 148.1 105.148 154 120 154C134.852 154 149.096 148.1 159.598 137.598C170.1 127.096 176 112.852 176 98V84" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" stroke="#EFCF9F"/>
+<path id="Vector_8" d="M120 154V182" stroke-width="10" stroke-linecap="round" stroke="#EFCF9F"/>
+<path id="Vector_9" d="M155 178H85C81.134 178 78 181.134 78 185C78 188.866 81.134 192 85 192H155C158.866 192 162 188.866 162 185C162 181.134 158.866 178 155 178Z" fill="#1E1238"/>
+</g>
+</svg>

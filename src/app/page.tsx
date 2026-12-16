@@ -1,74 +1,51 @@
-import { Suspense } from "react";
+/* eslint-disable @next/next/no-img-element -- illustration vectorielle du Figma */
 import Link from "next/link";
+import { redirect } from "next/navigation";
+import { Card } from "@/components/game/card";
+import { button, Logo } from "@/components/game/chrome";
+import { getCatalogue } from "@/lib/game/cards";
 import { getSession } from "@/lib/session";
-import { RARITIES, SIDES } from "@/lib/game/config";
+import { cn } from "@/lib/utils";
 
-const sideColor: Record<string, string> = {
-  EXTREME_GAUCHE: "bg-bord-extreme-gauche",
-  GAUCHE: "bg-bord-gauche",
-  ECOLOGIE: "bg-bord-ecologie",
-  CENTRE: "bg-bord-centre",
-  DROITE: "bg-bord-droite",
-  EXTREME_DROITE: "bg-bord-extreme-droite",
-  HORS_CLIVAGE: "bg-bord-hors-clivage",
-};
+// Lit la session pour renvoyer les joueurs connectés vers leurs boosters.
+export const instant = false;
 
-const rarityColor: Record<string, string> = {
-  COMMUNE: "bg-rarete-commune",
-  RARE: "bg-rarete-rare",
-  EPIQUE: "bg-rarete-epique",
-  LEGENDAIRE: "bg-rarete-legendaire",
-};
-
-async function SessionStatus() {
+/** 01 Bienvenue. */
+export default async function Home() {
   const session = await getSession();
-  return <>{session ? `Connecté·e : ${session.user.email}` : "Aucune session."}</>;
-}
+  if (session?.user.emailVerified) redirect(session.user.onboardedAt ? "/boosters" : "/bienvenue/profil");
 
-/** Accueil provisoire : l'écran « 01 Bienvenue » arrive avec le MVP. */
-export default function Home() {
+  const catalogue = await getCatalogue();
+  const pick = (slug: string) => catalogue.find((c) => c.slug === slug);
+  const [left, right, front] = [pick("simone-veil"), pick("jean-jaures"), pick("charles-de-gaulle")];
+
   return (
-    <main className="mx-auto flex w-full max-w-[390px] flex-1 flex-col gap-8 px-6 py-12">
-      <header className="flex flex-col gap-3">
-        <h1 className="font-affiche text-affiche-xl uppercase text-encre-900">Politics</h1>
-        <p className="text-corps-l text-encre-600">
-          Les figures politiques françaises, à collectionner. Un booster gratuit toutes les 3 heures.
+    <main className="relative mx-auto flex min-h-dvh w-full max-w-[430px] flex-col overflow-hidden bg-scene">
+      <div className="relative h-[470px] shrink-0">
+        <img src="/ui/hemicycle-bienvenue.svg" alt="" className="absolute top-[26px] left-1/2 h-[320px] w-[620px] max-w-none -translate-x-1/2" />
+        <div className="absolute top-[8px] left-1/2 -translate-x-1/2">
+          <Logo tone="blanc" />
+        </div>
+        <div className="absolute top-[68px] left-1/2 h-[330px] w-[390px] -translate-x-1/2">
+          {left && <Card card={left} width={186} priority className="absolute top-[30px] left-[30px] -rotate-10" />}
+          {right && <Card card={right} width={186} priority className="absolute top-[20px] left-[180px] rotate-10" />}
+          {front && <Card card={front} width={222} priority className="absolute top-0 left-[84px]" />}
+        </div>
+      </div>
+      <div className="flex flex-1 flex-col justify-end gap-3.5 px-6 pt-3 pb-6">
+        <h1 className="font-affiche text-affiche-l text-white">Les figures politiques françaises, à collectionner</h1>
+        <p className="text-corps-l text-kraft-300">
+          Un booster gratuit toutes les 3 heures. De Jean Jaurès à Simone Veil, complète l’hémicycle.
         </p>
-      </header>
-
-      <section className="flex flex-col gap-3 rounded-panneau bg-white p-5">
-        <h2 className="text-titre-s">Bords politiques</h2>
-        <ul className="flex flex-wrap gap-2">
-          {Object.entries(SIDES).map(([key, { label }]) => (
-            <li key={key} className="flex items-center gap-2 rounded-full bg-papier px-3 py-1 text-libelle-s">
-              <span className={`size-3 rounded-full ${sideColor[key]}`} />
-              {label}
-            </li>
-          ))}
-        </ul>
-        <h2 className="mt-2 text-titre-s">Raretés</h2>
-        <ul className="flex flex-wrap gap-2">
-          {Object.entries(RARITIES).map(([key, r]) => (
-            <li key={key} className="flex items-center gap-2 rounded-full bg-papier px-3 py-1 text-libelle-s">
-              <span className={`size-3 rounded-full ${rarityColor[key]}`} />
-              {r.label} · {Math.round(r.probability * 100)} %
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <p className="text-corps-s text-encre-400">
-        <Suspense fallback="…">
-          <SessionStatus />
-        </Suspense>
-      </p>
-
-      <Link
-        href="/api/auth/ok"
-        className="rounded-carte bg-tampon-500 px-5 py-4 text-center text-libelle-l text-white"
-      >
-        Vérifier l’API d’authentification
-      </Link>
+      </div>
+      <div className="flex flex-col items-center gap-2.5 px-6 pt-3" style={{ paddingBottom: "max(34px, env(safe-area-inset-bottom))" }}>
+        <Link href="/inscription" className={cn(button.base, button.kraft, button.l)}>
+          Créer un compte
+        </Link>
+        <Link href="/connexion" className="py-2 text-libelle-l text-white">
+          J’ai déjà un compte
+        </Link>
+      </div>
     </main>
   );
 }
