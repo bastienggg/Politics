@@ -23,6 +23,9 @@ fi
 echo "→ Build et redémarrage (les migrations passent avant l'app)"
 docker compose up -d --build --remove-orphans
 
+echo "→ Cartes : ajout des personnalités manquantes (les existantes ne sont pas touchées)"
+docker compose run --rm migrate npm run -s db:seed
+
 echo "→ Nettoyage des anciennes images"
 docker image prune -f >/dev/null
 

@@ -137,8 +137,8 @@ export function PersonalityForm({ personality: p, created }: Props) {
 
         <Panel className="grid gap-4 md:grid-cols-2">
           <h2 className="text-titre-s md:col-span-2">Sources et image</h2>
-          <Field label="Image (https://upload.wikimedia.org/…)" error={e.imageUrl}>
-            <input name="imageUrl" type="url" defaultValue={p?.imageUrl ?? ""} maxLength={2048} className={inputClass} aria-invalid={!!e.imageUrl} />
+          <Field label="Image (/cartes/nom.webp ou https://upload.wikimedia.org/…)" error={e.imageUrl}>
+            <input name="imageUrl" type="text" defaultValue={p?.imageUrl ?? ""} maxLength={2048} className={inputClass} aria-invalid={!!e.imageUrl} />
           </Field>
           <Field label="Crédit photo" error={e.imageCredit}>
             <input name="imageCredit" defaultValue={p?.imageCredit ?? ""} maxLength={200} className={inputClass} />

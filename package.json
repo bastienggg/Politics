@@ -16,7 +16,9 @@
     "typecheck": "next typegen && tsc --noEmit",
     "admin:create": "tsx scripts/create-admin.ts",
     "db:deploy": "prisma migrate deploy",
-    "deploy": "ssh ${DEPLOY_HOST:-debian@37.59.119.75} /opt/apps/politics/scripts/deploy.sh"
+    "deploy": "ssh ${DEPLOY_HOST:-debian@37.59.119.75} /opt/apps/politics/scripts/deploy.sh",
+    "seed:fetch": "tsx scripts/fetch-catalogue.ts",
+    "db:seed": "tsx prisma/seed/seed.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
@@ -47,6 +49,7 @@
     "dotenv": "^18.0.10",
     "eslint": "^10",
     "eslint-config-next": "16.5.2",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.16",
     "typescript": "^5"
