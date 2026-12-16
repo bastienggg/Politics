@@ -10,7 +10,13 @@ import { NoBoosterError, openBooster, quickSell, QuickSellError } from "@/lib/ga
 import { requireOnboardedUser, requireUser } from "@/lib/session";
 import { fieldErrors, usernameSchema } from "@/lib/validation";
 
-export type GameActionState = { ok?: boolean; message?: string; errors?: Record<string, string> };
+export type GameActionState = {
+  ok?: boolean;
+  message?: string;
+  errors?: Record<string, string>;
+  /** Page où aller ensuite, par un rechargement complet. */
+  next?: string;
+};
 
 // ─────────────────────────────────────────────────────────────
 // Profil (pseudo et emblème), juste après l'inscription
@@ -43,7 +49,10 @@ export async function saveProfile(_prev: GameActionState, form: FormData): Promi
     }
     throw e;
   }
-  redirect(user.onboardedAt ? "/profil" : "/bienvenue/regles");
+  revalidatePath("/", "layout");
+  // Le navigateur recharge la page suivante en entier : un /boosters visité
+  // avant l'onboarding est resté en cache comme une redirection vers cet écran.
+  return { ok: true, next: user.onboardedAt ? "/profil" : "/bienvenue/regles" };
 }
 
 /** Disponibilité d'un pseudo, pour l'aide sous le champ. */

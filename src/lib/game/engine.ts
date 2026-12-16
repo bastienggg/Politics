@@ -24,8 +24,8 @@ export type BoosterStatus = {
 };
 
 /**
- * Attribue les boosters gagnés depuis la dernière visite (un toutes les 3 h,
- * 4 en stock au plus). Quand le stock est plein, le minuteur s'arrête.
+ * Attribue les boosters gagnés depuis la dernière visite (un lot de 5
+ * toutes les 2 h, 5 en stock au plus). Quand le stock est plein, le minuteur s'arrête.
  */
 async function grantTimerBoosters(tx: Tx, userId: string, now = new Date()): Promise<BoosterStatus> {
   const user = await tx.user.findUniqueOrThrow({ where: { id: userId }, select: { lastBoosterGrantAt: true } });
@@ -37,12 +37,13 @@ async function grantTimerBoosters(tx: Tx, userId: string, now = new Date()): Pro
   if (stock >= max) {
     last = now;
   } else {
+    // Chaque intervalle écoulé rapporte un lot, dans la limite du stock.
     const earned = Math.floor((now.getTime() - last.getTime()) / interval);
-    const granted = Math.min(earned, max - stock);
+    const granted = Math.min(earned * GAME.boostersPerGrant, max - stock);
     if (granted > 0) {
       await tx.booster.createMany({ data: Array.from({ length: granted }, () => ({ userId, source: "TIMER" as const })) });
       stock += granted;
-      last = stock >= max ? now : new Date(last.getTime() + granted * interval);
+      last = stock >= max ? now : new Date(last.getTime() + earned * interval);
     }
   }
   if (last.getTime() !== user.lastBoosterGrantAt?.getTime()) {

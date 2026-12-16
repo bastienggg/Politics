@@ -12,7 +12,7 @@ export default async function MarchePage() {
   const user = await getPlayer();
   return (
     <>
-      <TabHeader title="Marché" tokens={user.tokens} />
+      <TabHeader title="Marché" tokens={user.tokens} unread={user.unread} />
       <div className="mx-6 flex flex-col items-center gap-3 rounded-[20px] bg-white p-8 text-center">
         <Store className="size-10 text-tampon-500" />
         <h2 className="text-titre-s text-encre-900">Le marché ouvre bientôt</h2>

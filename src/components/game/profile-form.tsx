@@ -10,10 +10,15 @@ import { cn } from "@/lib/utils";
 import { button, EmblemAvatar } from "./chrome";
 
 /** Formulaire de l'écran « Pseudo et avatar ». */
-export function ProfileForm({ username, emblem }: { username: string; emblem: Emblem }) {
+export function ProfileForm({ username, emblem, editing = false }: { username: string; emblem: Emblem; editing?: boolean }) {
   const [state, action, pending] = useActionState<GameActionState, FormData>(saveProfile, {});
   const [name, setName] = useState(username);
   const [chosen, setChosen] = useState<Emblem>(emblem);
+  // Rechargement complet après l'enregistrement (voir saveProfile).
+  useEffect(() => {
+    // Rechargement complet voulu (cache de session).
+    if (state.ok && state.next) window.location.assign(state.next);
+  }, [state]);
   const [checked, setChecked] = useState<{ name: string; ok: boolean; message: string } | null>(null);
 
   // Vérifie la disponibilité du pseudo une demi-seconde après la frappe.
@@ -32,8 +37,8 @@ export function ProfileForm({ username, emblem }: { username: string; emblem: Em
     <form action={action} noValidate className="flex flex-1 flex-col">
       <AuthBody
         actions={
-          <button type="submit" disabled={pending} className={cn(button.base, button.primary, button.l)}>
-            {pending ? "Enregistrement…" : "Continuer"}
+          <button type="submit" disabled={pending || state.ok} className={cn(button.base, button.primary, button.l)}>
+            {pending || state.ok ? "Enregistrement…" : editing ? "Enregistrer" : "Continuer"}
           </button>
         }
       >

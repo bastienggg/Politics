@@ -101,7 +101,7 @@ model User {
   ageConfirmedAt   DateTime?
   onboardedAt      DateTime?
 
-  /// Dernière attribution de booster par le minuteur (un toutes les 3 h).
+  /// Dernière attribution de boosters par le minuteur (un lot de 5 toutes les 2 h).
   lastBoosterGrantAt DateTime?
   /// Série de connexion quotidienne (J1 à J7).
   loginStreak        Int       @default(0)
