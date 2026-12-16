@@ -16,6 +16,9 @@ export const careerStepSchema = z.object({
   title: singleLine(1, 160),
 });
 
+/** Photo copiée dans public/cartes par le script de seed. */
+const localImagePath = z.string().trim().regex(/^\/cartes\/[a-z0-9-]+\.(webp|jpg|png)$/);
+
 export const personalitySchema = z
   .object({
     name: singleLine(2, 80),
@@ -38,7 +41,7 @@ export const personalitySchema = z
     seatOrder: z.coerce.number().int().min(0).max(999).default(0),
     wikidataId: optional(z.string().trim().regex(/^Q\d{1,12}$/, "Identifiant Wikidata du type Q1234.")),
     wikipediaUrl: optional(httpsUrlSchema),
-    imageUrl: optional(httpsUrlSchema),
+    imageUrl: optional(z.union([httpsUrlSchema, localImagePath], { error: "Adresse https:// ou chemin /cartes/nom.webp attendu." })),
     imageCredit: optional(singleLine(1, 200)),
     imageLicense: optional(singleLine(1, 60)),
     career: z.array(careerStepSchema).max(20, "20 étapes maximum.").default([]),

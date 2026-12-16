@@ -32,6 +32,8 @@ npm run dev
 | `npm run db:migrate` | Crée et applique une migration |
 | `npm run db:studio` | Explorer la base |
 | `npm run admin:create -- email` | Crée un administrateur ou promeut un compte |
+| `npm run db:seed` | Ajoute les 120 personnalités manquantes (`-- --update` rafraîchit aussi les existantes, sauf la rareté) |
+| `npm run seed:fetch` | Régénère `prisma/seed/personalities.json` et `public/cartes/` depuis Wikipédia, Wikidata et Commons |
 | `npm run deploy` | Déploie `main` sur le VPS |
 
 ## Organisation
@@ -43,6 +45,14 @@ npm run dev
 - `src/proxy.ts` : redirection vers `/connexion` sans cookie de session
 
 Toute la logique qui touche aux jetons, aux tirages et au marché s'exécute côté serveur, dans des transactions Prisma.
+
+## Cartes
+
+La liste des personnalités (nom, bord, époque) est dans `prisma/seed/catalogue.ts`. Le reste vient de Wikipédia et Wikidata : biographie (résumé de l'article, licence CC BY-SA, lien vers la source), dates, fonctions occupées, photo de Wikimedia Commons avec son auteur et sa licence. Les photos sont copiées en WebP dans `public/cartes/`.
+
+La rareté suit des quotas (8 légendaires, 16 épiques, 36 rares, 60 communes). Une partie est choisie à la main (`FORCED_RARITY`), le reste dépend du nombre de Wikipédias qui ont un article sur la personnalité. Tout se modifie ensuite dans l'admin.
+
+Le déploiement lance `db:seed` : les nouvelles personnalités du catalogue sont ajoutées, les cartes existantes ne sont jamais modifiées.
 
 ## Branches
 
