@@ -2,10 +2,41 @@ import "server-only";
 import { betterAuth } from "better-auth";
 import { prismaAdapter } from "better-auth/adapters/prisma";
 import { nextCookies } from "better-auth/next-js";
-import { emailOTP } from "better-auth/plugins";
+import { APIError, createAuthMiddleware } from "better-auth/api";
+import { admin, emailOTP } from "better-auth/plugins";
 import { db } from "@/lib/db";
 import { sendEmail } from "@/lib/email";
 import { GAME } from "@/lib/game/config";
+import { emailSchema, otpSchema, PASSWORD_MAX, PASSWORD_MIN, signUpSchema } from "@/lib/validation";
+
+const baseURL = process.env.BETTER_AUTH_URL ?? "http://localhost:3000";
+
+/** Vérifie côté serveur le corps des requêtes d'authentification sensibles. */
+const validateAuthInput = createAuthMiddleware(async (ctx) => {
+  const body = (ctx.body ?? {}) as Record<string, unknown>;
+  const fail = (message: string) => {
+    throw new APIError("BAD_REQUEST", { message });
+  };
+
+  switch (ctx.path) {
+    case "/sign-up/email": {
+      const parsed = signUpSchema.safeParse(body);
+      if (!parsed.success) fail(parsed.error.issues[0].message);
+      break;
+    }
+    case "/sign-in/email":
+    case "/request-password-reset":
+    case "/email-otp/send-verification-otp": {
+      if (!emailSchema.safeParse(body.email).success) fail("Adresse e-mail invalide.");
+      break;
+    }
+    case "/email-otp/verify-email": {
+      if (!emailSchema.safeParse(body.email).success) fail("Adresse e-mail invalide.");
+      if (!otpSchema.safeParse(body.otp).success) fail("Le code contient 6 chiffres.");
+      break;
+    }
+  }
+});
 
 const socialProviders = {
   ...(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET
@@ -28,11 +59,43 @@ const socialProviders = {
 
 export const auth = betterAuth({
   appName: "Politics",
+  baseURL,
+  secret: process.env.BETTER_AUTH_SECRET,
+  trustedOrigins: [baseURL],
+
+  // Limitation des tentatives (actif en production, en mémoire : une seule instance).
+  rateLimit: {
+    window: 60,
+    max: 100,
+    customRules: {
+      "/sign-in/email": { window: 60, max: 5 },
+      "/sign-up/email": { window: 60, max: 3 },
+      "/request-password-reset": { window: 300, max: 3 },
+      "/reset-password": { window: 300, max: 5 },
+      "/email-otp/send-verification-otp": { window: 300, max: 3 },
+      "/email-otp/verify-email": { window: 60, max: 5 },
+    },
+  },
+
+  advanced: {
+    // Derrière Caddy : l'IP réelle du visiteur arrive dans X-Forwarded-For.
+    ipAddress: { ipAddressHeaders: ["x-forwarded-for"] },
+    useSecureCookies: baseURL.startsWith("https://"),
+  },
+
+  session: {
+    expiresIn: 60 * 60 * 24 * 30, // 30 jours
+    updateAge: 60 * 60 * 24,
+  },
+
+  hooks: { before: validateAuthInput },
   database: prismaAdapter(db, { provider: "postgresql" }),
 
   emailAndPassword: {
     enabled: true,
-    minPasswordLength: 8,
+    minPasswordLength: PASSWORD_MIN,
+    maxPasswordLength: PASSWORD_MAX,
+    revokeSessionsOnPasswordReset: true,
     requireEmailVerification: true,
     // Écran « Mot de passe oublié » : on envoie un lien.
     sendResetPassword: async ({ user, url }) => {
@@ -117,6 +180,8 @@ export const auth = betterAuth({
         });
       },
     }),
+    // Rôles (user / admin), bannissement et gestion des comptes depuis l'espace admin.
+    admin({ defaultRole: "user", adminRoles: ["admin"] }),
     nextCookies(), // doit rester le dernier plugin
   ],
 });

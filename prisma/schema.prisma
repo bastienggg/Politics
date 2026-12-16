@@ -107,6 +107,12 @@ model User {
   loginStreak        Int       @default(0)
   lastDailyRewardAt  DateTime?
 
+  /// Rôle géré par le plugin admin de Better Auth : "user" ou "admin".
+  role       String?   @default("user")
+  banned     Boolean?  @default(false)
+  banReason  String?
+  banExpires DateTime?
+
   notifyBoosterReady Boolean @default(true)
   notifySales        Boolean @default(true)
 
@@ -132,6 +138,8 @@ model Session {
   updatedAt DateTime @updatedAt
   ipAddress String?
   userAgent String?
+  /// Rempli quand un admin se fait passer pour l'utilisateur.
+  impersonatedBy String?
   userId    String
   user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
 
