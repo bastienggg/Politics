@@ -45,15 +45,16 @@ export const ERAS: Record<Era, { label: string }> = {
   CINQUIEME_REPUBLIQUE: { label: "Ve République" },
 };
 
-/** Emblèmes proposés à l'écran « Pseudo et avatar ». */
-export const EMBLEMS = [
-  "marianne",
-  "coq",
-  "bonnet",
-  "hemicycle",
-  "urne",
-  "tricolore",
-  "plume",
-  "balance",
-] as const;
-export type Emblem = (typeof EMBLEMS)[number];
+/** Emblèmes proposés à l'écran « Pseudo et avatar » : objet et couleur de fond. */
+export const EMBLEMS = {
+  micro: { label: "Micro", color: "bg-bord-droite" },
+  balance: { label: "Balance", color: "bg-tampon-500" },
+  ballon: { label: "Montgolfière", color: "bg-bord-gauche" },
+  feuille: { label: "Feuille", color: "bg-bord-ecologie" },
+  pomme: { label: "Pomme", color: "bg-bord-extreme-gauche" },
+  plume: { label: "Plume", color: "bg-bord-hors-clivage" },
+  pyramide: { label: "Pyramide", color: "bg-encre-900" },
+  moustache: { label: "Moustache", color: "bg-bord-centre" },
+} as const;
+export type Emblem = keyof typeof EMBLEMS;
+export const EMBLEM_IDS = Object.keys(EMBLEMS) as [Emblem, ...Emblem[]];

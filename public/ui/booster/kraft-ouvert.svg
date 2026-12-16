@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="260" height="340" viewBox="0 0 260 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Kraft" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M0 14C0 4.66667 4.66667 0 14 0H246C255.333 0 260 4.66667 260 14V326C260 335.333 255.333 340 246 340H14C4.66667 340 0 335.333 0 326V14Z" fill="#D9A866"/>
+<path id="Vector_2" d="M0 0H260V22L130 62L0 22V0Z" fill="#C08F4E"/>
+<path id="Vector_3" d="M0 326L90 232M260 326L170 232" stroke-width="2" stroke="#8F6130" stroke-opacity="0.35"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="260" height="340" fill="white"/>
+</clipPath>
+</defs>
+</svg>
