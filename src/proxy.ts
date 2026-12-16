@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
 
 /** Pages accessibles sans compte. */
-const PUBLIC_PATHS = ["/", "/inscription", "/connexion", "/mot-de-passe", "/verification", "/regles"];
+const PUBLIC_PATHS = ["/", "/inscription", "/connexion", "/mot-de-passe", "/verification", "/regles", "/api/health"];
 
 /**
  * Vérification optimiste : redirige vers la connexion s'il n'y a pas de cookie

@@ -16,7 +16,7 @@ Maquettes : Figma « polictic's ».
 ```bash
 cp .env.example .env        # puis générer BETTER_AUTH_SECRET
 npm install
-npm run db:up               # Postgres sur le port 5433
+npm run db:up               # Postgres de dev sur le port 5433 (docker-compose.dev.yml)
 npm run db:migrate
 npm run dev
 ```
@@ -31,6 +31,8 @@ npm run dev
 | `npm run db:up` / `db:down` | Démarre ou arrête Postgres |
 | `npm run db:migrate` | Crée et applique une migration |
 | `npm run db:studio` | Explorer la base |
+| `npm run admin:create -- email` | Crée un administrateur ou promeut un compte |
+| `npm run deploy` | Déploie `main` sur le VPS |
 
 ## Organisation
 
@@ -41,3 +43,42 @@ npm run dev
 - `src/proxy.ts` : redirection vers `/connexion` sans cookie de session
 
 Toute la logique qui touche aux jetons, aux tirages et au marché s'exécute côté serveur, dans des transactions Prisma.
+
+## Branches
+
+| Branche | Rôle |
+| --- | --- |
+| `main` | Production : ce qui est sur politics.bastienguitard.fr. On n'y commite jamais directement. |
+| `develop` | Intégration : les fonctionnalités terminées y sont fusionnées. |
+| `feature/<nom>` | Une fonctionnalité, partie de `develop`, fusionnée avec `--no-ff`. |
+| `fix/<nom>` | Correctif, même principe. `hotfix/<nom>` part de `main` pour une urgence en prod. |
+
+Mise en production : fusionner `develop` dans `main`, pousser, puis `npm run deploy`.
+
+```bash
+git checkout main && git merge --no-ff develop && git push && npm run deploy
+```
+
+Messages de commit au format `type(portée): résumé` (`feat`, `fix`, `chore`, `refactor`, `docs`).
+
+## Production
+
+L'app tourne sur le VPS dans `/opt/apps/politics`, derrière Caddy (HTTPS automatique).
+
+- `docker-compose.yml` lance trois services : `politics` (Next.js standalone, système de fichiers en lecture seule, sans privilèges), `migrate` (applique les migrations Prisma avant chaque démarrage) et `db` (Postgres 17 sur un réseau interne, jamais exposé).
+- Les secrets sont dans `/opt/apps/politics/.env` sur le VPS (jamais versionné) : `DB_PASSWORD`, `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `RESEND_API_KEY`, `EMAIL_FROM`.
+- `scripts/deploy.sh` récupère `main`, sauvegarde la base dans `~/backups` (15 dernières gardées), reconstruit et redémarre.
+
+Créer le compte administrateur sur le VPS :
+
+```bash
+cd /opt/apps/politics && docker compose run --rm migrate npx tsx scripts/create-admin.ts ton@email.fr
+```
+
+## Sécurité
+
+- Toutes les entrées utilisateur sont validées côté serveur avec Zod (`src/lib/validation.ts`, `src/lib/admin/schemas.ts`), y compris les requêtes d'authentification.
+- Limitation des tentatives sur la connexion, l'inscription, les codes et la réinitialisation.
+- En-têtes CSP, HSTS, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` (`next.config.ts`).
+- Espace admin : rôle vérifié dans chaque page et chaque action serveur ; un non-admin reçoit une 404.
+- Cookies de session sécurisés en HTTPS, sessions révoquées après une suspension ou un changement de mot de passe.
