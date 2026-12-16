@@ -167,8 +167,9 @@ export function LoginForm({ social }: { social: Social }) {
       }
       return;
     }
-    router.replace(safeRedirectPath(next, "/boosters"));
-    router.refresh();
+    // Rechargement complet : aucune page en cache d'une autre session.
+    // Rechargement complet voulu (cache de session).
+    window.location.assign(safeRedirectPath(next, "/boosters"));
   }
 
   return (
@@ -185,6 +186,11 @@ export function LoginForm({ social }: { social: Social }) {
           </>
         }
       >
+        {params.get("reinitialise") === "1" && !formError && (
+          <p role="status" className="rounded-[14px] bg-succes-fond p-4 text-corps-m text-succes">
+            Mot de passe modifié. Tu peux te connecter.
+          </p>
+        )}
         {formError && <FormAlert>{formError}</FormAlert>}
         <Field label="Adresse e-mail" name="email" type="email" autoComplete="email" inputMode="email" maxLength={254} error={errors.email} />
         <Field
@@ -212,7 +218,6 @@ export function LoginForm({ social }: { social: Social }) {
 const RESEND_DELAY = 60;
 
 export function OtpForm() {
-  const router = useRouter();
   const params = useSearchParams();
   const email = emailSchema.safeParse(params.get("email"));
   const [digits, setDigits] = useState<string[]>(Array(6).fill(""));
@@ -269,8 +274,8 @@ export function OtpForm() {
       inputs.current[0]?.focus();
       return;
     }
-    router.replace("/bienvenue/profil");
-    router.refresh();
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- rechargement voulu (cache de session)
+    window.location.assign("/bienvenue/profil");
   }
 
   async function resend() {

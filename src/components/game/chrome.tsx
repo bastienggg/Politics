@@ -40,15 +40,20 @@ export function Balance({ tokens }: { tokens: number }) {
 }
 
 /** En-tête des onglets : titre, solde et cloche. */
-export function TabHeader({ title, tokens }: { title: string; tokens: number }) {
+export function TabHeader({ title, tokens, unread = 0 }: { title: string; tokens: number; unread?: number }) {
   return (
     <header className="flex items-center justify-between px-5 pt-2 pb-3">
       <h1 className="text-titre-l text-encre-900">{title}</h1>
       <div className="flex items-center gap-2">
         <Balance tokens={tokens} />
-        <span className="flex size-10 items-center justify-center rounded-full bg-white text-encre-900" aria-hidden>
+        <Link
+          href="/notifications"
+          aria-label={unread ? `Notifications, ${unread} non lue${unread > 1 ? "s" : ""}` : "Notifications"}
+          className="relative flex size-10 items-center justify-center rounded-full bg-white text-encre-900"
+        >
           <Bell className="size-5" strokeWidth={2} />
-        </span>
+          {unread > 0 && <span className="absolute top-2 right-2.5 size-2.5 rounded-full border-2 border-white bg-erreur" />}
+        </Link>
       </div>
     </header>
   );

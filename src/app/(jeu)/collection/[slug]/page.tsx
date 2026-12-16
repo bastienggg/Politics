@@ -16,7 +16,11 @@ const findCard = async (slug: string) => (await getCatalogue()).find((c) => c.sl
 
 export async function generateMetadata({ params }: PageProps<"/collection/[slug]">): Promise<Metadata> {
   const card = await findCard((await params).slug);
-  return { title: card?.name ?? "Carte" };
+  if (!card) return { title: "Carte" };
+  // Pas de nom dans l'onglet tant que la carte n'est pas obtenue.
+  const user = await getPlayer();
+  const owned = (await getOwned(user.id)).has(card.id);
+  return { title: owned ? card.name : `N° ${String(card.number).padStart(3, "0")}` };
 }
 
 const dateFr = (d: Date) => d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
@@ -40,7 +44,7 @@ export default async function CardSheetPage({ params, searchParams }: PageProps<
             <span className="font-affiche text-affiche-l text-encre-900">?</span>
             <span className="text-titre-s text-encre-900">Pas encore dans ta collection</span>
             <span className="text-corps-m">
-              Une carte {rarity.label.toLowerCase()} : {Math.round(rarity.probability * 100)} % des tirages.
+              Carte {rarity.label.toLowerCase()} : {Math.round(rarity.probability * 100)} % des cartes tirées sont de cette rareté.
             </span>
           </div>
           <Link href="/boosters" className={cn(button.base, button.primary, button.l)}>

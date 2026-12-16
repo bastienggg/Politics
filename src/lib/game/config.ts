@@ -3,12 +3,15 @@ import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 /** Règles du jeu, reprises de l'écran « Règles et probabilités ». */
 export const GAME = {
   cardsPerBooster: 5,
-  /** Un booster offert toutes les 3 heures. */
-  boosterIntervalMs: 3 * 60 * 60 * 1000,
-  /** Nombre maximal de boosters du minuteur gardés en stock. */
-  maxStoredBoosters: 4,
+  /** Un lot de boosters offert toutes les 2 heures. */
+  boosterIntervalMs: 2 * 60 * 60 * 1000,
+  /** Boosters par lot. */
+  boostersPerGrant: 5,
+  /** Nombre maximal de boosters du minuteur gardés en stock (un lot). */
+  maxStoredBoosters: 5,
   welcomeTokens: 200,
-  welcomeBoosters: 1,
+  /** Un lot complet à l'inscription. */
+  welcomeBoosters: 5,
   /** Frais de marché retenus au vendeur. */
   marketFeeRate: 0.05,
   listingDurationsDays: [1, 3, 7] as const,

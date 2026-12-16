@@ -22,7 +22,7 @@ export default async function ProfilPage() {
 
   return (
     <>
-      <TabHeader title="Profil" tokens={user.tokens} />
+      <TabHeader title="Profil" tokens={user.tokens} unread={user.unread} />
       <div className="flex flex-col gap-4 px-6 pb-5">
         <section className="flex items-center gap-4 rounded-[20px] bg-white p-4">
           <EmblemAvatar emblem={emblem} size={72} />

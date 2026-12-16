@@ -35,7 +35,7 @@ export default async function Home() {
       <div className="flex flex-1 flex-col justify-end gap-3.5 px-6 pt-3 pb-6">
         <h1 className="font-affiche text-affiche-l text-white">Les figures politiques françaises, à collectionner</h1>
         <p className="text-corps-l text-kraft-300">
-          Un booster gratuit toutes les 3 heures. De Jean Jaurès à Simone Veil, complète l’hémicycle.
+          5 boosters gratuits toutes les 2 heures. De Jean Jaurès à Simone Veil, complète l’hémicycle.
         </p>
       </div>
       <div className="flex flex-col items-center gap-2.5 px-6 pt-3" style={{ paddingBottom: "max(34px, env(safe-area-inset-bottom))" }}>

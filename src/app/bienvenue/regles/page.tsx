@@ -12,7 +12,7 @@ export const instant = false;
 export const metadata: Metadata = { title: "Comment jouer" };
 
 const STEPS = [
-  { title: "Dépouille des boosters", text: "Un nouveau toutes les 3 heures, 5 cartes dans chaque enveloppe." },
+  { title: "Dépouille des boosters", text: "5 nouveaux boosters toutes les 2 heures, 5 cartes dans chaque enveloppe." },
   { title: "Remplis l’hémicycle", text: "120 personnalités à réunir, de la Révolution à aujourd’hui." },
   { title: "Achète et vends", text: "Échange tes doublons contre des jetons sur le marché." },
 ];

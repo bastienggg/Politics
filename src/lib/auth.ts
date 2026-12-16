@@ -133,7 +133,7 @@ export const auth = betterAuth({
   databaseHooks: {
     user: {
       create: {
-        // Bonus de bienvenue : 200 jetons et un booster.
+        // Bonus de bienvenue : 200 jetons et un lot de 5 boosters.
         after: async (user) => {
           await db.$transaction([
             db.user.update({

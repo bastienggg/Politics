@@ -50,7 +50,7 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
 
   return (
     <>
-      <TabHeader title="Collection" tokens={user.tokens} />
+      <TabHeader title="Collection" tokens={user.tokens} unread={user.unread} />
       <div className="flex flex-col gap-4 px-6 pb-5">
         <section className="flex flex-col items-center gap-1 rounded-[20px] bg-white px-5 pt-5 pb-4">
           <Hemicycle
@@ -81,7 +81,7 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
             {visible.length === 0 ? (
               <p className="py-8 text-center text-corps-m text-encre-600">Aucune carte ne correspond à ces filtres.</p>
             ) : (
-              <ul className="grid grid-cols-3 justify-items-center gap-x-2.5 gap-y-3">
+              <ul className="-mx-2 grid grid-cols-3 justify-items-center gap-x-2 gap-y-3">
                 {visible.map((card) => {
                   const q = owned.get(card.id)?.quantity ?? 0;
                   return (

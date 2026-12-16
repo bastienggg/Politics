@@ -162,8 +162,13 @@ export function Card({
           </div>
           <p className="truncate font-affiche text-affiche-l text-encre-900">{card.lastName}</p>
           <div className="flex min-h-0 flex-1 flex-col gap-[3px] pt-1 text-[13px]">
-            {card.role && <p className="truncate text-libelle-s text-encre-900">{card.role}</p>}
-            {card.summary && <p className="line-clamp-3 text-corps-s text-encre-600">{card.summary}</p>}
+            {/* Une fonction longue prend deux lignes, le résumé en perd une. */}
+            {card.role && <p className="line-clamp-2 text-libelle-s text-encre-900">{card.role}</p>}
+            {card.summary && (
+              <p className={cn("text-corps-s text-encre-600", (card.role?.length ?? 0) > 40 ? "line-clamp-2" : "line-clamp-3")}>
+                {card.summary}
+              </p>
+            )}
           </div>
           <div className="flex items-center justify-between gap-2">
             <SideBadge side={card.side} />

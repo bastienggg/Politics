@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BackHeader } from "@/components/game/chrome";
+import { HistoryBack } from "@/components/game/history-back";
 import { RarityDots } from "@/components/game/card";
 import type { Rarity } from "@/generated/prisma/enums";
 import { GAME, RARITIES } from "@/lib/game/config";
@@ -10,11 +10,15 @@ export const metadata: Metadata = { title: "Règles et probabilités" };
 export default function ReglesPage() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col gap-5 bg-papier pb-10">
-      <BackHeader title="Règles et probabilités" href="/" />
+      <header className="flex items-center gap-2 px-5 py-2">
+        <HistoryBack />
+        <h1 className="min-w-0 flex-1 truncate text-center text-titre-s text-encre-900">Règles et probabilités</h1>
+        <span className="size-11 shrink-0" />
+      </header>
       <section className="flex flex-col gap-2 px-6">
         <h2 className="text-titre-s text-encre-900">Les boosters</h2>
         <p className="text-corps-m text-encre-600">
-          Un booster gratuit toutes les 3 heures, jusqu’à {GAME.maxStoredBoosters} en stock. Chaque booster contient{" "}
+          Un lot de {GAME.boostersPerGrant} boosters gratuits toutes les 2 heures, jusqu’à {GAME.maxStoredBoosters} en stock. Chaque booster contient{" "}
           {GAME.cardsPerBooster} personnalités différentes. Aucun achat en argent réel n’est possible.
         </p>
       </section>
@@ -22,15 +26,16 @@ export default function ReglesPage() {
         <h2 className="text-titre-s text-encre-900">Probabilités par carte</h2>
         <dl className="flex flex-col divide-y divide-bordure rounded-[20px] bg-white px-4">
           {(Object.keys(RARITIES) as Rarity[]).map((r) => (
-            <div key={r} className="flex items-center justify-between py-3">
+            <div key={r} className="flex items-center justify-between gap-3 py-3">
               <dt className="flex items-center gap-2.5 text-libelle-m text-encre-900">
                 <span className="rounded-full bg-encre-900 px-2 py-1.5">
                   <RarityDots rarity={r} height={6} />
                 </span>
                 {RARITIES[r].label}
               </dt>
-              <dd className="text-corps-m text-encre-600">
-                {Math.round(RARITIES[r].probability * 100)} % · vente rapide {RARITIES[r].quickSellPrice} jetons
+              <dd className="flex flex-col items-end">
+                <span className="text-libelle-m text-encre-900">{Math.round(RARITIES[r].probability * 100)} %</span>
+                <span className="text-corps-s text-encre-600">vente rapide {RARITIES[r].quickSellPrice} jetons</span>
               </dd>
             </div>
           ))}

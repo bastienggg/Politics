@@ -26,7 +26,7 @@ export default async function BoostersPage() {
 
   return (
     <>
-      <TabHeader title="Boosters" tokens={tokens} />
+      <TabHeader title="Boosters" tokens={tokens} unread={user.unread} />
       <div className="flex flex-1 flex-col gap-3.5 px-6 pt-1 pb-5">
         {daily.grantedToday && (
           <p role="status" className="rounded-[14px] bg-succes-fond px-4 py-3 text-libelle-s text-succes">
@@ -65,7 +65,7 @@ function Stock({ stock }: { stock: number }) {
 function Ready({ stock, nextAt }: { stock: number; nextAt: Date | null }) {
   return (
     <>
-      <div className="relative -mx-6 flex h-[380px] items-start justify-center overflow-hidden pt-1">
+      <div className="relative -mx-6 flex h-[392px] items-start justify-center overflow-hidden pt-3">
         <img src="/ui/hemicycle-fond.svg" alt="" className="pointer-events-none absolute top-[-10px] left-1/2 h-[287.5px] w-[560px] max-w-none -translate-x-1/2" />
         <Link href="/boosters/ouverture" aria-label="Ouvrir un booster" className="relative transition active:scale-95">
           <BoosterEnvelope />
@@ -77,7 +77,7 @@ function Ready({ stock, nextAt }: { stock: number; nextAt: Date | null }) {
             {stock} booster{stock > 1 ? "s" : ""} en stock
           </p>
           <p className="text-corps-m text-encre-600">
-            {nextAt ? <NextBoosterIn at={nextAt.toISOString()} /> : "Stock plein : ouvre-les pour relancer le minuteur"}
+            {nextAt ? <NextBoosterIn at={nextAt.toISOString()} /> : "Stock plein, minuteur en pause"}
           </p>
         </div>
         <Stock stock={stock} />
