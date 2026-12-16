@@ -1,21 +1,69 @@
+# Production (VPS) : docker compose up -d --build
+# L'app n'expose aucun port : Caddy la joint sur le réseau « web » (politics:3000).
+# La base n'est que sur le réseau interne, jamais exposée.
+
 services:
+  politics:
+    build:
+      context: .
+      target: runner
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://politics:${DB_PASSWORD}@db:5432/politics?schema=public
+    depends_on:
+      db:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    networks: [web, internal]
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /app/.next/cache
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+
+  # Applique les migrations Prisma avant chaque démarrage de l'app.
+  migrate:
+    build:
+      context: .
+      target: tools
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://politics:${DB_PASSWORD}@db:5432/politics?schema=public
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [internal]
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+
   db:
-    image: postgres:17-alpine
-    container_name: politics-db
+    image: postgres:17
     restart: unless-stopped
     environment:
       POSTGRES_USER: politics
-      POSTGRES_PASSWORD: politics
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
       POSTGRES_DB: politics
-    ports:
-      - "5433:5432"
     volumes:
-      - politics-db:/var/lib/postgresql/data
+      - db_data:/var/lib/postgresql/data
+    networks: [internal]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U politics -d politics"]
       interval: 5s
       timeout: 5s
       retries: 10
+    security_opt:
+      - no-new-privileges:true
 
 volumes:
-  politics-db:
+  db_data:
+
+networks:
+  web:
+    external: true
+  internal:
+    internal: true
