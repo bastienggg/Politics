@@ -1,12 +1,12 @@
 import Image from "next/image";
-import type { PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { Country, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import type { CardData } from "@/lib/game/cards";
-import { SIDES } from "@/lib/game/config";
+import { COUNTRIES, RARITIES, SIDES } from "@/lib/game/config";
 import { cn } from "@/lib/utils";
 
 /*
  * Carte à collectionner, d'après le composant Figma « Carte » (300 × 430).
- * Bord = couleur du panneau. Rareté = cadre + motif + points. La photo libre
+ * Bord = couleur du panneau. Rareté = cadre + motif + pastille nommée. La photo libre
  * de droits remplace l'objet illustré, comme prévu dans la maquette.
  */
 
@@ -79,6 +79,24 @@ export function RarityDots({ rarity, height = 7 }: { rarity: Rarity; height?: nu
   return <img src={src} alt="" width={(width * height) / 7} height={height} className="block shrink-0" />;
 }
 
+/** Pastille de rareté en toutes lettres, aux couleurs du cadre. */
+export const RARITY_PILL: Record<Rarity, string> = {
+  COMMUNE: "bg-rarete-commune text-encre-900",
+  RARE: "bg-rarete-rare text-encre-900",
+  EPIQUE: "bg-rarete-epique text-white",
+  LEGENDAIRE: "bg-rarete-legendaire text-encre-900",
+};
+
+/** Drapeau d'une carte étrangère (rien pour la France). */
+export function CountryFlag({ country, className }: { country: Country; className?: string }) {
+  if (country === "FRANCE") return null;
+  return (
+    <span role="img" aria-label={COUNTRIES[country].label} title={COUNTRIES[country].label} className={className}>
+      {COUNTRIES[country].flag}
+    </span>
+  );
+}
+
 export function SideBadge({ side, small = false }: { side: PoliticalSide; small?: boolean }) {
   return (
     <span
@@ -148,11 +166,13 @@ export function Card({
       >
         <div className="relative h-[208px] w-full overflow-hidden rounded-t-[12px]">
           <CardArt card={card} sizes={`${Math.ceil(width * 0.95)}px`} priority={priority} />
-          <span className="absolute top-2.5 left-2.5 rounded-full bg-encre-900 px-[9px] py-1 text-libelle-xs text-white">
+          <span className="absolute top-2.5 left-2.5 flex items-center gap-1 rounded-full bg-encre-900 px-[9px] py-1 text-libelle-xs text-white">
             N° {String(card.number).padStart(3, "0")}
+            <CountryFlag country={card.country} className="text-[12px] leading-none" />
           </span>
-          <span className="absolute top-2.5 right-2.5 rounded-full bg-encre-900 px-[9px] py-[7px]">
+          <span className="absolute top-2.5 right-2.5 flex items-center gap-1.5 rounded-full bg-encre-900 py-1 pr-2.5 pl-2 text-libelle-xs text-white">
             <RarityDots rarity={card.rarity} />
+            {RARITIES[card.rarity].label}
           </span>
         </div>
         <div className="flex h-[206px] flex-col rounded-b-[12px] bg-white px-3.5 pt-2.5 pb-3">
