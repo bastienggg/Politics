@@ -50,6 +50,9 @@ export default async function CardSheetPage({ params, searchParams }: PageProps<
           <Link href="/boosters" className={cn(button.base, button.primary, button.l)}>
             Ouvrir un booster
           </Link>
+          <Link href={`/marche?q=${encodeURIComponent(card.shortName)}`} className="-mt-2 py-2 text-libelle-l text-tampon-500">
+            Chercher au marché
+          </Link>
         </div>
       </>
     );
@@ -98,11 +101,16 @@ export default async function CardSheetPage({ params, searchParams }: PageProps<
               <Row label="Vente rapide" value={`${rarity.quickSellPrice} jetons`} />
               <Row label="Obtenue le" value={dateFr(owned.firstObtainedAt)} />
             </dl>
-            {owned.quantity > 1 && (
-              <Link href="/collection/doublons" className={cn(button.base, button.primary, button.l)}>
-                Vendre un exemplaire
+            <div className="flex flex-col items-center gap-1">
+              <Link href={`/marche/vendre/${card.slug}`} className={cn(button.base, button.primary, button.l)}>
+                Vendre au marché
               </Link>
-            )}
+              {owned.quantity > 1 && (
+                <Link href="/collection/doublons" className="py-2 text-libelle-l text-tampon-500">
+                  Vente rapide des doublons
+                </Link>
+              )}
+            </div>
           </>
         ) : (
           <>

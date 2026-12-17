@@ -1,6 +1,7 @@
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, updateTag } from "next/cache";
+import { CATALOGUE_TAG } from "@/lib/game/cards";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { Prisma } from "@/generated/prisma/client";
@@ -60,7 +61,8 @@ export async function savePersonality(_prev: ActionState, form: FormData): Promi
       const created = await db.personality.create({
         data: { ...values, career: { create: steps } },
       });
-      revalidatePath("/admin/cartes");
+      updateTag(CATALOGUE_TAG);
+  revalidatePath("/admin/cartes");
       redirect(`/admin/cartes/${created.id}?cree=1`);
     }
   } catch (e) {
@@ -68,6 +70,7 @@ export async function savePersonality(_prev: ActionState, form: FormData): Promi
     throw e;
   }
 
+  updateTag(CATALOGUE_TAG);
   revalidatePath("/admin/cartes");
   return { ok: true, message: "Carte enregistrée." };
 }
@@ -80,6 +83,7 @@ export async function setPersonalityRarity(form: FormData) {
   });
   if (!parsed.success) return;
   await db.personality.update({ where: { id: parsed.data.id }, data: { rarity: parsed.data.rarity } });
+  updateTag(CATALOGUE_TAG);
   revalidatePath("/admin/cartes");
 }
 
@@ -95,6 +99,7 @@ export async function deletePersonality(_prev: ActionState, form: FormData): Pro
     }
     throw e;
   }
+  updateTag(CATALOGUE_TAG);
   revalidatePath("/admin/cartes");
   redirect("/admin/cartes");
 }

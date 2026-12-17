@@ -7,6 +7,7 @@ import { Prisma } from "@/generated/prisma/client";
 import { db } from "@/lib/db";
 import { EMBLEM_IDS } from "@/lib/game/config";
 import { NoBoosterError, openBooster, quickSell, QuickSellError } from "@/lib/game/engine";
+import { buyListing, cancelListing, createListing, InsufficientTokensError, MarketError, PRICE_MAX, PRICE_MIN } from "@/lib/game/market";
 import { requireOnboardedUser, requireUser } from "@/lib/session";
 import { fieldErrors, usernameSchema } from "@/lib/validation";
 
@@ -105,4 +106,62 @@ export async function quickSellAction(items: unknown): Promise<GameActionState> 
     if (e instanceof QuickSellError) return { message: e.message };
     throw e;
   }
+}
+
+// ─────────────────────────────────────────────────────────────
+// Marché entre joueurs
+// ─────────────────────────────────────────────────────────────
+
+const idSchema = z.string().regex(/^[a-z0-9]{10,40}$/);
+
+const listingSchema = z.object({
+  personalityId: idSchema,
+  price: z.coerce.number().int().min(PRICE_MIN, "Prix trop bas.").max(PRICE_MAX, "Prix trop élevé."),
+  days: z.coerce.number().int(),
+});
+
+export async function createListingAction(_prev: GameActionState, form: FormData): Promise<GameActionState> {
+  const user = await requireOnboardedUser();
+  const parsed = listingSchema.safeParse({ personalityId: form.get("personalityId"), price: form.get("price"), days: form.get("days") });
+  if (!parsed.success) return { message: parsed.error.issues[0].message };
+  try {
+    await createListing(user.id, parsed.data.personalityId, parsed.data.price, parsed.data.days);
+  } catch (e) {
+    if (e instanceof MarketError) return { message: e.message };
+    throw e;
+  }
+  revalidatePath("/marche");
+  revalidatePath("/collection");
+  redirect(`/marche?onglet=ventes&nouvelle=${parsed.data.personalityId}`);
+}
+
+export async function cancelListingAction(listingId: string): Promise<GameActionState> {
+  const user = await requireOnboardedUser();
+  if (!idSchema.safeParse(listingId).success) return { message: "Annonce introuvable." };
+  try {
+    await cancelListing(user.id, listingId);
+  } catch (e) {
+    if (e instanceof MarketError) return { message: e.message };
+    throw e;
+  }
+  revalidatePath("/marche");
+  revalidatePath("/collection");
+  return { ok: true, message: "Annonce retirée, la carte est revenue dans ta collection." };
+}
+
+export type BuyState = { error?: string; missing?: number };
+
+export async function buyListingAction(listingId: string): Promise<BuyState> {
+  const user = await requireOnboardedUser();
+  if (!idSchema.safeParse(listingId).success) return { error: "Annonce introuvable." };
+  try {
+    await buyListing(user.id, listingId);
+  } catch (e) {
+    if (e instanceof InsufficientTokensError) return { missing: e.missing };
+    if (e instanceof MarketError) return { error: e.message };
+    throw e;
+  }
+  revalidatePath("/marche");
+  revalidatePath("/collection");
+  redirect(`/achat/${listingId}`);
 }

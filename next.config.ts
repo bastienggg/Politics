@@ -31,6 +31,8 @@ const securityHeaders = [
   { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
 ];
 
+const assetCache = [{ key: "Cache-Control", value: "public, max-age=604800, stale-while-revalidate=86400" }];
+
 const nextConfig: NextConfig = {
   output: "standalone",
   poweredByHeader: false,
@@ -38,12 +40,22 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   images: {
     remotePatterns: [{ protocol: "https", hostname: "upload.wikimedia.org" }],
+    // Les portraits Wikimedia ne changent pas : version optimisée gardée 30 jours.
+    minimumCacheTTL: 60 * 60 * 24 * 30,
+    // Tailles réellement affichées (mini 62 à 140 px, grande carte jusqu'à 300 px, en 2x et 3x).
+    imageSizes: [64, 96, 128, 160, 256, 320, 384],
+    deviceSizes: [640, 828, 1080],
   },
   experimental: {
     serverActions: { bodySizeLimit: "200kb" },
   },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // Illustrations et icônes de l'interface : rarement modifiées, gardées une semaine.
+      { source: "/ui/:path*", headers: assetCache },
+      { source: "/:file(icon-192\\.png|icon-512\\.png|icon-maskable-512\\.png)", headers: assetCache },
+    ];
   },
   turbopack: {
     rules: {
