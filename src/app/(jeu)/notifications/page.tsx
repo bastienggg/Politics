@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Bell, ChevronRight } from "lucide-react";
-import { BackHeader } from "@/components/game/chrome";
+import { BackHeader, narrow } from "@/components/game/chrome";
 import { db } from "@/lib/db";
 import { getPlayer } from "@/lib/game/player";
 import { cn } from "@/lib/utils";
@@ -28,7 +28,7 @@ export default async function NotificationsPage() {
   }
 
   return (
-    <>
+    <div className={narrow}>
       <BackHeader title="Notifications" href="/boosters" />
       <div className="flex flex-col gap-2.5 px-6 pt-2">
         {items.length === 0 ? (
@@ -61,6 +61,6 @@ export default async function NotificationsPage() {
           })
         )}
       </div>
-    </>
+    </div>
   );
 }
