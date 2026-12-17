@@ -1,5 +1,6 @@
 import "server-only";
 import { cache } from "react";
+import { cacheLife, cacheTag } from "next/cache";
 import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import { db } from "@/lib/db";
 import { SIDES } from "@/lib/game/config";
@@ -50,7 +51,17 @@ function summarize(biography: string | null) {
 }
 
 /** Toutes les cartes du jeu, numérotées dans l'ordre de l'hémicycle (gauche → droite). */
-export const getCatalogue = cache(async (): Promise<CardData[]> => {
+/** Étiquette du cache du catalogue, invalidée par l'admin à chaque modification de carte. */
+export const CATALOGUE_TAG = "catalogue";
+
+/**
+ * Catalogue en cache serveur : il ne change qu'avec l'admin, inutile de
+ * relire 120 fiches et leurs carrières à chaque page.
+ */
+async function loadCatalogue(): Promise<CardData[]> {
+  "use cache";
+  cacheTag(CATALOGUE_TAG);
+  cacheLife("days");
   const rows = await db.personality.findMany({
     select: {
       id: true,
@@ -89,7 +100,9 @@ export const getCatalogue = cache(async (): Promise<CardData[]> => {
       imageUrl: p.imageUrl,
     };
   });
-});
+}
+
+export const getCatalogue = cache(loadCatalogue);
 
 export const formatNumber = (n: number) => `N° ${String(n).padStart(3, "0")}`;
 
