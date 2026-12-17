@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Minus, Plus } from "lucide-react";
 import { quickSellAction } from "@/lib/game/actions";
 import type { CardData } from "@/lib/game/cards";
+import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 import { CardMini } from "./card-mini";
 import { button, TokenIcon } from "./chrome";
@@ -26,6 +27,7 @@ export function DuplicateSeller({ rows }: { rows: Row[] }) {
     startTransition(async () => {
       const res = await quickSellAction(rows.map((r) => ({ personalityId: r.card.id, quantity: qty[r.card.id] ?? 0 })));
       setMessage({ ok: !!res.ok, text: res.message ?? "" });
+      play(res.ok ? "coin" : "error");
       if (res.ok) router.refresh();
     });
   }

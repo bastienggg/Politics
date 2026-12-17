@@ -7,6 +7,7 @@ import { CardMini } from "@/components/game/card-mini";
 import { button, formatTokens } from "@/components/game/chrome";
 import { buyListingAction } from "@/lib/game/actions";
 import type { CardData } from "@/lib/game/cards";
+import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 import { Price, sheetPanel } from "./market-ui";
 
@@ -30,6 +31,7 @@ export function BuyPanel({ listingId, price, balance, card }: { listingId: strin
         setSheet("missing");
       } else if (r?.error) {
         setError(r.error);
+        play("error");
       }
     });
   }

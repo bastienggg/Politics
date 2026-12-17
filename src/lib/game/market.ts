@@ -2,6 +2,7 @@ import "server-only";
 import type { Prisma } from "@/generated/prisma/client";
 import { db } from "@/lib/db";
 import { GAME, RARITIES } from "@/lib/game/config";
+import { sendPush } from "@/lib/push";
 
 type Tx = Prisma.TransactionClient;
 
@@ -89,7 +90,7 @@ export class InsufficientTokensError extends MarketError {
 
 /** Achète une annonce : jetons du vendeur (moins les frais), carte à l'acheteur. */
 export async function buyListing(buyerId: string, listingId: string) {
-  return db.$transaction(async (tx) => {
+  const result = await db.$transaction(async (tx) => {
     const [listing] = await tx.$queryRaw<
       { sellerId: string; personalityId: string; status: string; price: number; fee: number; expiresAt: Date }[]
     >`SELECT "sellerId", "personalityId", status, price, fee, "expiresAt" FROM "Listing" WHERE id = ${listingId} FOR UPDATE`;
@@ -131,8 +132,18 @@ export async function buyListing(buyerId: string, listingId: string) {
         href: "/marche?onglet=ventes",
       },
     });
-    return { slug: personality.slug, tokensLeft: buyer.tokens - listing.price };
+    return {
+      slug: personality.slug,
+      tokensLeft: buyer.tokens - listing.price,
+      push: { sellerId: listing.sellerId, title: `Ta carte ${personality.name} est vendue`, earned },
+    };
   });
+  await sendPush(result.push.sellerId, "ventes", {
+    title: result.push.title,
+    body: `+${result.push.earned} jetons`,
+    href: "/marche?onglet=ventes",
+  });
+  return { slug: result.slug, tokensLeft: result.tokensLeft };
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -147,7 +158,7 @@ export async function settleExpiredListings(now = new Date()) {
     take: 200,
   });
   for (const { id } of due) {
-    await db.$transaction(async (tx) => {
+    const expired = await db.$transaction(async (tx) => {
       const [listing] = await tx.$queryRaw<{ sellerId: string; personalityId: string; status: string }[]>`
         SELECT "sellerId", "personalityId", status FROM "Listing" WHERE id = ${id} FOR UPDATE SKIP LOCKED`;
       if (!listing || listing.status !== "ACTIVE") return;
@@ -164,7 +175,15 @@ export async function settleExpiredListings(now = new Date()) {
           href: "/marche?onglet=ventes",
         },
       });
+      return { sellerId: listing.sellerId, name: p.name };
     });
+    if (expired) {
+      await sendPush(expired.sellerId, "ventes", {
+        title: `Annonce expirée : ${expired.name}`,
+        body: "La carte est revenue dans ta collection.",
+        href: "/marche?onglet=ventes",
+      });
+    }
   }
 }
 

@@ -3,6 +3,7 @@
 import { useState, useTransition } from "react";
 import { cancelListingAction } from "@/lib/game/actions";
 import { button } from "@/components/game/chrome";
+import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
 /** Bouton « Retirer » d'une annonce en cours, avec confirmation. */
@@ -27,6 +28,7 @@ export function CancelListingButton({ id }: { id: string }) {
           start(async () => {
             const r = await cancelListingAction(id);
             if (!r.ok) setError(r.message);
+            else play("tap");
           })
         }
         className={cn(button.base, "h-10 bg-erreur px-4 text-libelle-m text-white")}

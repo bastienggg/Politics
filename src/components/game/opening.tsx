@@ -4,6 +4,7 @@ import { useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import { X } from "lucide-react";
 import { openBoosterAction } from "@/lib/game/actions";
+import { play } from "@/lib/sound";
 import { BoosterEnvelope } from "./booster";
 
 /** 10 Ouverture : glisser vers le haut ou toucher l'enveloppe. */
@@ -19,10 +20,12 @@ export function OpeningScreen({ stock }: { stock: number }) {
     if (busy.current) return;
     busy.current = true;
     setError(null);
+    play("tear");
     startTransition(async () => {
       const res = await openBoosterAction();
       if (res?.error) {
         setError(res.error);
+        play("error");
         busy.current = false;
       }
     });
