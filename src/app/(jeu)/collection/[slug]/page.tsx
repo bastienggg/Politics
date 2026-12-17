@@ -5,7 +5,7 @@ import { Card, RarityBadge, SideBadge } from "@/components/game/card";
 import { button, BackHeader } from "@/components/game/chrome";
 import { db } from "@/lib/db";
 import { getCatalogue, getOwned } from "@/lib/game/cards";
-import { ERAS, RARITIES } from "@/lib/game/config";
+import { COUNTRIES, ERAS, RARITIES } from "@/lib/game/config";
 import { getPlayer } from "@/lib/game/player";
 import { cn } from "@/lib/utils";
 
@@ -117,7 +117,9 @@ export default async function CardSheetPage({ params, searchParams }: PageProps<
             <div className="flex flex-wrap items-center gap-2">
               <SideBadge side={card.side} />
               <RarityBadge rarity={card.rarity} label={rarity.label} />
-              <span className="text-libelle-xs text-encre-600">{ERAS[card.era].label}</span>
+              <span className="text-libelle-xs text-encre-600">
+                {card.country === "FRANCE" ? ERAS[card.era].label : `${COUNTRIES[card.country].flag} ${COUNTRIES[card.country].label}`}
+              </span>
               {card.party && <span className="text-libelle-xs text-encre-600">· {card.party}</span>}
             </div>
             {details.biography && <p className="text-corps-l whitespace-pre-line text-encre-900">{details.biography}</p>}

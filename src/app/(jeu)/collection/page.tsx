@@ -3,11 +3,12 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 import { CardMini, CardMissing } from "@/components/game/card-mini";
 import { button, TabHeader } from "@/components/game/chrome";
-import { CollectionFilters, type Filters } from "@/components/game/collection-filters";
+import { CollectionFilters } from "@/components/game/collection-filters";
 import { Hemicycle } from "@/components/game/hemicycle";
-import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import { getCatalogue, getOwned } from "@/lib/game/cards";
-import { ERAS, RARITIES, SIDES } from "@/lib/game/config";
+import { COUNTRIES, ERAS, RARITIES, SIDES } from "@/lib/game/config";
+import { type Filters, matches } from "@/lib/game/filters";
 import { getPlayer } from "@/lib/game/player";
 import { cn } from "@/lib/utils";
 
@@ -30,6 +31,7 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
     bord: pick<PoliticalSide>(sp.bord, SIDES),
     rarete: pick<Rarity>(sp.rarete, RARITIES),
     epoque: pick<Era>(sp.epoque, ERAS),
+    pays: pick<Country>(sp.pays, COUNTRIES),
     doublons: sp.doublons === "1",
   };
 
@@ -37,16 +39,13 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
   const total = catalogue.length;
   const pct = total ? Math.round((count / total) * 100) : 0;
 
-  const visible = catalogue.filter((c) => {
-    const q = owned.get(c.id)?.quantity ?? 0;
-    if (filters.vue === "obtenues" && q === 0) return false;
-    if (filters.vue === "manquantes" && q > 0) return false;
-    if (filters.bord.length && !filters.bord.includes(c.side)) return false;
-    if (filters.rarete.length && !filters.rarete.includes(c.rarity)) return false;
-    if (filters.epoque.length && !filters.epoque.includes(c.era)) return false;
-    if (filters.doublons && q < 2) return false;
-    return true;
-  });
+  const filterable = catalogue.map((c) => ({ ...c, quantity: owned.get(c.id)?.quantity ?? 0 }));
+  const visible = filterable.filter((c) => matches(filters, c));
+  // L'hémicycle se lit de gauche à droite, tous pays confondus.
+  const seats = [...catalogue]
+    .sort((a, b) => SIDES[a.side].order - SIDES[b.side].order)
+    .map((c) => ({ side: c.side, owned: owned.has(c.id) }));
+
 
   return (
     <>
@@ -54,7 +53,7 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
       <div className="flex flex-col gap-4 px-6 pb-5">
         <section className="flex flex-col items-center gap-1 rounded-[20px] bg-white px-5 pt-5 pb-4">
           <Hemicycle
-            seats={catalogue.map((c) => ({ side: c.side, owned: owned.has(c.id) }))}
+            seats={seats}
             className="w-full max-w-[320px]"
             label={`Hémicycle : ${count} sièges occupés sur ${total}`}
           />
@@ -77,7 +76,10 @@ export default async function CollectionPage({ searchParams }: PageProps<"/colle
           </section>
         ) : (
           <>
-            <CollectionFilters filters={filters} />
+            <CollectionFilters
+              filters={filters}
+              cards={filterable.map(({ side, rarity, era, country, quantity }) => ({ side, rarity, era, country, quantity }))}
+            />
             {visible.length === 0 ? (
               <p className="py-8 text-center text-corps-m text-encre-600">Aucune carte ne correspond à ces filtres.</p>
             ) : (

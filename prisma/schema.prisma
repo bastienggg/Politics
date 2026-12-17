@@ -26,6 +26,15 @@ enum PoliticalSide {
 }
 
 /// Rareté : probabilités 60 / 28 / 10 / 2 % (voir src/lib/game/config.ts).
+/// Pays de la personnalité (la France d'abord, puis les cartes internationales).
+enum Country {
+  FRANCE
+  ESPAGNE
+  ITALIE
+  ALLEMAGNE
+  ETATS_UNIS
+}
+
 enum Rarity {
   COMMUNE
   RARE
@@ -191,6 +200,7 @@ model Personality {
   /// Nom court pour les listes (« Veil »).
   shortName    String
   side         PoliticalSide
+  country      Country       @default(FRANCE)
   rarity       Rarity
   era          Era
   /// Parti ou famille politique affichée (« UDF »).
@@ -220,6 +230,7 @@ model Personality {
   showcase     ShowcaseSlot[]
 
   @@index([side])
+  @@index([country])
   @@index([rarity])
   @@index([era])
 }

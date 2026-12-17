@@ -4,7 +4,7 @@ import { startTransition, useActionState, useState } from "react";
 import type { CareerStep, Personality } from "@/generated/prisma/client";
 import { deletePersonality, savePersonality, type ActionState } from "@/lib/admin/actions";
 import { DangerButton, Feedback, Field, Panel, PrimaryButton, inputClass } from "@/components/admin/ui";
-import { eraOptions, rarityOptions, sideOptions } from "@/components/admin/labels";
+import { countryOptions, eraOptions, rarityOptions, sideOptions } from "@/components/admin/labels";
 
 type Props = { personality?: Personality & { career: CareerStep[] }; created?: boolean };
 
@@ -56,8 +56,8 @@ export function PersonalityForm({ personality: p, created }: Props) {
           </Field>
         </Panel>
 
-        <Panel className="grid gap-4 md:grid-cols-4">
-          <h2 className="text-titre-s md:col-span-4">Jeu</h2>
+        <Panel className="grid gap-4 md:grid-cols-5">
+          <h2 className="text-titre-s md:col-span-5">Jeu</h2>
           <Field label="Rareté" error={e.rarity}>
             <select name="rarity" defaultValue={p?.rarity ?? "COMMUNE"} className={inputClass}>
               {rarityOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
@@ -66,6 +66,11 @@ export function PersonalityForm({ personality: p, created }: Props) {
           <Field label="Bord politique" error={e.side}>
             <select name="side" defaultValue={p?.side ?? "CENTRE"} className={inputClass}>
               {sideOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+            </select>
+          </Field>
+          <Field label="Pays" error={e.country}>
+            <select name="country" defaultValue={p?.country ?? "FRANCE"} className={inputClass}>
+              {countryOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
             </select>
           </Field>
           <Field label="Époque" error={e.era}>

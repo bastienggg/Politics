@@ -20,6 +20,7 @@ type Row = {
   name: string;
   shortName: string;
   side: string;
+  country?: string;
   era: string;
   rarity: string;
   party: string | null;

@@ -4404,5 +4404,672 @@
     ],
     "rarity": "COMMUNE",
     "seatOrder": 11
+  },
+  {
+    "slug": "francisco-franco",
+    "name": "Francisco Franco",
+    "shortName": "Franco",
+    "side": "EXTREME_DROITE",
+    "country": "ESPAGNE",
+    "era": "TROISIEME_REPUBLIQUE",
+    "party": "Phalange",
+    "tagline": "Militaire et homme d'État espagnol",
+    "biography": "Francisco Franco Bahamonde, né le 4 décembre 1892 à Ferrol et mort le 20 novembre 1975 à Madrid, est un militaire et homme d'État espagnol. Chef du camp nationaliste à partir de 1936 pendant la guerre civile espagnole, il établit en Espagne, après la victoire franquiste en 1939, un régime dictatorial nommé État espagnol, qu'il dirige jusqu'à sa mort.",
+    "birthYear": 1892,
+    "deathYear": 1975,
+    "wikidataId": "Q29179",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Francisco_Franco",
+    "imageUrl": "/cartes/francisco-franco.webp",
+    "imageCredit": "Unknown author Unknown author — Wikimedia Commons",
+    "imageLicense": "CC0",
+    "notoriety": 119,
+    "career": [
+      {
+        "period": "1935–1936",
+        "title": "Chef d’état-major de l’armée"
+      },
+      {
+        "period": "1936–1975",
+        "title": "Chef de l’État espagnol"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "juan-carlos-ier",
+    "name": "Juan Carlos Ier",
+    "shortName": "Juan Carlos",
+    "side": "HORS_CLIVAGE",
+    "country": "ESPAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Couronne d’Espagne",
+    "tagline": "Roi d'Espagne de 1975 à 2014",
+    "biography": "Juan Carlos Ier, né le 5 janvier 1938 à Rome, est un monarque et un homme d'État espagnol, roi d'Espagne du 22 novembre 1975 jusqu'à son abdication le 18 juin 2014. Fils du prince Juan de Borbón, comte de Barcelone, et de María de las Mercedes de Borbón y Orleans, il est un petit-fils du roi Alphonse XIII et un membre de la branche espagnole de la maison de Bourbon.",
+    "birthYear": 1938,
+    "deathYear": null,
+    "wikidataId": "Q19943",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Juan_Carlos_Ier",
+    "imageUrl": "/cartes/juan-carlos-ier.webp",
+    "imageCredit": "Irekia — Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "notoriety": 110,
+    "career": [
+      {
+        "period": "1969–1975",
+        "title": "Prince d’Espagne"
+      },
+      {
+        "period": "1975–2014",
+        "title": "Roi d’Espagne"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "felipe-gonzalez",
+    "name": "Felipe González",
+    "shortName": "González",
+    "side": "GAUCHE",
+    "country": "ESPAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "PSOE",
+    "tagline": "Homme d'État espagnol",
+    "biography": "Felipe González Márquez, né le 5 mars 1942 à Dos Hermanas, est un homme d'État espagnol. En 1974, à l'âge de 32 ans, il est élu secrétaire général du Parti socialiste ouvrier espagnol, un poste qu'il conserve durant vingt-trois ans. Après avoir été, de facto, chef de l'opposition entre 1977 et 1982, il accède, à 40 ans, à la présidence du gouvernement.",
+    "birthYear": 1942,
+    "deathYear": null,
+    "wikidataId": "Q156799",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Felipe_Gonz%C3%A1lez",
+    "imageUrl": "/cartes/felipe-gonzalez.webp",
+    "imageCredit": "Ministerio de la Presidencia. Gobierno de España (Pool Moncloa) — Wikimedia Commons",
+    "imageLicense": "Attribution",
+    "notoriety": 60,
+    "career": [
+      {
+        "period": "1974–1997",
+        "title": "Secrétaire général du PSOE"
+      },
+      {
+        "period": "1982–1996",
+        "title": "Président du gouvernement d’Espagne"
+      }
+    ],
+    "rarity": "COMMUNE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "jose-maria-aznar",
+    "name": "José María Aznar",
+    "shortName": "Aznar",
+    "side": "DROITE",
+    "country": "ESPAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Parti populaire",
+    "tagline": "Homme d'État espagnol",
+    "biography": "José María Aznar López, né le 25 février 1953 à Madrid, est un homme d'État espagnol, ancien président du Parti populaire et président du gouvernement durant deux mandats, du 5 mai 1996 au 17 avril 2004.",
+    "birthYear": 1953,
+    "deathYear": null,
+    "wikidataId": "Q55637",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Aznar",
+    "imageUrl": "/cartes/jose-maria-aznar.webp",
+    "imageCredit": "Xavier Lejeune — Wikimedia Commons",
+    "imageLicense": "CC BY 4.0",
+    "notoriety": 66,
+    "career": [
+      {
+        "period": "1987–1989",
+        "title": "Président de la Junte de Castille-et-León"
+      },
+      {
+        "period": "1990–2004",
+        "title": "Président du Parti populaire"
+      },
+      {
+        "period": "1996–2004",
+        "title": "Président du gouvernement d’Espagne"
+      }
+    ],
+    "rarity": "COMMUNE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "pedro-sanchez",
+    "name": "Pedro Sánchez",
+    "shortName": "Sánchez",
+    "side": "GAUCHE",
+    "country": "ESPAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "PSOE",
+    "tagline": "Homme d'État espagnol",
+    "biography": "Pedro Sánchez Pérez-Castejón, né le 29 février 1972 à Madrid, est un homme d'État espagnol, membre du Parti socialiste ouvrier espagnol. Il est président du gouvernement depuis 2018. Après avoir été collaborateur du « numéro deux » du PSOE José Blanco puis conseiller municipal de Madrid, il siège au Congrès des députés entre 2009 et 2011 puis y revient en 2013, dans les deux cas à la faveur d'une démission.",
+    "birthYear": 1972,
+    "deathYear": null,
+    "wikidataId": "Q6070218",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pedro_S%C3%A1nchez",
+    "imageUrl": "/cartes/pedro-sanchez.webp",
+    "imageCredit": "Pool Moncloa/Fernando Calvo — Wikimedia Commons",
+    "imageLicense": "Attribution",
+    "notoriety": 89,
+    "career": [
+      {
+        "period": "depuis 2014",
+        "title": "Secrétaire général du PSOE"
+      },
+      {
+        "period": "depuis 2018",
+        "title": "Président du gouvernement d’Espagne"
+      }
+    ],
+    "rarity": "COMMUNE",
+    "seatOrder": 1
+  },
+  {
+    "slug": "giuseppe-garibaldi",
+    "name": "Giuseppe Garibaldi",
+    "shortName": "Garibaldi",
+    "side": "GAUCHE",
+    "country": "ITALIE",
+    "era": "REVOLUTION",
+    "party": "Risorgimento",
+    "tagline": "Révolutionnaire italien du XIXe siècle",
+    "biography": "Giuseppe Garibaldi, né Joseph Marie Garibaldi le 4 juillet 1807 à Nice et mort à Caprera le 2 juin 1882, est un général, homme politique et patriote italien. Il est considéré, avec Camillo Cavour, Victor-Emmanuel II et Giuseppe Mazzini, comme l’un des « pères de la patrie » italienne. Garibaldi est un personnage fondamental du Risorgimento italien, pour avoir personnellement conduit et combattu dans un grand nombre de campagnes militaires qui ont permis la constitution de l’Italie unifiée.",
+    "birthYear": 1807,
+    "deathYear": 1882,
+    "wikidataId": "Q539",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giuseppe_Garibaldi",
+    "imageUrl": "/cartes/giuseppe-garibaldi.webp",
+    "imageCredit": "In album: Cartes-de-visite portraits of U.S. Army officers, children, and others, p. 15, right. — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 113,
+    "career": [
+      {
+        "period": "1860",
+        "title": "Chef de l’expédition des Mille"
+      },
+      {
+        "period": "1861–1882",
+        "title": "Député au Parlement italien"
+      },
+      {
+        "period": "1871",
+        "title": "Député à l’Assemblée nationale française"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "benito-mussolini",
+    "name": "Benito Mussolini",
+    "shortName": "Mussolini",
+    "side": "EXTREME_DROITE",
+    "country": "ITALIE",
+    "era": "TROISIEME_REPUBLIQUE",
+    "party": "Parti national fasciste",
+    "tagline": "Dictateur et homme d'État italien",
+    "biography": "Benito Mussolini, né le 29 juillet 1883 à Predappio et mort le 28 avril 1945 à Giulino di Mezzegra, est un journaliste, idéologue et homme d'État d'extrême droite italien. Fondateur du fascisme, il dirige le royaume d'Italie en tant que dictateur entre 1922 et 1943, notamment lors de la participation italienne à la Seconde Guerre mondiale avec les autres forces de l'Axe.",
+    "birthYear": 1883,
+    "deathYear": 1945,
+    "wikidataId": "Q23559",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Benito_Mussolini",
+    "imageUrl": "/cartes/benito-mussolini.webp",
+    "imageCredit": "Auteur inconnu — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 155,
+    "career": [
+      {
+        "period": "1922–1943",
+        "title": "Président du Conseil du royaume d’Italie"
+      },
+      {
+        "period": "1943–1945",
+        "title": "Chef de la République sociale italienne"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "alcide-de-gasperi",
+    "name": "Alcide De Gasperi",
+    "shortName": "De Gasperi",
+    "side": "CENTRE",
+    "country": "ITALIE",
+    "era": "QUATRIEME_REPUBLIQUE",
+    "party": "Démocratie chrétienne",
+    "tagline": "Homme d'État italien",
+    "biography": "Alcide De Gasperi, aussi orthographié Degasperi, né le 3 avril 1881 à Pieve Tesino, dans l'actuelle province autonome de Trente, dans la région du Trentin-Haut-Adige, alors en Autriche-Hongrie et mort le 19 août 1954 à Sella di Valsugana, est un homme d'État italien. Après la Seconde Guerre mondiale, il fonde la Démocratie chrétienne. Président du Conseil de 1945 à 1953, soit huit mandats, il est considéré comme l'un des Pères de l'Europe, aux côtés de Robert Schuman, Jean Monnet, Johan Willem Beyen, Paul-Henri Spaak et Konrad Adenauer.",
+    "birthYear": 1881,
+    "deathYear": 1954,
+    "wikidataId": "Q153832",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Alcide_De_Gasperi",
+    "imageUrl": "/cartes/alcide-de-gasperi.webp",
+    "imageCredit": "Presidenza Del Consiglio Dei Ministri — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 71,
+    "career": [
+      {
+        "period": "1945–1953",
+        "title": "Président du Conseil des ministres"
+      },
+      {
+        "period": "1954",
+        "title": "Président de l’Assemblée commune de la CECA"
+      }
+    ],
+    "rarity": "COMMUNE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "silvio-berlusconi",
+    "name": "Silvio Berlusconi",
+    "shortName": "Berlusconi",
+    "side": "DROITE",
+    "country": "ITALIE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Forza Italia",
+    "tagline": "Homme d'affaires et homme d'État italien",
+    "biography": "Silvio Berlusconi, surnommé il Cavaliere, né le 29 septembre 1936 à Milan et mort le 12 juin 2023 dans la même ville, est un homme d'affaires et homme d'État italien, président du Conseil des ministres de 1994 à 1995, de 2001 à 2006 et de 2008 à 2011. Entré dans le monde des affaires à la fin des années 1960, il s'implique dans les secteurs immobilier, télévisuel et sportif.",
+    "birthYear": 1936,
+    "deathYear": 2023,
+    "wikidataId": "Q11860",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Silvio_Berlusconi",
+    "imageUrl": "/cartes/silvio-berlusconi.webp",
+    "imageCredit": "European People’s Party — Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "notoriety": 131,
+    "career": [
+      {
+        "period": "1994–2011",
+        "title": "Président du Conseil des ministres"
+      },
+      {
+        "period": "1994–2013",
+        "title": "Député"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "giorgia-meloni",
+    "name": "Giorgia Meloni",
+    "shortName": "Meloni",
+    "side": "EXTREME_DROITE",
+    "country": "ITALIE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Fratelli d’Italia",
+    "tagline": "Femme d'État italienne",
+    "biography": "Giorgia Meloni, née le 15 janvier 1977 à Rome, est une femme d'État italienne, présidente du Conseil des ministres depuis le 22 octobre 2022. Elle est la première femme à exercer cette fonction en Italie. Issue de la droite post-fasciste italienne, elle entre en politique adolescente au Mouvement social italien, puis poursuit son parcours dans l'Alliance nationale et dans Le Peuple de la liberté.",
+    "birthYear": 1977,
+    "deathYear": null,
+    "wikidataId": "Q451791",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Giorgia_Meloni",
+    "imageUrl": "/cartes/giorgia-meloni.webp",
+    "imageCredit": "Governo Italiano — Wikimedia Commons",
+    "imageLicense": "CC BY 3.0 it",
+    "notoriety": 111,
+    "career": [
+      {
+        "period": "2008–2011",
+        "title": "Ministre de la Jeunesse"
+      },
+      {
+        "period": "depuis 2014",
+        "title": "Présidente de Fratelli d’Italia"
+      },
+      {
+        "period": "depuis 2022",
+        "title": "Présidente du Conseil des ministres"
+      }
+    ],
+    "rarity": "COMMUNE",
+    "seatOrder": 1
+  },
+  {
+    "slug": "otto-von-bismarck",
+    "name": "Otto von Bismarck",
+    "shortName": "Bismarck",
+    "side": "DROITE",
+    "country": "ALLEMAGNE",
+    "era": "REVOLUTION",
+    "party": "Conservateurs",
+    "tagline": "Homme d'État allemand",
+    "biography": "Otto von Bismarck, duc de Lauenburg et prince de Bismarck, né le 1er avril 1815 à Schönhausen et mort le 30 juillet 1898 à Friedrichsruh, est un homme d'État prussien puis allemand. Il est à la fois ministre-président du royaume de Prusse de 1862 à 1890 et chancelier de la confédération de l'Allemagne du Nord de 1867 à 1871 avant d'accéder au poste de premier chancelier du nouvel Empire allemand en 1871, poste qu'il occupe jusqu'en 1890, tout en conservant sa place de ministre-président de Prusse.",
+    "birthYear": 1815,
+    "deathYear": 1898,
+    "wikidataId": "Q8442",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Otto_von_Bismarck",
+    "imageUrl": "/cartes/otto-von-bismarck.webp",
+    "imageCredit": "Jacques Pilartz — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 164,
+    "career": [
+      {
+        "period": "1862–1890",
+        "title": "Ministre-président de Prusse"
+      },
+      {
+        "period": "1871–1890",
+        "title": "Chancelier de l’Empire allemand"
+      }
+    ],
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "rosa-luxemburg",
+    "name": "Rosa Luxemburg",
+    "shortName": "Luxemburg",
+    "side": "EXTREME_GAUCHE",
+    "country": "ALLEMAGNE",
+    "era": "TROISIEME_REPUBLIQUE",
+    "party": "Ligue spartakiste",
+    "tagline": "Militante communiste et révolutionnaire allemande",
+    "biography": "Rosa Luxemburg, en polonais Róża Luksemburg, parfois retranscrit, à tort, en français, Rosa Luxembourg, née Rozalia Luksenburg le 5 mars 1871 à Zamość en Pologne et morte assassinée le 15 janvier 1919 à Berlin en Allemagne, est une militante socialiste et communiste, et une théoricienne marxiste. Née sujette polonaise de l'Empire russe, elle s'exile en Suisse pour suivre des études, puis prend la nationalité allemande afin de poursuivre en Allemagne son militantisme socialiste.",
+    "birthYear": 1871,
+    "deathYear": 1919,
+    "wikidataId": "Q7231",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Rosa_Luxemburg",
+    "imageUrl": "/cartes/rosa-luxemburg.webp",
+    "imageCredit": "Unknown author Unknown author — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 148,
+    "career": [
+      {
+        "period": "1914–1919",
+        "title": "Cofondatrice de la Ligue spartakiste"
+      },
+      {
+        "period": "1918–1919",
+        "title": "Cofondatrice du Parti communiste d’Allemagne"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "konrad-adenauer",
+    "name": "Konrad Adenauer",
+    "shortName": "Adenauer",
+    "side": "DROITE",
+    "country": "ALLEMAGNE",
+    "era": "QUATRIEME_REPUBLIQUE",
+    "party": "CDU",
+    "tagline": "Homme d'État allemand",
+    "biography": "Konrad Hermann Joseph Adenauer, né le 5 janvier 1876 à Cologne et mort le 19 avril 1967 à Rhöndorf, est un homme d'État allemand. Maire de Cologne, opposant aux nazis après leur arrivée au pouvoir, membre de l'Union chrétienne-démocrate, il est le premier chancelier fédéral de la République fédérale d’Allemagne, de 1949 à 1963. À la tête du gouvernement, il est l’auteur de son redressement et de son ancrage atlantiste et européen.",
+    "birthYear": 1876,
+    "deathYear": 1967,
+    "wikidataId": "Q2492",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Konrad_Adenauer",
+    "imageUrl": "/cartes/konrad-adenauer.webp",
+    "imageCredit": "CDU, Fotograf: Peter Bouserath — Wikimedia Commons",
+    "imageLicense": "CC BY-SA 3.0 de",
+    "notoriety": 118,
+    "career": [
+      {
+        "period": "1917–1933",
+        "title": "Maire de Cologne"
+      },
+      {
+        "period": "1949–1963",
+        "title": "Chancelier fédéral d’Allemagne"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 1
+  },
+  {
+    "slug": "willy-brandt",
+    "name": "Willy Brandt",
+    "shortName": "Brandt",
+    "side": "GAUCHE",
+    "country": "ALLEMAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "SPD",
+    "tagline": "Homme d'État allemand",
+    "biography": "Willy Brandt, né Herbert Ernst Karl Frahm le 18 décembre 1913 à Lübeck et mort le 8 octobre 1992 à Unkel, est un homme politique ouest-allemand. Membre du Parti social-démocrate, il est président de la Chambre des députés de Berlin de 1955 à 1957, bourgmestre-gouverneur de Berlin de 1957 à 1966, président du SPD de 1964 à 1987, vice-chancelier et ministre fédéral des Affaires étrangères de 1966 à 1969.",
+    "birthYear": 1913,
+    "deathYear": 1992,
+    "wikidataId": "Q2514",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Willy_Brandt",
+    "imageUrl": "/cartes/willy-brandt.webp",
+    "imageCredit": "Engelbert Reineke — Wikimedia Commons",
+    "imageLicense": "CC BY-SA 3.0 de",
+    "notoriety": 102,
+    "career": [
+      {
+        "period": "1957–1966",
+        "title": "Bourgmestre-gouverneur de Berlin-Ouest"
+      },
+      {
+        "period": "1964–1987",
+        "title": "Président du SPD"
+      },
+      {
+        "period": "1969–1974",
+        "title": "Chancelier fédéral d’Allemagne"
+      }
+    ],
+    "rarity": "RARE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "angela-merkel",
+    "name": "Angela Merkel",
+    "shortName": "Merkel",
+    "side": "DROITE",
+    "country": "ALLEMAGNE",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "CDU",
+    "tagline": "Femme d'État allemande",
+    "biography": "Angela Merkel, née Angela Kasner le 17 juillet 1954 à Hambourg, est une femme d'État allemande. Membre de l'Union chrétienne-démocrate, elle est chancelière fédérale d'Allemagne du 22 novembre 2005 au 8 décembre 2021. Physicienne de formation, elle est continuellement élue au Bundestag de 1991 à 2021. Elle est ministre fédérale des Femmes et de la Jeunesse au sein du cabinet Kohl IV, de 1991 à 1994, avant de se voir confier le ministère fédéral de l'Environnement, de la Protection de la Nature et de la Sécurité nucléaire du cabinet Kohl V, jusqu'en 1998.",
+    "birthYear": 1954,
+    "deathYear": null,
+    "wikidataId": "Q567",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Angela_Merkel",
+    "imageUrl": "/cartes/angela-merkel.webp",
+    "imageCredit": "EU2017EE Estonian Presidency — Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "notoriety": 173,
+    "career": [
+      {
+        "period": "2000–2018",
+        "title": "Présidente de la CDU"
+      },
+      {
+        "period": "2005–2021",
+        "title": "Chancelière fédérale d’Allemagne"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 2
+  },
+  {
+    "slug": "george-washington",
+    "name": "George Washington",
+    "shortName": "Washington",
+    "side": "HORS_CLIVAGE",
+    "country": "ETATS_UNIS",
+    "era": "REVOLUTION",
+    "party": "Sans étiquette",
+    "tagline": "Militaire, planteur esclavagiste et homme d'État américain",
+    "biography": "George Washington, né le 22 février 1732 à Pope's Creek et mort le 14 décembre 1799 à Mount Vernon, est un militaire, planteur esclavagiste et homme d'État américain. Après avoir été commandant en chef de l'Armée continentale pendant la guerre d'indépendance entre 1775 et 1783, il est le 1er président des États-Unis, en fonction du 30 avril 1789 au 4 mars 1797.",
+    "birthYear": 1732,
+    "deathYear": 1799,
+    "wikidataId": "Q23",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/George_Washington",
+    "imageUrl": "/cartes/george-washington.webp",
+    "imageCredit": "Gilbert Stuart — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 218,
+    "career": [
+      {
+        "period": "1775–1783",
+        "title": "Commandant en chef de l’Armée continentale"
+      },
+      {
+        "period": "1789–1797",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "abraham-lincoln",
+    "name": "Abraham Lincoln",
+    "shortName": "Lincoln",
+    "side": "HORS_CLIVAGE",
+    "country": "ETATS_UNIS",
+    "era": "REVOLUTION",
+    "party": "Parti républicain",
+    "tagline": "Homme d'État américain",
+    "biography": "Abraham Lincoln, né le 12 février 1809 dans le comté de Hardin et mort assassiné le 15 avril 1865 à Washington, est un homme d'État américain. Il est le 16e président des États-Unis, en fonction du 4 mars 1861 jusqu'à sa mort, et le premier issu du Parti républicain. Il préside le pays durant la guerre de Sécession, préserve l'Union contre les États confédérés et fait adopter le 13e amendement abolissant l'esclavage.",
+    "birthYear": 1809,
+    "deathYear": 1865,
+    "wikidataId": "Q91",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Abraham_Lincoln",
+    "imageUrl": "/cartes/abraham-lincoln.webp",
+    "imageCredit": "Alexander Gardner — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 211,
+    "career": [
+      {
+        "period": "1847–1849",
+        "title": "Représentant des États-Unis"
+      },
+      {
+        "period": "1861–1865",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 1
+  },
+  {
+    "slug": "franklin-delano-roosevelt",
+    "name": "Franklin Delano Roosevelt",
+    "shortName": "Roosevelt",
+    "side": "GAUCHE",
+    "country": "ETATS_UNIS",
+    "era": "TROISIEME_REPUBLIQUE",
+    "party": "Parti démocrate",
+    "tagline": "Homme d'État américain",
+    "biography": "Franklin Delano Roosevelt, simplement appelé Franklin D. Roosevelt et également connu sous ses initiales FDR, né le 30 janvier 1882 à Hyde Park et mort le 12 avril 1945 à Warm Springs, est un homme d'État américain. Membre du Parti démocrate, il est le 32e président des États-Unis, en fonction du 4 mars 1933 jusqu'à sa mort. Roosevelt préside les États-Unis juste après l'arrivée au pouvoir d'Adolf Hitler en Allemagne et jusqu'aux derniers mois de la Seconde Guerre mondiale.",
+    "birthYear": 1882,
+    "deathYear": 1945,
+    "wikidataId": "Q8007",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt",
+    "imageUrl": "/cartes/franklin-delano-roosevelt.webp",
+    "imageCredit": "Leon Perskie — Wikimedia Commons",
+    "imageLicense": "CC BY 2.0",
+    "notoriety": 193,
+    "career": [
+      {
+        "period": "1929–1932",
+        "title": "Gouverneur de New York"
+      },
+      {
+        "period": "1933–1945",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 0
+  },
+  {
+    "slug": "john-fitzgerald-kennedy",
+    "name": "John Fitzgerald Kennedy",
+    "shortName": "Kennedy",
+    "side": "GAUCHE",
+    "country": "ETATS_UNIS",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Parti démocrate",
+    "tagline": "Homme d'État américain",
+    "biography": "John Fitzgerald Kennedy, simplement nommé John F. Kennedy ou JFK, et également connu sous son surnom Jack Kennedy, né le 29 mai 1917 à Brookline et mort assassiné le 22 novembre 1963 à Dallas, est un homme d'État américain. Membre du Parti démocrate, il est le 35e président des États-Unis, en fonction du 20 janvier 1961 jusqu'à sa mort. Après avoir combattu dans la guerre du Pacifique, il entre en politique en 1946 et y exerce comme représentant puis sénateur du Massachusetts.",
+    "birthYear": 1917,
+    "deathYear": 1963,
+    "wikidataId": "Q9696",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/John_Fitzgerald_Kennedy",
+    "imageUrl": "/cartes/john-fitzgerald-kennedy.webp",
+    "imageCredit": "Cecil W. Stoughton — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 178,
+    "career": [
+      {
+        "period": "1953–1960",
+        "title": "Sénateur des États-Unis"
+      },
+      {
+        "period": "1961–1963",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 1
+  },
+  {
+    "slug": "barack-obama",
+    "name": "Barack Obama",
+    "shortName": "Obama",
+    "side": "GAUCHE",
+    "country": "ETATS_UNIS",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Parti démocrate",
+    "tagline": "44e président des États-Unis (2009–2017)",
+    "biography": "Barack Obama, né le 4 août 1961 à Honolulu, est un homme d'État américain. Membre du Parti démocrate, il est le 44e président des États-Unis, en fonction du 20 janvier 2009 au 20 janvier 2017. Il était le premier Afro-Américain président. Diplômé de l'université Columbia de New York et de la faculté de droit de Harvard, il est, en 1990, le premier Afro-Américain à présider la prestigieuse Harvard Law Review.",
+    "birthYear": 1961,
+    "deathYear": null,
+    "wikidataId": "Q76",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Barack_Obama",
+    "imageUrl": "/cartes/barack-obama.webp",
+    "imageCredit": "Official White House Photo by Pete Souza — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 256,
+    "career": [
+      {
+        "period": "2005–2008",
+        "title": "Sénateur des États-Unis"
+      },
+      {
+        "period": "2009–2017",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 2
+  },
+  {
+    "slug": "donald-trump",
+    "name": "Donald Trump",
+    "shortName": "Trump",
+    "side": "DROITE",
+    "country": "ETATS_UNIS",
+    "era": "CINQUIEME_REPUBLIQUE",
+    "party": "Parti républicain",
+    "tagline": "Homme d'affaires et homme d'État américain",
+    "biography": "Donald Trump, né le 14 juin 1946 à New York, est un homme d'affaires milliardaire, animateur, producteur de télévision et homme d'État américain. Membre du Parti républicain, il est le 45e et 47e président des États-Unis, en fonction du 20 janvier 2017 au 20 janvier 2021 et à partir du 20 janvier 2025. Fils du promoteur immobilier Fred Trump, il prend en 1971 la direction de l'entreprise familiale qu'il renomme The Trump Organization et se constitue dès lors un empire économique grâce à la construction de casinos, d'hôtels et de terrains de golf.",
+    "birthYear": 1946,
+    "deathYear": null,
+    "wikidataId": "Q22686",
+    "wikipediaUrl": "https://fr.wikipedia.org/wiki/Donald_Trump",
+    "imageUrl": "/cartes/donald-trump.webp",
+    "imageCredit": "Daniel Torok — Wikimedia Commons",
+    "imageLicense": "Public domain",
+    "notoriety": 269,
+    "career": [
+      {
+        "period": "2017–2021",
+        "title": "Président des États-Unis"
+      },
+      {
+        "period": "depuis 2025",
+        "title": "Président des États-Unis"
+      }
+    ],
+    "rarity": "EPIQUE",
+    "seatOrder": 0
   }
 ]
