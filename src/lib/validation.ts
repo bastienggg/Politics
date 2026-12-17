@@ -77,10 +77,23 @@ export const httpsUrlSchema = z
  * pour empêcher les redirections ouvertes (`//site.com`, `https://…`).
  */
 export function safeRedirectPath(value: unknown, fallback = "/") {
-  if (typeof value !== "string") return fallback;
-  if (!value.startsWith("/") || value.startsWith("//") || value.startsWith("/\\")) return fallback;
-  if (value.length > 512) return fallback;
-  return value;
+  if (typeof value !== "string" || value.length > 512) return fallback;
+  // Les navigateurs effacent tabulations et retours à la ligne avant de lire
+  // une URL : « /\t/site.com » deviendrait « //site.com ». Tout caractère de
+  // contrôle est donc refusé, de même que les barres obliques inverses.
+  if (/[\u0000-\u001F\u007F\\]/.test(value)) return fallback;
+  if (!value.startsWith("/") || value.startsWith("//")) return fallback;
+  // Dernier contrôle : résolu, le chemin doit rester sur le site.
+  const base = "https://politics.invalid";
+  try {
+    const url = new URL(value, base);
+    const path = url.pathname + url.search + url.hash;
+    // « /./..//site.com » se normalise en « //site.com » : on revérifie le résultat.
+    if (url.origin !== base || path.startsWith("//")) return fallback;
+    return path;
+  } catch {
+    return fallback;
+  }
 }
 
 /** Transforme une erreur Zod en messages par champ, pour les formulaires. */
