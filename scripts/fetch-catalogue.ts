@@ -4,14 +4,22 @@
  *
  *   npm run seed:fetch
  *
+ *   npm run seed:fetch -- --international
+ *     ajoute seulement les cartes étrangères (prisma/seed/international.ts)
+ *     au fichier, sans toucher aux cartes françaises déjà présentes.
+ *
  * Le fichier JSON est versionné : le seed ne dépend donc pas du réseau.
  * Relancer ce script seulement pour rafraîchir les données.
  */
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import sharp from "sharp";
 import { join } from "node:path";
 import { CATALOGUE, FORCED_RARITY, RARITY_QUOTAS, type CatalogueEntry } from "../prisma/seed/catalogue";
+import { INTERNATIONAL, type InternationalEntry } from "../prisma/seed/international";
 import { slugify } from "../src/lib/admin/schemas";
+
+const INTL = process.argv.includes("--international");
+const ENTRIES: (CatalogueEntry | InternationalEntry)[] = INTL ? INTERNATIONAL : CATALOGUE;
 
 const UA = "politics-seed/1.0 (seed script)";
 const OUT = join(__dirname, "..", "prisma", "seed", "personalities.json");
@@ -94,7 +102,7 @@ function weight(label: string): number {
 async function main() {
   // 1. Wikipédia : titre canonique, identifiant Wikidata, résumé.
   const wiki = new Map<string, { title: string; qid: string; extract: string; url: string }>();
-  for (const part of chunk(CATALOGUE, 20)) {
+  for (const part of chunk(ENTRIES, 20)) {
     const r = await get("https://fr.wikipedia.org/w/api.php", {
       action: "query", redirects: "1", prop: "pageprops|extracts|info", inprop: "url",
       ppprop: "wikibase_item", exintro: "1", explaintext: "1", exlimit: "max",
@@ -157,7 +165,7 @@ async function main() {
   }
 
   // 4. Assemblage.
-  const rows = CATALOGUE.map((e: CatalogueEntry) => {
+  const rows = ENTRIES.map((e) => {
     const w = wiki.get(e.title)!;
     const ent = entities.get(w.qid)!;
     const birthYear = year(best(ent.claims.P569));
@@ -198,10 +206,11 @@ async function main() {
       name: w.title.replace(/\s*\(.*\)$/, ""),
       shortName: e.shortName,
       side: e.side,
+      country: "country" in e ? e.country : "FRANCE",
       era: e.era,
       party: e.party ?? null,
       tagline: description ? description.charAt(0).toUpperCase() + description.slice(1) : null,
-      biography: shortBio(w.extract) || null,
+      biography: ("biography" in e && e.biography) || shortBio(w.extract).replace(/\s*\/[^/]+\/|\s*\[[^\]]+\]/g, "") || null,
       birthYear,
       deathYear,
       wikidataId: w.qid,
@@ -210,30 +219,40 @@ async function main() {
       imageCredit: img?.credit ?? null,
       imageLicense: img?.license ?? null,
       notoriety: Object.keys(ent.sitelinks ?? {}).filter((k) => k.endsWith("wiki") && k !== "commonswiki").length,
-      career,
+      career: "career" in e ? e.career : career,
     };
   });
 
   // 5. Rareté d'après la notoriété, et ordre des sièges dans chaque bord.
   const rarity = new Map<string, string>();
-  const left: Record<string, number> = { ...RARITY_QUOTAS };
-  for (const r of rows) {
-    const forced = FORCED_RARITY[r.shortName];
-    if (forced) {
-      rarity.set(r.slug, forced);
-      left[forced]--;
-    }
-  }
-  if (Object.values(left).some((n) => n < 0)) throw new Error("Trop de raretés imposées pour les quotas.");
-  const ranked = rows.filter((r) => !rarity.has(r.slug)).sort((a, b) => b.notoriety - a.notoriety);
-  let i = 0;
-  for (const [r, n] of Object.entries(left)) for (let k = 0; k < n; k++) rarity.set(ranked[i++].slug, r);
   const eraOrder = ["REVOLUTION", "TROISIEME_REPUBLIQUE", "QUATRIEME_REPUBLIQUE", "CINQUIEME_REPUBLIQUE"];
   const seat = new Map<string, number>();
-  for (const side of new Set(rows.map((r) => r.side))) {
-    rows.filter((r) => r.side === side)
-      .sort((a, b) => eraOrder.indexOf(a.era) - eraOrder.indexOf(b.era) || (a.birthYear ?? 0) - (b.birthYear ?? 0))
-      .forEach((r, idx) => seat.set(r.slug, idx));
+  if (INTL) {
+    // Cartes étrangères : rareté choisie à la main, sièges par pays puis par bord.
+    INTERNATIONAL.forEach((e, k) => rarity.set(rows[k].slug, e.rarity));
+    for (const key of new Set(rows.map((r) => `${r.country}/${r.side}`))) {
+      rows.filter((r) => `${r.country}/${r.side}` === key)
+        .sort((a, b) => eraOrder.indexOf(a.era) - eraOrder.indexOf(b.era) || (a.birthYear ?? 0) - (b.birthYear ?? 0))
+        .forEach((r, idx) => seat.set(r.slug, idx));
+    }
+  } else {
+    const left: Record<string, number> = { ...RARITY_QUOTAS };
+    for (const r of rows) {
+      const forced = FORCED_RARITY[r.shortName];
+      if (forced) {
+        rarity.set(r.slug, forced);
+        left[forced]--;
+      }
+    }
+    if (Object.values(left).some((n) => n < 0)) throw new Error("Trop de raretés imposées pour les quotas.");
+    const ranked = rows.filter((r) => !rarity.has(r.slug)).sort((a, b) => b.notoriety - a.notoriety);
+    let i = 0;
+    for (const [r, n] of Object.entries(left)) for (let k = 0; k < n; k++) rarity.set(ranked[i++].slug, r);
+    for (const side of new Set(rows.map((r) => r.side))) {
+      rows.filter((r) => r.side === side)
+        .sort((a, b) => eraOrder.indexOf(a.era) - eraOrder.indexOf(b.era) || (a.birthYear ?? 0) - (b.birthYear ?? 0))
+        .forEach((r, idx) => seat.set(r.slug, idx));
+    }
   }
 
   // 6. Copie locale des photos (480 px de large, WebP). Les fichiers déjà là sont gardés.
@@ -260,7 +279,19 @@ async function main() {
   }
 
   const out = rows.map((r) => ({ ...r, rarity: rarity.get(r.slug)!, seatOrder: seat.get(r.slug)! }));
-  writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
+  if (INTL) {
+    // Garde les cartes françaises telles quelles et remplace les étrangères.
+    const kept = (JSON.parse(readFileSync(OUT, "utf8")) as { slug: string; country?: string }[]).filter(
+      (r) => (r.country ?? "FRANCE") === "FRANCE" && !out.some((o) => o.slug === r.slug),
+    );
+    writeFileSync(OUT, JSON.stringify([...kept, ...out], null, 2) + "\n");
+  } else {
+    // Garde les cartes étrangères déjà récupérées.
+    const foreign = existsSync(OUT)
+      ? (JSON.parse(readFileSync(OUT, "utf8")) as { country?: string }[]).filter((r) => (r.country ?? "FRANCE") !== "FRANCE")
+      : [];
+    writeFileSync(OUT, JSON.stringify([...out, ...foreign], null, 2) + "\n");
+  }
 
   const missing = (k: keyof (typeof out)[number]) => out.filter((r) => !r[k] || (Array.isArray(r[k]) && !(r[k] as unknown[]).length)).map((r) => r.shortName);
   console.log(`✓ ${out.length} personnalités écrites dans prisma/seed/personalities.json`);

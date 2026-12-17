@@ -13,7 +13,7 @@ export const metadata: Metadata = { title: "Comment jouer" };
 
 const STEPS = [
   { title: "Dépouille des boosters", text: "5 nouveaux boosters toutes les 2 heures, 5 cartes dans chaque enveloppe." },
-  { title: "Remplis l’hémicycle", text: "120 personnalités à réunir, de la Révolution à aujourd’hui." },
+  { title: "Remplis l’hémicycle", text: "141 personnalités à réunir : la France de la Révolution à aujourd’hui, et les grandes figures d’Espagne, d’Italie, d’Allemagne et des États-Unis." },
   { title: "Achète et vends", text: "Échange tes doublons contre des jetons sur le marché." },
 ];
 

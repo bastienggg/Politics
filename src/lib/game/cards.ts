@@ -1,9 +1,9 @@
 import "server-only";
 import { cache } from "react";
 import { cacheLife, cacheTag } from "next/cache";
-import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import { db } from "@/lib/db";
-import { SIDES } from "@/lib/game/config";
+import { COUNTRIES, SIDES } from "@/lib/game/config";
 
 /** Ce qu'il faut pour dessiner une carte (grande, mini ou siège de l'hémicycle). */
 export type CardData = {
@@ -15,6 +15,7 @@ export type CardData = {
   lastName: string;
   shortName: string;
   side: PoliticalSide;
+  country: Country;
   rarity: Rarity;
   era: Era;
   party: string | null;
@@ -28,7 +29,16 @@ export type CardData = {
 function weight(title: string) {
   const t = title.toLowerCase();
   if (t.includes("président de la république") || t.includes("présidente de la république")) return 10;
-  if (t.includes("premier ministre") || t.includes("première ministre") || t.includes("président du conseil")) return 9;
+  if (t.includes("président des états-unis") || t.includes("chef de l’état") || t.startsWith("roi ") || t.includes("chancel")) return 10;
+  if (
+    t.includes("premier ministre") ||
+    t.includes("première ministre") ||
+    t.includes("président du conseil") ||
+    t.includes("présidente du conseil") ||
+    t.includes("président du gouvernement") ||
+    t.includes("ministre-président")
+  )
+    return 9;
   if (t.startsWith("président") || t.startsWith("présidente")) return 7;
   if (t.includes("ministre") || t.includes("garde des sceaux")) return 6;
   if (t.includes("maire")) return 4;
@@ -50,7 +60,7 @@ function summarize(biography: string | null) {
   return (sentences[1] ?? sentences[0]).trim();
 }
 
-/** Toutes les cartes du jeu, numérotées dans l'ordre de l'hémicycle (gauche → droite). */
+/** Toutes les cartes du jeu : la France d'abord, puis chaque pays, de gauche à droite. */
 /** Étiquette du cache du catalogue, invalidée par l'admin à chaque modification de carte. */
 export const CATALOGUE_TAG = "catalogue";
 
@@ -69,6 +79,7 @@ async function loadCatalogue(): Promise<CardData[]> {
       name: true,
       shortName: true,
       side: true,
+      country: true,
       rarity: true,
       era: true,
       party: true,
@@ -80,7 +91,7 @@ async function loadCatalogue(): Promise<CardData[]> {
       career: { select: { title: true, period: true } },
     },
   });
-  rows.sort((a, b) => SIDES[a.side].order - SIDES[b.side].order || a.seatOrder - b.seatOrder || a.name.localeCompare(b.name, "fr"));
+  rows.sort((a, b) => COUNTRIES[a.country].order - COUNTRIES[b.country].order || SIDES[a.side].order - SIDES[b.side].order || a.seatOrder - b.seatOrder || a.name.localeCompare(b.name, "fr"));
   return rows.map((p, i) => {
     const best = [...p.career].sort((a, b) => weight(b.title) - weight(a.title))[0];
     return {
@@ -91,6 +102,7 @@ async function loadCatalogue(): Promise<CardData[]> {
       shortName: p.shortName,
       ...splitName(p.name, p.shortName),
       side: p.side,
+      country: p.country,
       rarity: p.rarity,
       era: p.era,
       party: p.party,

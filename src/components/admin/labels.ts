@@ -1,10 +1,11 @@
-import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
-import { ERAS, RARITIES, SIDES } from "@/lib/game/config";
+import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import { COUNTRIES, ERAS, RARITIES, SIDES } from "@/lib/game/config";
 
 export const sideOptions = Object.entries(SIDES)
   .sort((a, b) => a[1].order - b[1].order)
   .map(([value, { label }]) => ({ value: value as PoliticalSide, label }));
 export const rarityOptions = Object.entries(RARITIES).map(([value, { label }]) => ({ value: value as Rarity, label }));
+export const countryOptions = Object.entries(COUNTRIES).map(([value, { label }]) => ({ value: value as Country, label }));
 export const eraOptions = Object.entries(ERAS).map(([value, { label }]) => ({ value: value as Era, label }));
 
 export const sideDot: Record<PoliticalSide, string> = {

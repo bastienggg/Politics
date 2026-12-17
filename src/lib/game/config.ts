@@ -1,4 +1,4 @@
-import type { Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 
 /** Règles du jeu, reprises de l'écran « Règles et probabilités ». */
 export const GAME = {
@@ -17,7 +17,7 @@ export const GAME = {
   listingDurationsDays: [1, 3, 7] as const,
   /** Bonus de connexion J1 à J7 (J7 boucle ensuite). */
   dailyLoginRewards: [10, 15, 20, 25, 30, 40, 50] as const,
-  totalPersonalities: 120,
+  totalPersonalities: 141,
 } as const;
 
 export const RARITIES: Record<
@@ -41,11 +41,24 @@ export const SIDES: Record<PoliticalSide, { label: string; order: number }> = {
   HORS_CLIVAGE: { label: "Hors clivage", order: 6 },
 };
 
-export const ERAS: Record<Era, { label: string }> = {
-  REVOLUTION: { label: "Révolution" },
-  TROISIEME_REPUBLIQUE: { label: "IIIe République" },
-  QUATRIEME_REPUBLIQUE: { label: "IVe République" },
-  CINQUIEME_REPUBLIQUE: { label: "Ve République" },
+/**
+ * Époques, nommées d'après la France. Les cartes étrangères sont rangées
+ * dans la période correspondante (dates entre parenthèses dans les filtres).
+ */
+export const ERAS: Record<Era, { label: string; period: string }> = {
+  REVOLUTION: { label: "Révolution", period: "avant 1870" },
+  TROISIEME_REPUBLIQUE: { label: "IIIe République", period: "1870–1945" },
+  QUATRIEME_REPUBLIQUE: { label: "IVe République", period: "1945–1958" },
+  CINQUIEME_REPUBLIQUE: { label: "Ve République", period: "depuis 1958" },
+};
+
+/** Pays, dans l'ordre de numérotation des cartes. */
+export const COUNTRIES: Record<Country, { label: string; flag: string; order: number }> = {
+  FRANCE: { label: "France", flag: "🇫🇷", order: 0 },
+  ESPAGNE: { label: "Espagne", flag: "🇪🇸", order: 1 },
+  ITALIE: { label: "Italie", flag: "🇮🇹", order: 2 },
+  ALLEMAGNE: { label: "Allemagne", flag: "🇩🇪", order: 3 },
+  ETATS_UNIS: { label: "États-Unis", flag: "🇺🇸", order: 4 },
 };
 
 /** Emblèmes proposés à l'écran « Pseudo et avatar » : objet et couleur de fond. */
