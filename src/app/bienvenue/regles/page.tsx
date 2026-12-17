@@ -21,7 +21,7 @@ const STEPS = [
 export default async function ReglesPage() {
   const user = await requireOnboardedUser();
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col bg-papier">
+    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col bg-papier md:max-w-[640px]">
       <div className="flex flex-1 flex-col gap-5 px-6 pt-8 pb-6">
         <div className="flex justify-center">
           <BoosterEnvelope open width={180} />

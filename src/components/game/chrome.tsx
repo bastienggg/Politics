@@ -108,3 +108,13 @@ export const button = {
   l: "w-full px-6 py-4",
   m: "px-5 py-2.5",
 };
+
+/** Largeur de lecture des pages de formulaires et de listes, sur ordinateur. */
+export const narrow = "lg:mx-auto lg:w-full lg:max-w-[720px]";
+
+/** Grille de cartes : 3 colonnes sur téléphone, autant que la largeur permet au-delà. */
+export const cardGrid =
+  "grid grid-cols-3 justify-items-center gap-x-2 gap-y-3 md:grid-cols-[repeat(auto-fill,minmax(116px,1fr))] md:gap-x-3 md:gap-y-5";
+
+/** Léger soulèvement des cartes au survol (souris uniquement). */
+export const cardHover = "block rounded-[11px] transition duration-150 hover:-translate-y-1 focus-visible:-translate-y-1";

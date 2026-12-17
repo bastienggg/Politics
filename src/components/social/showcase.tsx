@@ -1,3 +1,4 @@
+import { cardGrid, cardHover } from "@/components/game/chrome";
 import Link from "next/link";
 import { Sparkles } from "lucide-react";
 import { CardMini } from "@/components/game/card-mini";
@@ -14,10 +15,10 @@ export function Showcase({ cards, empty }: { cards: CardData[]; empty: React.Rea
     );
   }
   return (
-    <ul className="grid grid-cols-3 justify-items-center gap-x-2 gap-y-3">
+    <ul className={cardGrid}>
       {cards.map((card) => (
         <li key={card.id}>
-          <Link href={`/collection/${card.slug}`} aria-label={card.name}>
+          <Link href={`/collection/${card.slug}`} aria-label={card.name} className={cardHover}>
             <CardMini card={card} width={104} />
           </Link>
         </li>

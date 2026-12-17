@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound, redirect } from "next/navigation";
 import { CardMini } from "@/components/game/card-mini";
-import { BackHeader } from "@/components/game/chrome";
+import { BackHeader, narrow } from "@/components/game/chrome";
 import { PriceForm } from "@/components/market/price-form";
 import { getCatalogue, getOwned } from "@/lib/game/cards";
 import { GAME } from "@/lib/game/config";
@@ -24,7 +24,7 @@ export default async function PrixPage({ params }: PageProps<"/marche/vendre/[sl
   const stats = await getPriceStats(card.id, card.rarity);
 
   return (
-    <>
+    <div className={narrow}>
       <BackHeader title="Fixer le prix" href="/marche/vendre" />
       <div className="flex justify-center px-6 pb-3">
         <CardMini card={card} width={140} />
@@ -38,6 +38,6 @@ export default async function PrixPage({ params }: PageProps<"/marche/vendre/[sl
         min={PRICE_MIN}
         max={PRICE_MAX}
       />
-    </>
+    </div>
   );
 }

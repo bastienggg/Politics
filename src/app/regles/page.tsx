@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "Règles et probabilités" };
 /** Règles du jeu, probabilités affichées et conditions d'utilisation. */
 export default function ReglesPage() {
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col gap-5 bg-papier pb-10">
+    <main className="mx-auto flex min-h-dvh w-full max-w-[430px] flex-col gap-5 bg-papier pb-10 md:max-w-[720px] md:pt-4">
       <header className="flex items-center gap-2 px-5 py-2">
         <HistoryBack />
         <h1 className="min-w-0 flex-1 truncate text-center text-titre-s text-encre-900">Règles et probabilités</h1>

@@ -23,7 +23,8 @@ test("demande d'ami, acceptation et vitrine visible par l'ami", async ({ page })
   await expect(page.getByText(`${alice.username} veut être ton ami`)).toBeVisible();
   await page.goto("/amis");
   await page.getByRole("button", { name: "Accepter" }).click();
-  await expect(page.getByText("Amis !")).toBeVisible();
+  // Le joueur passe dans « Mes amis » (le libellé « Amis ! » peut n'apparaître qu'un instant).
+  await expect(page.getByText("Mes amis · 1")).toBeVisible();
 
   await page.goto(`/joueurs/${alice.username}`);
   await expect(page.getByRole("button", { name: /Vous êtes amis/ })).toBeVisible();
