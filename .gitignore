@@ -46,3 +46,8 @@ next-env.d.ts
 
 # Claude Code (réglages locaux)
 .claude/settings.local.json
+
+# Tests
+/.next-e2e/
+/test-results/
+/playwright-report/

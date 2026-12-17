@@ -36,6 +36,23 @@ npm run dev
 | `npm run seed:fetch` | Régénère `prisma/seed/personalities.json` et `public/cartes/` depuis Wikipédia, Wikidata et Commons |
 | `npm run deploy` | Déploie `main` sur le VPS |
 
+## Tests
+
+La base de dev doit tourner (`npm run db:up`). Les tests utilisent leurs propres bases
+(`politics_test`, `politics_e2e`, à créer une fois) et n'envoient ni e-mail ni notification.
+
+```bash
+docker exec politics-db psql -U politics -d politics -c "CREATE DATABASE politics_test OWNER politics;" -c "CREATE DATABASE politics_e2e OWNER politics;"
+npx playwright install chromium   # une fois
+```
+
+| Commande | Contenu |
+| --- | --- |
+| `npm run test:unit` | Fonctions pures : validation, redirections, filtres, règles du jeu, commission |
+| `npm run test:integration` | Moteur du jeu sur une vraie base : boosters, vente rapide, bonus, marché (y compris achats simultanés), amis, vitrine |
+| `npm test` | Les deux précédents |
+| `npm run test:e2e` | Parcours complets dans Chromium (format téléphone) : inscription avec code, ouverture d'un booster, filtres, vente et achat au marché, amis et vitrine, redirection sûre |
+
 ## Organisation
 
 - `prisma/schema.prisma` : comptes, personnalités, collection, boosters, jetons, marché, missions, notifications

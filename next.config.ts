@@ -35,6 +35,8 @@ const assetCache = [{ key: "Cache-Control", value: "public, max-age=604800, stal
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  // Les tests E2E tournent dans leur propre dossier, à côté du serveur de dev.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   poweredByHeader: false,
   cacheComponents: true,
   partialPrefetching: true,
