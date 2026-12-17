@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BookOpen, Mail, Tag, Users } from "lucide-react";
 import { SignOutButton } from "@/components/auth/sign-out-button";
-import { BackHeader } from "@/components/game/chrome";
+import { BackHeader, narrow } from "@/components/game/chrome";
 import { MenuGroup, MenuLink } from "@/components/social/menu";
 import { PrefToggle, PushToggle, SoundToggle } from "@/components/social/settings-toggles";
 import { db } from "@/lib/db";
@@ -20,7 +20,7 @@ export default async function ReglagesPage() {
   });
 
   return (
-    <>
+    <div className={narrow}>
       <BackHeader title="Réglages" href="/profil" />
       <div className="flex flex-col gap-5 px-6 pt-2 pb-5">
         <MenuGroup title="Notifications">
@@ -40,6 +40,6 @@ export default async function ReglagesPage() {
         </MenuGroup>
         <p className="text-center text-corps-s text-encre-600">Aucune notification n’est envoyée par e-mail.</p>
       </div>
-    </>
+    </div>
   );
 }

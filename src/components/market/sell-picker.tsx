@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { CardMini } from "@/components/game/card-mini";
-import { button } from "@/components/game/chrome";
+import { button, cardGrid } from "@/components/game/chrome";
 import type { CardData } from "@/lib/game/cards";
 import { cn } from "@/lib/utils";
 
@@ -14,7 +14,7 @@ export function SellPicker({ doubles, singles }: { doubles: Item[]; singles: Ite
   const [chosen, setChosen] = useState<string | null>(doubles[0]?.card.slug ?? null);
 
   const grid = (items: Item[]) => (
-    <ul className="-mx-2 grid grid-cols-3 justify-items-center gap-x-2 gap-y-3">
+    <ul className={cn("-mx-2 md:mx-0", cardGrid)}>
       {items.map(({ card, quantity }) => {
         const on = chosen === card.slug;
         return (
@@ -62,7 +62,7 @@ export function SellPicker({ doubles, singles }: { doubles: Item[]; singles: Ite
           </section>
         )}
       </div>
-      <div className="sticky bottom-[100px] mt-auto bg-gradient-to-t from-papier from-70% to-transparent px-6 pt-6 pb-3">
+      <div className="sticky bottom-[100px] mt-auto lg:bottom-0 bg-gradient-to-t from-papier from-70% to-transparent px-6 pt-6 pb-3">
         {chosen ? (
           <Link href={`/marche/vendre/${chosen}`} className={cn(button.base, button.primary, button.l)}>
             Fixer le prix

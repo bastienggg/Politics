@@ -107,7 +107,7 @@ async function BuyTab({ userId, q, sort }: { userId: string; q: string; sort: So
           )}
         </div>
       ) : (
-        <ul className="grid grid-cols-2 gap-3">
+        <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-[repeat(auto-fill,minmax(190px,1fr))] lg:gap-4">
           {rows.map((r) => (
             <li key={r.personalityId}>
               <Link href={`/marche/${r.card.slug}`} className="flex flex-col items-center gap-2.5 rounded-[20px] bg-white px-3 pt-3.5 pb-3">

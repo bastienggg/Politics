@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Search, Users } from "lucide-react";
-import { BackHeader } from "@/components/game/chrome";
+import { BackHeader, narrow } from "@/components/game/chrome";
 import { RequestActions } from "@/components/social/friend-button";
 import { PlayerRow } from "@/components/social/player-row";
 import { getCatalogue } from "@/lib/game/cards";
@@ -34,7 +34,7 @@ export default async function AmisPage({ searchParams }: PageProps<"/amis">) {
   const label = { none: "", self: "", friends: "Ami", sent: "Demandée", received: "Te demande" } as const;
 
   return (
-    <>
+    <div className={narrow}>
       <BackHeader title="Amis" href="/profil" />
       <div className="flex flex-col gap-5 px-6 pt-2 pb-5">
         <form action="/amis" className="flex items-center gap-2 rounded-[14px] bg-white px-4 py-3" role="search">
@@ -107,6 +107,6 @@ export default async function AmisPage({ searchParams }: PageProps<"/amis">) {
           </List>
         )}
       </div>
-    </>
+    </div>
   );
 }

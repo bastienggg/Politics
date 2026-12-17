@@ -4,7 +4,7 @@ import { useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { CardMini } from "@/components/game/card-mini";
-import { button } from "@/components/game/chrome";
+import { button, cardGrid } from "@/components/game/chrome";
 import type { CardData } from "@/lib/game/cards";
 import { saveShowcaseAction } from "@/lib/social/actions";
 import { play } from "@/lib/sound";
@@ -83,7 +83,7 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
       {cards.length === 0 ? (
         <p className="text-center text-corps-m text-encre-600">Ouvre des boosters pour remplir ta vitrine.</p>
       ) : (
-        <ul className="grid grid-cols-3 justify-items-center gap-x-2 gap-y-3">
+        <ul className={cardGrid}>
           {list.map((card) => {
             const rank = picked.indexOf(card.id);
             return (
@@ -103,7 +103,7 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
       )}
 
       <div
-        className="sticky bottom-[100px] -mx-6 flex flex-col items-center gap-1 bg-papier/95 px-6 pt-3 pb-3 backdrop-blur"
+        className="sticky bottom-[100px] -mx-6 lg:bottom-0 flex flex-col items-center gap-1 bg-papier/95 px-6 pt-3 pb-3 backdrop-blur"
       >
         {message && (
           <p role="status" className={cn("text-corps-s", message.ok ? "text-succes" : "text-erreur")}>

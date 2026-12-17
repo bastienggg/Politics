@@ -45,4 +45,4 @@ export function expiresIn(date: Date, now = Date.now()) {
 }
 
 export const sheetPanel =
-  "flex max-h-[90dvh] w-full max-w-[430px] flex-col gap-5 overflow-y-auto rounded-t-[28px] bg-papier px-6 pt-3";
+  "flex max-h-[90dvh] w-full max-w-[430px] flex-col gap-5 overflow-y-auto rounded-t-[28px] bg-papier px-6 pt-3 md:max-w-[480px] lg:max-h-[85dvh] lg:rounded-[28px] lg:pt-6 lg:shadow-2xl";
