@@ -84,7 +84,14 @@ enum NotificationType {
   LISTING_EXPIRED
   WISHLIST_LISTED
   MISSION_COMPLETED
+  FRIEND_REQUEST
+  FRIEND_ACCEPTED
   SYSTEM
+}
+
+enum FriendshipStatus {
+  PENDING
+  ACCEPTED
 }
 
 // ─────────────────────────────────────────────────────────────
@@ -124,6 +131,9 @@ model User {
 
   notifyBoosterReady Boolean @default(true)
   notifySales        Boolean @default(true)
+  notifyFriends      Boolean @default(true)
+  /// Dernière notification push « boosters prêts », pour n'en envoyer qu'une par lot.
+  boosterPushAt      DateTime?
 
   sessions          Session[]
   accounts          Account[]
@@ -135,6 +145,9 @@ model User {
   missions          UserMission[]
   notifications     Notification[]
   showcase          ShowcaseSlot[]
+  friendRequestsSent     Friendship[]       @relation("FriendRequester")
+  friendRequestsReceived Friendship[]       @relation("FriendAddressee")
+  pushSubscriptions      PushSubscription[]
 
   @@map("user")
 }
@@ -395,4 +408,36 @@ model Notification {
   createdAt DateTime         @default(now())
 
   @@index([userId, createdAt])
+}
+
+// ─────────────────────────────────────────────────────────────
+// Amis et notifications push
+// ─────────────────────────────────────────────────────────────
+
+/// Demande d'ami (PENDING) puis amitié (ACCEPTED). Une seule ligne par paire.
+model Friendship {
+  id          String           @id @default(cuid())
+  requesterId String
+  requester   User             @relation("FriendRequester", fields: [requesterId], references: [id], onDelete: Cascade)
+  addresseeId String
+  addressee   User             @relation("FriendAddressee", fields: [addresseeId], references: [id], onDelete: Cascade)
+  status      FriendshipStatus @default(PENDING)
+  createdAt   DateTime         @default(now())
+  respondedAt DateTime?
+
+  @@unique([requesterId, addresseeId])
+  @@index([addresseeId, status])
+}
+
+/// Abonnement Web Push d'un appareil (app installée sur l'écran d'accueil ou navigateur).
+model PushSubscription {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  endpoint  String   @unique
+  p256dh    String
+  auth      String
+  createdAt DateTime @default(now())
+
+  @@index([userId])
 }

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Mail, X } from "lucide-react";
 import type { CardData } from "@/lib/game/cards";
 import { RARITIES } from "@/lib/game/config";
+import { play, REVEAL_SOUND } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 import { Card, CardBack } from "./card";
 import { CardMini } from "./card-mini";
@@ -20,6 +21,18 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
   // -1 : pile retournée. 0..n-1 : carte affichée. n : récapitulatif.
   const [step, setStep] = useState(-1);
   const total = cards.length;
+
+  function go(next: number) {
+    if (next < total) play(REVEAL_SOUND[cards[next].card.rarity]);
+    else {
+      // « Tout révéler » : le son de la meilleure carte restante.
+      const rest = cards.slice(Math.max(step + 1, 0));
+      const order = ["COMMUNE", "RARE", "EPIQUE", "LEGENDAIRE"] as const;
+      const best = rest.reduce((m, c) => Math.max(m, order.indexOf(c.card.rarity)), 0);
+      play(best >= 2 ? REVEAL_SOUND[order[best]] : "success");
+    }
+    setStep(next);
+  }
 
   if (step >= total) return <Recap cards={cards} stock={stock} />;
 
@@ -52,13 +65,13 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
                 Doublon · tu en as {current.quantity}
               </span>
             )}
-            <button type="button" onClick={() => setStep(step + 1)} aria-label="Carte suivante" key={step} className="animate-in fade-in zoom-in-95 duration-300">
+            <button type="button" onClick={() => go(step + 1)} aria-label="Carte suivante" key={step} className="animate-in fade-in zoom-in-95 duration-300">
               <Card card={current.card} width={300} priority />
             </button>
           </>
         ) : (
           <>
-            <button type="button" onClick={() => setStep(0)} aria-label="Retourner la première carte" className="relative h-[460px] w-[300px]">
+            <button type="button" onClick={() => go(0)} aria-label="Retourner la première carte" className="relative h-[460px] w-[300px]">
               {/* Pile légèrement décalée : la carte du dessus en dernier. */}
               {[4, 3, 2, 1, 0].map((depth) => (
                 <div
@@ -77,12 +90,12 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
 
       <div className="relative flex flex-col items-center gap-2 px-6 pt-3" style={{ paddingBottom: "max(34px, env(safe-area-inset-bottom))" }}>
         {current && (
-          <button type="button" onClick={() => setStep(step + 1)} className={cn(button.base, button.kraft, button.l)}>
+          <button type="button" onClick={() => go(step + 1)} className={cn(button.base, button.kraft, button.l)}>
             {step === total - 1 ? "Voir le résumé" : "Carte suivante"}
           </button>
         )}
         {step < total - 1 && (
-          <button type="button" onClick={() => setStep(total)} className="py-2 text-libelle-l text-white">
+          <button type="button" onClick={() => go(total)} className="py-2 text-libelle-l text-white">
             Tout révéler
           </button>
         )}

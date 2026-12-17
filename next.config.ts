@@ -55,6 +55,8 @@ const nextConfig: NextConfig = {
       // Illustrations et icônes de l'interface : rarement modifiées, gardées une semaine.
       { source: "/ui/:path*", headers: assetCache },
       { source: "/:file(icon-192\\.png|icon-512\\.png|icon-maskable-512\\.png)", headers: assetCache },
+      // Le service worker doit toujours être relu, pour que ses mises à jour arrivent.
+      { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }] },
     ];
   },
   turbopack: {

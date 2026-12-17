@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element -- illustration vectorielle du Figma */
+import { PlaySound } from "@/components/game/play-sound";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -30,6 +31,7 @@ export default async function AchatPage({ params }: PageProps<"/achat/[id]">) {
   return (
     <main className="relative flex flex-1 flex-col items-center overflow-hidden px-6">
       <img src="/ui/hemicycle-fond.svg" alt="" aria-hidden className="pointer-events-none absolute top-24 left-1/2 h-[287.5px] w-[560px] max-w-none -translate-x-1/2 opacity-60" />
+      <PlaySound sound="coin" />
       <h1 className="relative pt-12 pb-4 font-affiche text-affiche-xl">Elle est à toi</h1>
       <Card card={card} width={270} priority className="relative" />
       <p className="relative pt-6 text-center text-corps-l text-kraft-300">
