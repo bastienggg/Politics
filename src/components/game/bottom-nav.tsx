@@ -22,7 +22,10 @@ export function BottomNav() {
       style={{ paddingBottom: "max(22px, env(safe-area-inset-bottom))" }}
     >
       {TABS.map(({ href, label, Icon }) => {
-        const active = pathname === href || pathname.startsWith(`${href}/`);
+        const active =
+          pathname === href ||
+          pathname.startsWith(`${href}/`) ||
+          (href === "/profil" && (pathname.startsWith("/amis") || pathname.startsWith("/joueurs/")));
         return (
           <Link
             key={href}
