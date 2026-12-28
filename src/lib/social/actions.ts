@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { db } from "@/lib/db";
+import { isPushEndpoint } from "@/lib/push-endpoint";
 import { requireOnboardedUser } from "@/lib/session";
 import { acceptFriend, FriendError, removeFriendship, requestFriend } from "./friends";
 import { setShowcase, SHOWCASE_SIZE } from "./showcase";
@@ -75,7 +76,7 @@ export async function saveShowcaseAction(ids: unknown): Promise<SocialState> {
 // ─────────────────────────────────────────────────────────────
 
 const subscriptionSchema = z.object({
-  endpoint: z.url().max(1000).startsWith("https://"),
+  endpoint: z.string().max(1000).refine(isPushEndpoint),
   keys: z.object({ p256dh: z.string().min(1).max(200), auth: z.string().min(1).max(100) }),
 });
 

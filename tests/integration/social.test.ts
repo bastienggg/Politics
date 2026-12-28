@@ -19,6 +19,12 @@ describe("amis", () => {
     expect((await listFriends(a.id)).friends.map((f) => f.player.username)).toEqual(["Bob"]);
   });
 
+  it("demander puis annuler en boucle n'envoie qu'une alerte", async () => {
+    const [a, b] = [await makeUser("Alice"), await makeUser("Bob")];
+    for (let i = 0; i < 3; i++) await removeFriendship(a.id, (await requestFriend(a.id, b.id)).id);
+    expect(await db.notification.count({ where: { userId: b.id } })).toBe(1);
+  });
+
   it("deux demandes croisées valent amitié", async () => {
     const [a, b] = [await makeUser("Alice"), await makeUser("Bob")];
     await requestFriend(a.id, b.id);
