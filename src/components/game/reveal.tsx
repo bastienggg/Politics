@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { Mail, X } from "lucide-react";
 import type { BoosterKind } from "@/generated/prisma/enums";
@@ -8,7 +8,8 @@ import type { CardData } from "@/lib/game/cards";
 import { RARITIES } from "@/lib/game/config";
 import { play, REVEAL_SOUND } from "@/lib/sound";
 import { cn } from "@/lib/utils";
-import { Card, CardBack } from "./card";
+import { LinkHint } from "@/components/shared/link-hint";
+import { Card, CardArt, CardBack } from "./card";
 import { CardMini } from "./card-mini";
 import { button } from "./chrome";
 
@@ -23,7 +24,13 @@ export function RevealFlow({ cards, stock, kind }: { cards: Drawn[]; stock: numb
   const [step, setStep] = useState(-1);
   const total = cards.length;
 
+  // Un double appui ne doit pas sauter une carte.
+  const last = useRef(0);
+
   function go(next: number) {
+    const now = performance.now();
+    if (next < total && now - last.current < 250) return;
+    last.current = now;
     if (next < total) play(REVEAL_SOUND[cards[next].card.rarity]);
     else {
       // « Tout révéler » : le son de la meilleure carte restante.
@@ -43,6 +50,12 @@ export function RevealFlow({ cards, stock, kind }: { cards: Drawn[]; stock: numb
   return (
     <main className="relative flex flex-1 flex-col overflow-hidden">
       {legendary && <div aria-hidden className="pointer-events-none absolute inset-0" style={{ background: SUNBURST }} />}
+      {/* Photos des cartes suivantes, chargées d'avance pour apparaître sans attendre. */}
+      <div aria-hidden className="pointer-events-none absolute size-0 overflow-hidden">
+        {cards.slice(step + 1).map((c) => (
+          <CardArt key={c.card.id} card={c.card} sizes="285px" priority />
+        ))}
+      </div>
       <header className="relative flex items-center justify-between px-5 py-2">
         <div className="flex gap-1.5" aria-label={`Carte ${Math.max(step + 1, 0)} sur ${total}`}>
           {cards.map((_, i) => (
@@ -51,6 +64,7 @@ export function RevealFlow({ cards, stock, kind }: { cards: Drawn[]; stock: numb
         </div>
         <Link href="/boosters" aria-label="Fermer" className="flex size-11 items-center justify-center rounded-full bg-scene-2">
           <X className="size-[22px]" />
+          <LinkHint />
         </Link>
       </header>
 
@@ -116,6 +130,7 @@ function Recap({ cards, stock, kind }: { cards: Drawn[]; stock: number; kind: Bo
       <header className="flex justify-end px-5 py-2">
         <Link href="/boosters" aria-label="Fermer" className="flex size-11 items-center justify-center rounded-full bg-scene-2">
           <X className="size-[22px]" />
+          <LinkHint />
         </Link>
       </header>
       <div className="flex flex-1 flex-col gap-5 px-6">
@@ -163,10 +178,12 @@ function Recap({ cards, stock, kind }: { cards: Drawn[]; stock: number; kind: Bo
           <Link href={`/boosters/ouverture?type=${kind}`} className={cn(button.base, button.kraft, button.l)}>
             <Mail className="size-[22px]" />
             Ouvrir le booster suivant ({stock} en stock)
+            <LinkHint />
           </Link>
         )}
         <Link href="/collection" className={cn("py-2 text-libelle-l text-white", stock === 0 && cn(button.base, button.kraft, button.l, "text-encre-900"))}>
           Voir ma collection
+          <LinkHint />
         </Link>
       </div>
     </main>

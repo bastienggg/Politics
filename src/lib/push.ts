@@ -1,6 +1,7 @@
 import "server-only";
 import webpush from "web-push";
 import { db } from "@/lib/db";
+import { isPushEndpoint } from "@/lib/push-endpoint";
 
 /*
  * Notifications push (Web Push, clés VAPID). Elles arrivent sur l'appareil,
@@ -54,11 +55,12 @@ export async function sendPush(userId: string, kind: PushKind, payload: PushPayl
     if (!user || user.banned || !user[PREF[kind]]) return;
     const body = JSON.stringify(payload);
     await Promise.all(
-      user.pushSubscriptions.map(async (s) => {
+      user.pushSubscriptions.filter((s) => isPushEndpoint(s.endpoint)).map(async (s) => {
         try {
           await webpush.sendNotification({ endpoint: s.endpoint, keys: { p256dh: s.p256dh, auth: s.auth } }, body, {
             TTL: 60 * 60 * 6,
             urgency: "normal",
+            timeout: 10_000,
           });
         } catch (e) {
           const status = (e as { statusCode?: number }).statusCode;

@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { Bell, ChevronLeft } from "lucide-react";
 import { EMBLEMS, type Emblem } from "@/lib/game/config";
+import { LinkHint } from "@/components/shared/link-hint";
 import { cn } from "@/lib/utils";
 
 /** Logo « Polictic’s » (composant Figma « Logo »). */
@@ -53,6 +54,7 @@ export function TabHeader({ title, tokens, unread = 0 }: { title: string; tokens
         >
           <Bell className="size-5" strokeWidth={2} />
           {unread > 0 && <span className="absolute top-2 right-2.5 size-2.5 rounded-full border-2 border-white bg-erreur" />}
+          <LinkHint />
         </Link>
       </div>
     </header>
@@ -72,6 +74,7 @@ export function BackHeader({ title, href, dark = false }: { title: string; href:
         )}
       >
         <ChevronLeft className="size-[22px]" strokeWidth={1.83} />
+        <LinkHint />
       </Link>
       <h1 className={cn("min-w-0 flex-1 truncate text-center text-titre-s", dark ? "text-white" : "text-encre-900")}>
         {title}
@@ -114,7 +117,7 @@ export const narrow = "lg:mx-auto lg:w-full lg:max-w-[720px]";
 
 /** Grille de cartes : 3 colonnes sur téléphone, autant que la largeur permet au-delà. */
 export const cardGrid =
-  "grid grid-cols-3 justify-items-center gap-x-2 gap-y-3 md:grid-cols-[repeat(auto-fill,minmax(116px,1fr))] md:gap-x-3 md:gap-y-5";
+  "grid grid-cols-3 justify-items-center gap-x-2 gap-y-3 max-[359px]:[zoom:0.84] md:grid-cols-[repeat(auto-fill,minmax(116px,1fr))] md:gap-x-3 md:gap-y-5";
 
 /** Léger soulèvement des cartes au survol (souris uniquement). */
 export const cardHover = "block rounded-[11px] transition duration-150 hover:-translate-y-1 focus-visible:-translate-y-1";

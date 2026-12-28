@@ -1,6 +1,6 @@
 import Image from "next/image";
 import type { Country, PoliticalSide, Rarity } from "@/generated/prisma/enums";
-import type { CardData } from "@/lib/game/cards";
+import type { CardData, MiniCard } from "@/lib/game/cards";
 import { COUNTRIES, RARITIES, SIDES } from "@/lib/game/config";
 import { cn } from "@/lib/utils";
 
@@ -122,16 +122,18 @@ export function RarityBadge({ rarity, label }: { rarity: Rarity; label: string }
 }
 
 /** Zone d'illustration : couleur du bord, motif de rareté, photo. */
-export function CardArt({ card, sizes, priority }: { card: CardData; sizes: string; priority?: boolean }) {
+export function CardArt({ card, sizes, priority }: { card: MiniCard; sizes: string; priority?: boolean }) {
   return (
     <div className={cn("relative size-full overflow-hidden", SIDE_BG[card.side])}>
-      {/* eslint-disable-next-line @next/next/no-img-element -- motif décoratif */}
-      <img src={MOTIF[card.rarity]} alt="" className="absolute inset-0 size-full object-cover" />
       {!card.imageUrl && (
-        // Pas de photo libre de droits : les initiales.
+        // Pas de photo libre de droits : le motif de rareté et les initiales.
+        <>
+          {/* eslint-disable-next-line @next/next/no-img-element -- motif décoratif */}
+          <img src={MOTIF[card.rarity]} alt="" className="absolute inset-0 size-full object-cover" />
         <span aria-hidden className="absolute inset-0 flex items-center justify-center font-affiche text-[56px] leading-none text-white/90">
           {(card.firstName[0] ?? "") + (card.lastName[0] ?? "")}
         </span>
+        </>
       )}
       {card.imageUrl && (
         <Image
@@ -166,7 +168,7 @@ export function Card({
         aria-label={card.name}
         style={{ zoom: width / 300, ...frame.style }}
         className={cn(
-          "flex h-[430px] w-[300px] flex-col rounded-[18px] p-2 text-left drop-shadow-[0_3px_4px_#1e123829]",
+          "flex h-[430px] w-[300px] flex-col rounded-[18px] p-2 text-left shadow-[0_3px_8px_#1e123829]",
           frame.className,
         )}
       >
@@ -212,7 +214,7 @@ export function CardBack({ width = 300, className }: { width?: number; className
     <div style={{ width, height: (width * 430) / 300 }} className={cn("shrink-0", className)}>
       <div
         style={{ zoom: width / 300 }}
-        className="relative h-[430px] w-[300px] rounded-[18px] bg-white drop-shadow-[0_3px_4px_#1e123829]"
+        className="relative h-[430px] w-[300px] rounded-[18px] bg-white shadow-[0_3px_8px_#1e123829]"
       >
         <div className="absolute inset-2 rounded-[12px] bg-tampon-700" />
         {/* eslint-disable-next-line @next/next/no-img-element -- illustration vectorielle */}

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Form from "next/form";
 import { Search, Users } from "lucide-react";
 import { BackHeader, narrow } from "@/components/game/chrome";
 import { RequestActions } from "@/components/social/friend-button";
@@ -37,7 +38,7 @@ export default async function AmisPage({ searchParams }: PageProps<"/amis">) {
     <div className={narrow}>
       <BackHeader title="Amis" href="/profil" />
       <div className="flex flex-col gap-5 px-6 pt-2 pb-5">
-        <form action="/amis" className="flex items-center gap-2 rounded-[14px] bg-white px-4 py-3" role="search">
+        <Form action="/amis" className="flex items-center gap-2 rounded-[14px] bg-white px-4 py-3" role="search">
           <Search className="size-5 text-encre-600" />
           <input
             name="q"
@@ -49,10 +50,10 @@ export default async function AmisPage({ searchParams }: PageProps<"/amis">) {
             maxLength={20}
             className="min-w-0 flex-1 bg-transparent text-corps-m text-encre-900 outline-none placeholder:text-encre-400"
           />
-          <button type="submit" className="text-libelle-m text-tampon-500">
+          <button type="submit" className="-my-3 -mr-3 p-3 text-libelle-m text-tampon-500">
             Chercher
           </button>
-        </form>
+        </Form>
 
         {q.length >= 2 && (
           <List title={`Résultats pour « ${q} »`}>

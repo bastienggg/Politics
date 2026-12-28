@@ -25,9 +25,14 @@ const validateAuthInput = createAuthMiddleware(async (ctx) => {
       break;
     }
     case "/sign-in/email":
-    case "/request-password-reset":
+    case "/request-password-reset": {
+      if (!emailSchema.safeParse(body.email).success) fail("Adresse e-mail invalide.");
+      break;
+    }
     case "/email-otp/send-verification-otp": {
       if (!emailSchema.safeParse(body.email).success) fail("Adresse e-mail invalide.");
+      // Seul usage prévu : vérifier l'adresse. Pas de connexion ni de mot de passe par code.
+      if (body.type !== "email-verification") fail("Demande invalide.");
       break;
     }
     case "/reset-password": {

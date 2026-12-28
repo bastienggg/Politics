@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BackHeader } from "@/components/game/chrome";
 import { ShowcaseEditor } from "@/components/social/showcase-editor";
-import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { getCatalogue, getOwned, toMini } from "@/lib/game/cards";
 import { getPlayer } from "@/lib/game/player";
 import { getShowcaseIds, SHOWCASE_SIZE } from "@/lib/social/showcase";
 
@@ -15,7 +15,7 @@ export default async function VitrinePage() {
   const user = await getPlayer();
   const [catalogue, owned, ids] = await Promise.all([getCatalogue(), getOwned(user.id), getShowcaseIds(user.id)]);
   // Les plus rares d'abord : ce sont celles qu'on a envie de montrer.
-  const cards = catalogue.filter((c) => owned.has(c.id)).sort((a, b) => RANK[a.rarity] - RANK[b.rarity] || a.number - b.number);
+  const cards = catalogue.filter((c) => owned.has(c.id)).sort((a, b) => RANK[a.rarity] - RANK[b.rarity] || a.number - b.number).map(toMini);
 
   return (
     <>

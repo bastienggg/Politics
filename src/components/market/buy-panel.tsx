@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, useTransition } from "react";
+import { useRef, useState, useTransition } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { Tag } from "lucide-react";
@@ -8,6 +8,8 @@ import { CardMini } from "@/components/game/card-mini";
 import { button, formatTokens } from "@/components/game/chrome";
 import { buyListingAction } from "@/lib/game/actions";
 import type { CardData } from "@/lib/game/cards";
+import { useResetOnLeave, useSheet } from "@/components/shared/use-sheet";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 import { Price, sheetPanel } from "./market-ui";
@@ -29,13 +31,9 @@ export function BuyPanel({
   const [error, setError] = useState<string>();
   const [pending, start] = useTransition();
 
-  useEffect(() => {
-    if (!sheet) return;
-    const onKey = (e: KeyboardEvent) =>
-      e.key === "Escape" && !pending && setSheet(null);
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [sheet, pending]);
+  const panel = useRef<HTMLDivElement>(null);
+  useSheet(panel, sheet !== null, () => !pending && setSheet(null));
+  useResetOnLeave(() => setSheet(null));
 
   function open() {
     setError(undefined);
@@ -44,7 +42,7 @@ export function BuyPanel({
 
   function buy() {
     start(async () => {
-      const r = await buyListingAction(listingId);
+      const r = await safely(() => buyListingAction(listingId), { error: OFFLINE, missing: undefined });
       if (r?.missing) {
         setMissing(r.missing);
         setSheet("missing");
@@ -73,6 +71,8 @@ export function BuyPanel({
             onClick={() => !pending && setSheet(null)}
           >
             <div
+              ref={panel}
+              tabIndex={-1}
               role="dialog"
               aria-modal="true"
               aria-labelledby="buy-title"

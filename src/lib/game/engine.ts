@@ -121,21 +121,30 @@ export class QuickSellError extends Error {}
 export async function quickSell(userId: string, items: { personalityId: string; quantity: number }[]) {
   return db.$transaction(async (tx) => {
     await lockUser(tx, userId);
+    // Tout est lu puis écrit en une requête : une grosse collection compte des centaines de doublons.
+    const wanted = new Map<string, number>();
+    for (const { personalityId, quantity } of items) {
+      if (quantity > 0) wanted.set(personalityId, (wanted.get(personalityId) ?? 0) + quantity);
+    }
+    const ids = [...wanted.keys()];
+    const cards = await tx.userCard.findMany({
+      where: { userId, personalityId: { in: ids } },
+      select: { personalityId: true, quantity: true, personality: { select: { rarity: true } } },
+    });
+    if (cards.length !== ids.length) throw new QuickSellError("Tu n’as pas autant de doublons.");
     let total = 0;
     let count = 0;
-    for (const { personalityId, quantity } of items) {
-      if (quantity <= 0) continue;
-      const card = await tx.userCard.findUnique({
-        where: { userId_personalityId: { userId, personalityId } },
-        select: { quantity: true, personality: { select: { rarity: true } } },
-      });
-      if (!card || card.quantity - 1 < quantity) throw new QuickSellError("Tu n’as pas autant de doublons.");
-      await tx.userCard.update({
-        where: { userId_personalityId: { userId, personalityId } },
-        data: { quantity: { decrement: quantity } },
-      });
+    for (const card of cards) {
+      const quantity = wanted.get(card.personalityId)!;
+      if (card.quantity - 1 < quantity) throw new QuickSellError("Tu n’as pas autant de doublons.");
       total += RARITIES[card.personality.rarity].quickSellPrice * quantity;
       count += quantity;
+    }
+    if (count > 0) {
+      await tx.$executeRaw`
+        UPDATE "UserCard" u SET quantity = u.quantity - s.n, "updatedAt" = now()
+        FROM unnest(${ids}::text[], ${[...wanted.values()]}::int[]) AS s(id, n)
+        WHERE u."userId" = ${userId} AND u."personalityId" = s.id`;
     }
     if (count === 0) throw new QuickSellError("Choisis au moins une carte.");
     await tx.user.update({ where: { id: userId }, data: { tokens: { increment: total } } });

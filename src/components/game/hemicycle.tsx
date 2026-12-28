@@ -22,7 +22,7 @@ function layout(count: number) {
     for (let k = 0; k < n; k++) {
       const angle = Math.PI * (1 - k / (n - 1));
       // Arrondi : serveur et navigateur doivent produire exactement le même SVG.
-      const round = (v: number) => Math.round(v * 10_000) / 10_000;
+      const round = (v: number) => Math.round(v * 1_000) / 1_000;
       seats.push({ x: round(r * Math.cos(angle)), y: round(r * Math.sin(angle)), angle, row });
     }
   });
@@ -51,20 +51,17 @@ export function Hemicycle({
   // Rayon d'un siège : 40 % de l'écart entre deux rangées.
   const rows = rowsFor(seats.length);
   const dot = Math.round(((1 - INNER) / (rows - 1)) * 0.4 * 10_000) / 10_000;
+  // Un seul tracé par couleur : des points ronds, bien plus légers qu'un cercle par siège.
+  const paths = new Map<string, string>();
+  points.forEach((p, i) => {
+    const color = seats[i].owned ? (fill ?? SIDE_FILL[seats[i].side]) : "#ddd8ea";
+    paths.set(color, `${paths.get(color) ?? ""}M${p.x} ${-p.y}h0`);
+  });
   return (
     <svg viewBox="-1.07 -1.07 2.14 1.14" className={className} role="img" aria-label={label}>
-      {points.map((p, i) => {
-        const seat = seats[i];
-        return (
-          <circle
-            key={i}
-            cx={p.x}
-            cy={-p.y}
-            r={dot}
-            fill={seat.owned ? (fill ?? SIDE_FILL[seat.side]) : "#ddd8ea"}
-          />
-        );
-      })}
+      {[...paths].map(([color, d]) => (
+        <path key={color} d={d} stroke={color} strokeWidth={dot * 2} strokeLinecap="round" />
+      ))}
     </svg>
   );
 }

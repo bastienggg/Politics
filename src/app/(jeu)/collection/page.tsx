@@ -1,15 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Heart, Mail } from "lucide-react";
-import { CardMini, CardMissing } from "@/components/game/card-mini";
-import {
-  button,
-  TabHeader,
-  cardGrid,
-  cardHover,
-} from "@/components/game/chrome";
+import { button, TabHeader } from "@/components/game/chrome";
 import { CollectionFilters } from "@/components/game/collection-filters";
+import { CollectionGrid, type Slot } from "@/components/game/collection-grid";
 import { Hemicycle } from "@/components/game/hemicycle";
+import { LinkHint } from "@/components/shared/link-hint";
 import type {
   CardSet,
   Country,
@@ -17,7 +13,7 @@ import type {
   PoliticalSide,
   Rarity,
 } from "@/generated/prisma/enums";
-import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { getCatalogue, getOwned, toMini } from "@/lib/game/cards";
 import { COUNTRIES, ERAS, RARITIES, SETS, SIDES } from "@/lib/game/config";
 import { type Filters, filtersToQuery, matches } from "@/lib/game/filters";
 import { getPlayer } from "@/lib/game/player";
@@ -104,6 +100,7 @@ export default async function CollectionPage({
                 )}
               >
                 {SETS[s].label}
+                <LinkHint />
               </Link>
             ))}
           </nav>
@@ -133,6 +130,7 @@ export default async function CollectionPage({
             <span className="text-corps-m text-encre-600">
               {wishlist.length || "vide"}
             </span>
+            <LinkHint />
           </Link>
           {ownedAll.size > 0 && (
             <CollectionFilters
@@ -172,35 +170,14 @@ export default async function CollectionPage({
                 Aucune carte ne correspond à ces filtres.
               </p>
             ) : (
-              <ul className={cn("-mx-2 md:mx-0", cardGrid)}>
-                {visible.map((card) => {
-                  const q = owned.get(card.id)?.quantity ?? 0;
-                  return (
-                    // Les longues séries ne dessinent que les cartes proches de l’écran.
-                    <li
-                      key={card.id}
-                      className="[contain-intrinsic-size:108px_150px] [content-visibility:auto]"
-                    >
-                      <Link
-                        href={`/collection/${card.slug}`}
-                        aria-label={
-                          q ? card.name : `Carte N° ${card.number}, à trouver`
-                        }
-                        className={cardHover}
-                      >
-                        {q ? (
-                          <CardMini card={card} quantity={q} />
-                        ) : (
-                          <CardMissing
-                            number={card.number}
-                            wished={wished.has(card.id)}
-                          />
-                        )}
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ul>
+              <CollectionGrid
+                key={filtersToQuery(filters)}
+                slots={visible.map((c): Slot =>
+                  c.quantity
+                    ? { card: toMini(c), quantity: c.quantity }
+                    : { slug: c.slug, number: c.number, wished: wished.has(c.id) },
+                )}
+              />
             )}
           </div>
         )}
