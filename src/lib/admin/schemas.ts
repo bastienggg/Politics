@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import { CardSet, Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import { httpsUrlSchema, multiLine, singleLine } from "@/lib/validation";
 
 const optional = <T extends z.ZodTypeAny>(schema: T) =>
@@ -32,6 +32,7 @@ export const personalitySchema = z
     ),
     side: z.enum(PoliticalSide, { error: "Bord politique invalide." }),
     country: z.enum(Country, { error: "Pays invalide." }).default("FRANCE"),
+    set: z.enum(CardSet, { error: "Série invalide." }).optional(),
     rarity: z.enum(Rarity, { error: "Rareté invalide." }),
     era: z.enum(Era, { error: "Époque invalide." }),
     party: optional(singleLine(1, 60)),

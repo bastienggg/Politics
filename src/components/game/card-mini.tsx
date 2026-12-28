@@ -1,3 +1,4 @@
+import { Heart } from "lucide-react";
 import type { CardData } from "@/lib/game/cards";
 import { cn } from "@/lib/utils";
 import { RARITIES } from "@/lib/game/config";
@@ -50,15 +51,16 @@ export function CardMini({
 }
 
 /** Emplacement d'une carte pas encore obtenue. */
-export function CardMissing({ number, width = 108, className }: { number: number; width?: number; className?: string }) {
+export function CardMissing({ number, wished = false, width = 108, className }: { number: number; wished?: boolean; width?: number; className?: string }) {
   return (
     <div style={{ width, height: (width * 150) / 108 }} className={cn("shrink-0", className)}>
       <div
         style={{ zoom: width / 108 }}
-        className="flex h-[150px] w-[108px] flex-col items-center justify-center gap-1 rounded-[11px] border-[1.5px] border-dashed border-encre-400 bg-creux text-encre-600"
+        className="relative flex h-[150px] w-[108px] flex-col items-center justify-center gap-1 rounded-[11px] border-[1.5px] border-dashed border-encre-400 bg-creux text-encre-600"
       >
         <span className="font-affiche text-affiche-s">N° {String(number).padStart(3, "0")}</span>
         <span className="text-libelle-xs">À trouver</span>
+        {wished && <Heart role="img" aria-label="Dans ta wishlist" className="absolute top-2 right-2 size-4 fill-bord-gauche text-bord-gauche" />}
       </div>
     </div>
   );

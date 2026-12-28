@@ -9,7 +9,7 @@ export const getPlayer = cache(async () => {
   const [fresh, unread] = await Promise.all([
     db.user.findUniqueOrThrow({
       where: { id: user.id },
-      select: { tokens: true, loginStreak: true, username: true, emblem: true },
+      select: { tokens: true, loginStreak: true, username: true, emblem: true, seenNews: true },
     }),
     db.notification.count({ where: { userId: user.id, readAt: null } }),
   ]);

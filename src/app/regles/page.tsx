@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { HistoryBack } from "@/components/game/history-back";
 import { RarityDots } from "@/components/game/card";
 import type { Rarity } from "@/generated/prisma/enums";
-import { GAME, RARITIES } from "@/lib/game/config";
+import { BOOSTERS, GAME, RARITIES } from "@/lib/game/config";
 
 export const metadata: Metadata = { title: "Règles et probabilités" };
 
@@ -23,7 +23,25 @@ export default function ReglesPage() {
         </p>
       </section>
       <section className="flex flex-col gap-2 px-6">
+        <h2 className="text-titre-s text-encre-900">Contenu selon le type</h2>
+        <p className="text-corps-m text-encre-600">Tu choisis le type au moment d’ouvrir, sans supplément.</p>
+        <dl className="flex flex-col divide-y divide-bordure rounded-[20px] bg-white px-4">
+          {Object.values(BOOSTERS).map((b) => (
+            <div key={b.label} className="flex items-baseline gap-3 py-3">
+              <dt className="w-[116px] shrink-0 text-libelle-m text-encre-900">
+                {b.icon} {b.label}
+              </dt>
+              <dd className="text-corps-m text-encre-600">{b.contents}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+      <section className="flex flex-col gap-2 px-6">
         <h2 className="text-titre-s text-encre-900">Probabilités par carte</h2>
+        <p className="text-corps-m text-encre-600">
+          Plus une personnalité est connue, plus sa carte est rare. Quand une série n’a aucune carte de la rareté
+          tirée, la carte est de la rareté inférieure la plus proche, ou supérieure s’il n’y en a pas en dessous.
+        </p>
         <dl className="flex flex-col divide-y divide-bordure rounded-[20px] bg-white px-4">
           {(Object.keys(RARITIES) as Rarity[]).map((r) => (
             <div key={r} className="flex items-center justify-between gap-3 py-3">
@@ -52,7 +70,7 @@ export default function ReglesPage() {
         <h2 className="text-titre-s text-encre-900">Conditions d’utilisation</h2>
         <p className="text-corps-m text-encre-600">
           Le jeu est réservé aux personnes de 15 ans ou plus. Les jetons n’ont aucune valeur monétaire. Les résumés
-          sont rédigés d’après Wikipédia (CC BY-SA) et les photos proviennent de Wikimedia Commons, sous les licences
+          sont rédigés d’après Wikipédia (CC BY-SA), l’Assemblée nationale et le Répertoire national des élus (Licence Ouverte), et les photos proviennent de Wikimedia Commons, sous les licences
           indiquées sur chaque fiche. Ton adresse e-mail sert uniquement à ta connexion ; tu peux demander la
           suppression de ton compte à tout moment.
         </p>

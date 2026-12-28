@@ -3,14 +3,16 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Card } from "@/components/game/card";
 import { BackHeader, EmblemAvatar } from "@/components/game/chrome";
+import { WishButton } from "@/components/game/wish-button";
 import { BuyPanel } from "@/components/market/buy-panel";
 import { PriceChart } from "@/components/market/price-chart";
 import { expiresIn, Price } from "@/components/market/market-ui";
 import { db } from "@/lib/db";
-import { getCatalogue } from "@/lib/game/cards";
+import { getCatalogue, getOwned } from "@/lib/game/cards";
 import { EMBLEMS, type Emblem } from "@/lib/game/config";
 import { getPriceStats } from "@/lib/game/market";
 import { getPlayer } from "@/lib/game/player";
+import { getWishlist } from "@/lib/game/wishlist";
 import { cn } from "@/lib/utils";
 
 // Données propres au joueur : rendu à chaque requête.
@@ -34,7 +36,7 @@ export default async function AnnoncePage({
   const card = (await getCatalogue()).find((c) => c.slug === slug);
   if (!card) notFound();
 
-  const [offers, stats] = await Promise.all([
+  const [offers, stats, owned, wishlist] = await Promise.all([
     db.listing.findMany({
       where: {
         personalityId: card.id,
@@ -58,6 +60,8 @@ export default async function AnnoncePage({
       },
     }),
     getPriceStats(card.id, card.rarity),
+    getOwned(user.id),
+    getWishlist(user.id),
   ]);
   const chosen = offers.find((o) => o.id === sp.offre) ?? offers[0];
   const emblemOf = (e: string | null): Emblem =>
@@ -125,6 +129,13 @@ export default async function AnnoncePage({
           )}
 
           <PriceChart stats={stats} />
+          {!owned.has(card.id) && (
+            <WishButton
+              id={card.id}
+              name={card.name}
+              wished={wishlist.includes(card.id)}
+            />
+          )}
           {chosen && (
             <BuyPanel
               listingId={chosen.id}

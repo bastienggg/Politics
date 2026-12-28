@@ -1,9 +1,9 @@
 import "server-only";
 import { cache } from "react";
 import { cacheLife, cacheTag } from "next/cache";
-import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { CardSet, Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
 import { db } from "@/lib/db";
-import { COUNTRIES, SIDES } from "@/lib/game/config";
+import { COUNTRIES, SETS, SIDES } from "@/lib/game/config";
 
 /** Ce qu'il faut pour dessiner une carte (grande, mini ou siège de l'hémicycle). */
 export type CardData = {
@@ -16,6 +16,7 @@ export type CardData = {
   shortName: string;
   side: PoliticalSide;
   country: Country;
+  set: CardSet;
   rarity: Rarity;
   era: Era;
   party: string | null;
@@ -60,13 +61,12 @@ function summarize(biography: string | null) {
   return (sentences[1] ?? sentences[0]).trim();
 }
 
-/** Toutes les cartes du jeu : la France d'abord, puis chaque pays, de gauche à droite. */
 /** Étiquette du cache du catalogue, invalidée par l'admin à chaque modification de carte. */
 export const CATALOGUE_TAG = "catalogue";
 
 /**
  * Catalogue en cache serveur : il ne change qu'avec l'admin, inutile de
- * relire 120 fiches et leurs carrières à chaque page.
+ * relire toutes les fiches et leurs carrières à chaque page.
  */
 async function loadCatalogue(): Promise<CardData[]> {
   "use cache";
@@ -80,6 +80,8 @@ async function loadCatalogue(): Promise<CardData[]> {
       shortName: true,
       side: true,
       country: true,
+      set: true,
+      tagline: true,
       rarity: true,
       era: true,
       party: true,
@@ -91,23 +93,26 @@ async function loadCatalogue(): Promise<CardData[]> {
       career: { select: { title: true, period: true } },
     },
   });
-  rows.sort((a, b) => COUNTRIES[a.country].order - COUNTRIES[b.country].order || SIDES[a.side].order - SIDES[b.side].order || a.seatOrder - b.seatOrder || a.name.localeCompare(b.name, "fr"));
+  // Les élus gardent leur numéro (seatOrder ne change jamais) ; les figures sont rangées de gauche à droite.
+  const elected = (s: CardSet) => s !== "FIGURES";
+  rows.sort((a, b) => SETS[a.set].order - SETS[b.set].order || (elected(a.set) ? a.seatOrder - b.seatOrder : 0) || COUNTRIES[a.country].order - COUNTRIES[b.country].order || SIDES[a.side].order - SIDES[b.side].order || a.seatOrder - b.seatOrder || a.name.localeCompare(b.name, "fr"));
   return rows.map((p, i) => {
     const best = [...p.career].sort((a, b) => weight(b.title) - weight(a.title))[0];
     return {
       id: p.id,
       slug: p.slug,
-      number: i + 1,
+      number: elected(p.set) ? SETS[p.set].firstNumber + p.seatOrder : i + 1,
       name: p.name,
       shortName: p.shortName,
       ...splitName(p.name, p.shortName),
       side: p.side,
       country: p.country,
+      set: p.set,
       rarity: p.rarity,
       era: p.era,
       party: p.party,
       dates: p.birthYear ? `${p.birthYear}–${p.deathYear ?? ""}`.replace(/–$/, "") : "",
-      role: best?.title ?? null,
+      role: elected(p.set) ? p.tagline : (best?.title ?? null),
       summary: summarize(p.biography),
       imageUrl: p.imageUrl,
     };

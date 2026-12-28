@@ -18,6 +18,8 @@
     "db:deploy": "prisma migrate deploy",
     "deploy": "ssh ${DEPLOY_HOST:-debian@37.59.119.75} /opt/apps/politics/scripts/deploy.sh",
     "seed:fetch": "tsx scripts/fetch-catalogue.ts",
+    "seed:fetch-elus": "tsx scripts/fetch-elus.ts",
+    "seed:rarities": "tsx scripts/rarities.ts",
     "db:seed": "tsx prisma/seed/seed.ts",
     "test": "vitest run",
     "test:unit": "vitest run --project unit",

@@ -49,15 +49,15 @@ test("inscription complète : formulaire, code e-mail, pseudo, premier booster",
   // Les boosters de bienvenue : on en ouvre un.
   await page.getByRole("link", { name: "Ouvrir un booster" }).click();
   await expect(page).toHaveURL(/\/boosters\/ouverture/);
-  await page.getByRole("button", { name: "Ouvrir l’enveloppe" }).click();
+  await page.getByRole("button", { name: "Ouvrir sans glisser" }).click();
   await expect(page).toHaveURL(/\/boosters\/[a-z0-9]+$/, { timeout: 20_000 });
   await page.getByRole("button", { name: "Retourner la première carte" }).click();
   await page.getByRole("button", { name: "Tout révéler" }).click();
   await expect(page.getByRole("heading", { name: "Dépouillement terminé" })).toBeVisible();
 
   await page.goto("/collection?vue=obtenues");
-  await expect(page.getByText(/sur 141 personnalités/)).toBeVisible();
-  await expect(page.getByRole("list").first().getByRole("listitem")).toHaveCount(5);
+  await expect(page.getByText(/sur 141 figures/)).toBeVisible();
+  await expect(page.getByRole("list").first().getByRole("listitem")).toHaveCount(4); // la cinquième est un élu
 });
 
 test("une redirection après connexion ne peut pas quitter le site", async ({ page }) => {

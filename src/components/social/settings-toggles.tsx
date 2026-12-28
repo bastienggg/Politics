@@ -142,7 +142,7 @@ export function PrefToggle({
   label,
   hint,
 }: {
-  pref: "notifyBoosterReady" | "notifySales" | "notifyFriends";
+  pref: "notifyBoosterReady" | "notifySales" | "notifyFriends" | "notifyWishlist";
   initial: boolean;
   icon: React.ReactNode;
   label: string;

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Flame, Pencil, Settings, Shield, Tag, Users } from "lucide-react";
+import { Flame, Pencil, Settings, Shield, Tag, Users, Heart } from "lucide-react";
 import { EmblemAvatar, TabHeader } from "@/components/game/chrome";
 import { toEmblem } from "@/components/social/emblem";
 import { MenuGroup, MenuLink, StatTile } from "@/components/social/menu";
@@ -127,6 +127,11 @@ export default async function ProfilPage() {
                   friends || undefined
                 )
               }
+            />
+            <MenuLink
+              href="/collection/wishlist"
+              icon={<Heart className="size-5" />}
+              label="Ma wishlist"
             />
             <MenuLink
               href="/marche?onglet=ventes"

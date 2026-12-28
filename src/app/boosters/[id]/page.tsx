@@ -17,7 +17,7 @@ export default async function BoosterRevealPage({ params }: PageProps<"/boosters
   const user = await requireOnboardedUser();
   const booster = await db.booster.findFirst({
     where: { id, userId: user.id, openedAt: { not: null } },
-    select: { cards: { orderBy: { position: "asc" }, select: { personalityId: true, isNew: true } } },
+    select: { kind: true, cards: { orderBy: { position: "asc" }, select: { personalityId: true, isNew: true } } },
   });
   if (!booster) notFound();
 
@@ -27,5 +27,5 @@ export default async function BoosterRevealPage({ params }: PageProps<"/boosters
     return card ? [{ card, isNew: c.isNew, quantity: owned.get(c.personalityId)?.quantity ?? 0 }] : [];
   });
 
-  return <RevealFlow cards={cards} stock={status.stock} />;
+  return <RevealFlow cards={cards} stock={status.stock} kind={booster.kind} />;
 }
