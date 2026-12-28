@@ -18,7 +18,7 @@ export function Showcase({ cards, empty }: { cards: CardData[]; empty: React.Rea
     <ul className={cardGrid}>
       {cards.map((card) => (
         <li key={card.id}>
-          <Link href={`/collection/${card.slug}`} aria-label={card.name} className={cardHover}>
+          <Link href={`/collection/${card.slug}`} className={cardHover}>
             <CardMini card={card} width={104} />
           </Link>
         </li>

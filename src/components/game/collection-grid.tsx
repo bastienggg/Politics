@@ -19,14 +19,14 @@ export function CollectionGrid({ slots }: { slots: Slot[] }) {
         {slots.slice(0, shown).map((s) =>
           "card" in s ? (
             <li key={s.card.slug}>
-              <Link href={`/collection/${s.card.slug}`} aria-label={s.card.name} className={cardHover}>
+              <Link href={`/collection/${s.card.slug}`} className={cardHover}>
                 <CardMini card={s.card} quantity={s.quantity} />
                 <LinkHint />
               </Link>
             </li>
           ) : (
             <li key={s.slug}>
-              <Link href={`/collection/${s.slug}`} aria-label={`Carte N° ${s.number}, à trouver`} className={cardHover}>
+              <Link href={`/collection/${s.slug}`} className={cardHover}>
                 <CardMissing number={s.number} wished={s.wished} />
                 <LinkHint />
               </Link>

@@ -33,7 +33,7 @@ export default async function AdminLayout({ children }: LayoutProps<"/admin">) {
             </Link>
           ))}
         </nav>
-        <p className="mt-auto hidden text-corps-s text-encre-400 md:block">{admin.email}</p>
+        <p className="mt-auto hidden text-corps-s text-tampon-100 md:block">{admin.email}</p>
       </aside>
       <main className="flex flex-1 flex-col gap-6 p-6 md:p-10">{children}</main>
     </div>

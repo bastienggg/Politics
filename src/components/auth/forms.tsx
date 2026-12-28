@@ -94,7 +94,7 @@ export function SignUpForm({ social }: { social: Social }) {
             <button type="submit" disabled={pending} className={cn(button.base, button.primary, button.l)}>
               {pending ? "Création…" : "Créer mon compte"}
             </button>
-            <Link href="/connexion" className="text-libelle-s text-tampon-500">
+            <Link href="/connexion" className="p-3 text-libelle-s text-tampon-500">
               Déjà inscrit ? Se connecter
             </Link>
           </>
@@ -180,7 +180,7 @@ export function LoginForm({ social }: { social: Social }) {
             <button type="submit" disabled={pending} className={cn(button.base, button.primary, button.l)}>
               {pending ? "Connexion…" : "Se connecter"}
             </button>
-            <Link href="/inscription" className="text-libelle-s text-tampon-500">
+            <Link href="/inscription" className="p-3 text-libelle-s text-tampon-500">
               Pas encore de compte ? S’inscrire
             </Link>
           </>
@@ -202,7 +202,7 @@ export function LoginForm({ social }: { social: Social }) {
           error={errors.password?.trim() ? errors.password : undefined}
           aria-invalid={!!errors.password}
         />
-        <Link href="/mot-de-passe" className={cn("self-start text-libelle-m", formError ? "self-center" : "", "text-tampon-500")}>
+        <Link href="/mot-de-passe" className={cn("-my-2 self-start py-3 text-libelle-m", formError ? "self-center" : "", "text-tampon-500")}>
           {formError ? "Réinitialiser mon mot de passe" : "Mot de passe oublié ?"}
         </Link>
         <SocialButtons social={social} next={next ?? undefined} />
