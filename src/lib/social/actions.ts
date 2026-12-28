@@ -105,7 +105,7 @@ export async function deletePushSubscriptionAction(endpoint: unknown): Promise<S
   return { ok: true };
 }
 
-const prefSchema = z.enum(["notifyBoosterReady", "notifySales", "notifyFriends"]);
+const prefSchema = z.enum(["notifyBoosterReady", "notifySales", "notifyFriends", "notifyWishlist"]);
 
 export async function setNotificationPrefAction(key: unknown, value: unknown): Promise<SocialState> {
   const user = await requireOnboardedUser();

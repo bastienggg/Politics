@@ -1,5 +1,7 @@
 import { BottomNav, SideNav } from "@/components/game/bottom-nav";
 import { ServiceWorkerRegister } from "@/components/social/sw-register";
+import { NewsModal } from "@/components/game/news-modal";
+import { NEWS, shouldShowNews } from "@/lib/game/news";
 import { getPlayer } from "@/lib/game/player";
 
 // Écrans de jeu : données du joueur, rendus à chaque requête.
@@ -20,6 +22,7 @@ export default async function JeuLayout({ children }: LayoutProps<"/">) {
       </div>
       <BottomNav />
       <ServiceWorkerRegister />
+      {shouldShowNews(user) && <NewsModal id={NEWS.id} title={NEWS.title} text={NEWS.text} />}
     </div>
   );
 }

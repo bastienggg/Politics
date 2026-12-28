@@ -2,6 +2,7 @@ import "server-only";
 import type { Prisma } from "@/generated/prisma/client";
 import { db } from "@/lib/db";
 import { GAME, RARITIES } from "@/lib/game/config";
+import { alertWishlists } from "@/lib/game/wishlist";
 import { sendPush } from "@/lib/push";
 
 type Tx = Prisma.TransactionClient;
@@ -45,7 +46,7 @@ async function giveCard(tx: Tx, userId: string, personalityId: string) {
 export async function createListing(userId: string, personalityId: string, price: number, days: number) {
   if (!Number.isInteger(price) || price < PRICE_MIN || price > PRICE_MAX) throw new MarketError("Prix invalide.");
   if (!(GAME.listingDurationsDays as readonly number[]).includes(days)) throw new MarketError("Durée invalide.");
-  return db.$transaction(async (tx) => {
+  const listing = await db.$transaction(async (tx) => {
     await lockUsers(tx, [userId]);
     const active = await tx.listing.count({ where: { sellerId: userId, status: "ACTIVE" } });
     if (active >= MAX_ACTIVE_LISTINGS) throw new MarketError(`Tu as déjà ${MAX_ACTIVE_LISTINGS} annonces en cours.`);
@@ -63,6 +64,8 @@ export async function createListing(userId: string, personalityId: string, price
       select: { id: true },
     });
   });
+  await alertWishlists(userId, personalityId, price);
+  return listing;
 }
 
 /** Retire une annonce active : la carte revient au vendeur. */
@@ -117,6 +120,7 @@ export async function buyListing(buyerId: string, listingId: string) {
     await tx.user.update({ where: { id: buyerId }, data: { tokens: { decrement: listing.price } } });
     await tx.user.update({ where: { id: listing.sellerId }, data: { tokens: { increment: earned } } });
     await giveCard(tx, buyerId, listing.personalityId);
+    await tx.wishlistItem.deleteMany({ where: { userId: buyerId, personalityId: listing.personalityId } });
     await tx.tokenTransaction.createMany({
       data: [
         { userId: buyerId, type: "MARKET_PURCHASE", amount: -listing.price, label: `Achat de ${personality.name}`, listingId },

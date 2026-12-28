@@ -24,7 +24,7 @@ export async function createPlayer(page: Page, prefix: string, opts: { tokens?: 
   if (opts.cards) {
     await sql(
       `INSERT INTO "UserCard"(id, "userId", "personalityId", quantity, "updatedAt")
-       SELECT $2 || p.id, $1, p.id, 2, now() FROM "Personality" p ORDER BY p."seatOrder" LIMIT $3`,
+       SELECT $2 || p.id, $1, p.id, 2, now() FROM "Personality" p WHERE p.set = 'FIGURES' ORDER BY p."seatOrder" LIMIT $3`,
       [user.id, randomUUID().slice(0, 8), opts.cards],
     );
   }

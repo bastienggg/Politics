@@ -8,14 +8,15 @@ import { db } from "@/lib/db";
  * Aucun e-mail n'est envoyé. Un échec d'envoi ne bloque jamais le jeu.
  */
 
-export type PushKind = "boosters" | "ventes" | "amis";
+export type PushKind = "boosters" | "ventes" | "amis" | "souhaits";
 
 export type PushPayload = { title: string; body?: string; href?: string; tag?: string };
 
-const PREF: Record<PushKind, "notifyBoosterReady" | "notifySales" | "notifyFriends"> = {
+const PREF: Record<PushKind, "notifyBoosterReady" | "notifySales" | "notifyFriends" | "notifyWishlist"> = {
   boosters: "notifyBoosterReady",
   ventes: "notifySales",
   amis: "notifyFriends",
+  souhaits: "notifyWishlist",
 };
 
 let configured: boolean | null = null;
@@ -45,6 +46,7 @@ export async function sendPush(userId: string, kind: PushKind, payload: PushPayl
         notifyBoosterReady: true,
         notifySales: true,
         notifyFriends: true,
+        notifyWishlist: true,
         banned: true,
         pushSubscriptions: { select: { id: true, endpoint: true, p256dh: true, auth: true } },
       },

@@ -23,7 +23,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 18705
   },
   {
     "slug": "jacques-rene-hebert",
@@ -44,7 +45,8 @@
     "notoriety": 44,
     "career": [],
     "rarity": "COMMUNE",
-    "seatOrder": 1
+    "seatOrder": 1,
+    "views": 4387
   },
   {
     "slug": "gracchus-babeuf",
@@ -64,8 +66,9 @@
     "imageLicense": "Public domain",
     "notoriety": 46,
     "career": [],
-    "rarity": "RARE",
-    "seatOrder": 2
+    "rarity": "COMMUNE",
+    "seatOrder": 2,
+    "views": 6936
   },
   {
     "slug": "louise-michel",
@@ -85,8 +88,9 @@
     "imageLicense": "Public domain",
     "notoriety": 54,
     "career": [],
-    "rarity": "EPIQUE",
-    "seatOrder": 3
+    "rarity": "RARE",
+    "seatOrder": 3,
+    "views": 32175
   },
   {
     "slug": "arlette-laguiller",
@@ -111,8 +115,9 @@
         "title": "Députée européenne"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 4
+    "rarity": "RARE",
+    "seatOrder": 4,
+    "views": 33808
   },
   {
     "slug": "olivier-besancenot",
@@ -133,7 +138,8 @@
     "notoriety": 23,
     "career": [],
     "rarity": "COMMUNE",
-    "seatOrder": 5
+    "seatOrder": 5,
+    "views": 25019
   },
   {
     "slug": "maximilien-de-robespierre",
@@ -166,8 +172,9 @@
         "title": "Président de la Convention nationale"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 0
+    "rarity": "EPIQUE",
+    "seatOrder": 0,
+    "views": 69185
   },
   {
     "slug": "georges-jacques-danton",
@@ -196,8 +203,9 @@
         "title": "Président de la Convention nationale"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 1
+    "rarity": "RARE",
+    "seatOrder": 1,
+    "views": 22554
   },
   {
     "slug": "louis-antoine-de-saint-just",
@@ -226,8 +234,9 @@
         "title": "Président de la Convention nationale"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 3
+    "rarity": "COMMUNE",
+    "seatOrder": 3,
+    "views": 13314
   },
   {
     "slug": "camille-desmoulins",
@@ -252,8 +261,9 @@
         "title": "Député de la Convention nationale"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 2
+    "rarity": "COMMUNE",
+    "seatOrder": 2,
+    "views": 9232
   },
   {
     "slug": "louis-blanc",
@@ -283,7 +293,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 5
+    "seatOrder": 5,
+    "views": 4139
   },
   {
     "slug": "victor-hugo",
@@ -325,7 +336,8 @@
       }
     ],
     "rarity": "LEGENDAIRE",
-    "seatOrder": 4
+    "seatOrder": 4,
+    "views": 126321
   },
   {
     "slug": "leon-gambetta",
@@ -362,8 +374,9 @@
         "title": "Président du Conseil"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 7
+    "rarity": "COMMUNE",
+    "seatOrder": 7,
+    "views": 15056
   },
   {
     "slug": "jules-ferry",
@@ -408,8 +421,9 @@
         "title": "Président du Sénat"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 6
+    "rarity": "RARE",
+    "seatOrder": 6,
+    "views": 27240
   },
   {
     "slug": "georges-clemenceau",
@@ -454,8 +468,9 @@
         "title": "Ministre de la Guerre"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 8
+    "rarity": "EPIQUE",
+    "seatOrder": 8,
+    "views": 47923
   },
   {
     "slug": "jules-guesde",
@@ -481,7 +496,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 9
+    "seatOrder": 9,
+    "views": 6640
   },
   {
     "slug": "jean-jaures",
@@ -510,8 +526,9 @@
         "title": "Député français"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 10
+    "rarity": "EPIQUE",
+    "seatOrder": 10,
+    "views": 46830
   },
   {
     "slug": "aristide-briand",
@@ -545,7 +562,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 11
+    "seatOrder": 11,
+    "views": 16781
   },
   {
     "slug": "edouard-herriot",
@@ -591,7 +609,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 12
+    "seatOrder": 12,
+    "views": 10833
   },
   {
     "slug": "leon-blum",
@@ -628,8 +647,9 @@
         "title": "Président du gouvernement provisoire de la République française"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 13
+    "rarity": "RARE",
+    "seatOrder": 13,
+    "views": 38602
   },
   {
     "slug": "jean-zay",
@@ -659,7 +679,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 14
+    "seatOrder": 14,
+    "views": 13199
   },
   {
     "slug": "vincent-auriol",
@@ -705,7 +726,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 15
+    "seatOrder": 15,
+    "views": 19204
   },
   {
     "slug": "maurice-thorez",
@@ -739,7 +761,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 16
+    "seatOrder": 16,
+    "views": 11380
   },
   {
     "slug": "guy-mollet",
@@ -777,7 +800,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 17
+    "seatOrder": 17,
+    "views": 6257
   },
   {
     "slug": "pierre-mendes-france",
@@ -818,8 +842,9 @@
         "title": "Député de l'Isère"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 18
+    "rarity": "RARE",
+    "seatOrder": 18,
+    "views": 24556
   },
   {
     "slug": "francois-mitterrand",
@@ -865,7 +890,8 @@
       }
     ],
     "rarity": "LEGENDAIRE",
-    "seatOrder": 19
+    "seatOrder": 19,
+    "views": 106458
   },
   {
     "slug": "georges-marchais",
@@ -895,7 +921,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 20
+    "seatOrder": 20,
+    "views": 19478
   },
   {
     "slug": "michel-rocard",
@@ -940,8 +967,9 @@
         "title": "Sénateur"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 24
+    "rarity": "EPIQUE",
+    "seatOrder": 24,
+    "views": 87750
   },
   {
     "slug": "pierre-mauroy",
@@ -986,8 +1014,9 @@
         "title": "Sénateur"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 22
+    "rarity": "COMMUNE",
+    "seatOrder": 22,
+    "views": 10638
   },
   {
     "slug": "jacques-delors",
@@ -1024,8 +1053,9 @@
         "title": "Président de la Commission européenne"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 21
+    "rarity": "COMMUNE",
+    "seatOrder": 21,
+    "views": 11869
   },
   {
     "slug": "robert-badinter",
@@ -1062,8 +1092,9 @@
         "title": "Sénateur"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 23
+    "rarity": "RARE",
+    "seatOrder": 23,
+    "views": 50306
   },
   {
     "slug": "laurent-fabius",
@@ -1109,7 +1140,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 28
+    "seatOrder": 28,
+    "views": 26531
   },
   {
     "slug": "edith-cresson",
@@ -1155,7 +1187,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 25
+    "seatOrder": 25,
+    "views": 18910
   },
   {
     "slug": "jack-lang",
@@ -1200,8 +1233,9 @@
         "title": "Président de l'Institut du monde arabe"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 27
+    "rarity": "RARE",
+    "seatOrder": 27,
+    "views": 29315
   },
   {
     "slug": "lionel-jospin",
@@ -1247,7 +1281,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 26
+    "seatOrder": 26,
+    "views": 38458
   },
   {
     "slug": "martine-aubry",
@@ -1289,7 +1324,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 29
+    "seatOrder": 29,
+    "views": 20632
   },
   {
     "slug": "segolene-royal",
@@ -1322,8 +1358,9 @@
         "title": "Ambassadeur chargé des pôles et des affaires maritimes"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 32
+    "rarity": "EPIQUE",
+    "seatOrder": 32,
+    "views": 60040
   },
   {
     "slug": "christiane-taubira",
@@ -1361,7 +1398,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 31
+    "seatOrder": 31,
+    "views": 19127
   },
   {
     "slug": "francois-hollande",
@@ -1406,8 +1444,9 @@
         "title": "Président de la République française"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 33
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 33,
+    "views": 92079
   },
   {
     "slug": "jean-luc-melenchon",
@@ -1448,8 +1487,9 @@
         "title": "Député des Bouches-du-Rhône"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 30
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 30,
+    "views": 515890
   },
   {
     "slug": "rene-dumont",
@@ -1470,7 +1510,8 @@
     "notoriety": 10,
     "career": [],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 7756
   },
   {
     "slug": "brice-lalonde",
@@ -1496,7 +1537,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 2
+    "seatOrder": 2,
+    "views": 5023
   },
   {
     "slug": "antoine-waechter",
@@ -1522,7 +1564,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 4
+    "seatOrder": 4,
+    "views": 2868
   },
   {
     "slug": "dominique-voynet",
@@ -1568,7 +1611,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 5
+    "seatOrder": 5,
+    "views": 9894
   },
   {
     "slug": "noel-mamere",
@@ -1598,7 +1642,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 3
+    "seatOrder": 3,
+    "views": 13215
   },
   {
     "slug": "daniel-cohn-bendit",
@@ -1627,8 +1672,9 @@
         "title": "Député européen"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 1
+    "rarity": "RARE",
+    "seatOrder": 1,
+    "views": 23398
   },
   {
     "slug": "cecile-duflot",
@@ -1658,7 +1704,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 7
+    "seatOrder": 7,
+    "views": 26861
   },
   {
     "slug": "yannick-jadot",
@@ -1687,8 +1734,9 @@
         "title": "Sénateur"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 6
+    "rarity": "RARE",
+    "seatOrder": 6,
+    "views": 38085
   },
   {
     "slug": "honore-gabriel-riqueti-de-mirabeau",
@@ -1713,8 +1761,9 @@
         "title": "Député de l'Assemblée constituante"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 2
+    "rarity": "COMMUNE",
+    "seatOrder": 2,
+    "views": 11743
   },
   {
     "slug": "gilbert-du-motier-de-la-fayette",
@@ -1752,7 +1801,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 4
+    "seatOrder": 4,
+    "views": 25245
   },
   {
     "slug": "nicolas-de-condorcet",
@@ -1794,7 +1844,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 15784
   },
   {
     "slug": "jacques-pierre-brissot",
@@ -1824,7 +1875,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 3
+    "seatOrder": 3,
+    "views": 2780
   },
   {
     "slug": "emmanuel-joseph-sieyes",
@@ -1869,8 +1921,9 @@
         "title": "Membre de l'Académie française"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 1
+    "rarity": "COMMUNE",
+    "seatOrder": 1,
+    "views": 8151
   },
   {
     "slug": "edouard-daladier",
@@ -1907,8 +1960,9 @@
         "title": "Maire d'Avignon"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 5
+    "rarity": "COMMUNE",
+    "seatOrder": 5,
+    "views": 13373
   },
   {
     "slug": "robert-schuman",
@@ -1953,8 +2007,9 @@
         "title": "Président du Parlement européen"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 6
+    "rarity": "COMMUNE",
+    "seatOrder": 6,
+    "views": 11775
   },
   {
     "slug": "georges-bidault",
@@ -2000,7 +2055,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 7
+    "seatOrder": 7,
+    "views": 16010
   },
   {
     "slug": "pierre-pflimlin",
@@ -2046,7 +2102,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 8
+    "seatOrder": 8,
+    "views": 3622
   },
   {
     "slug": "alain-poher",
@@ -2088,7 +2145,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 9
+    "seatOrder": 9,
+    "views": 17172
   },
   {
     "slug": "jean-lecanuet",
@@ -2130,7 +2188,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 10
+    "seatOrder": 10,
+    "views": 6098
   },
   {
     "slug": "jean-jacques-servan-schreiber",
@@ -2156,7 +2215,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 11
+    "seatOrder": 11,
+    "views": 8258
   },
   {
     "slug": "valery-giscard-d-estaing",
@@ -2202,7 +2262,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 13
+    "seatOrder": 13,
+    "views": 73302
   },
   {
     "slug": "simone-veil",
@@ -2243,8 +2304,9 @@
         "title": "Membre de l'Académie française"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 14
+    "rarity": "EPIQUE",
+    "seatOrder": 14,
+    "views": 103821
   },
   {
     "slug": "raymond-barre",
@@ -2286,7 +2348,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 12
+    "seatOrder": 12,
+    "views": 17901
   },
   {
     "slug": "francois-bayrou",
@@ -2332,7 +2395,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 15
+    "seatOrder": 15,
+    "views": 39507
   },
   {
     "slug": "jean-louis-borloo",
@@ -2365,8 +2429,9 @@
         "title": "Ministre de l'Économie, des Finances et de la Souveraineté industrielle et numérique"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 16
+    "rarity": "RARE",
+    "seatOrder": 16,
+    "views": 67472
   },
   {
     "slug": "emmanuel-macron",
@@ -2400,7 +2465,8 @@
       }
     ],
     "rarity": "LEGENDAIRE",
-    "seatOrder": 18
+    "seatOrder": 18,
+    "views": 229092
   },
   {
     "slug": "edouard-philippe",
@@ -2445,8 +2511,9 @@
         "title": "Membre du conseil d'administration"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 17
+    "rarity": "EPIQUE",
+    "seatOrder": 17,
+    "views": 144497
   },
   {
     "slug": "gabriel-attal",
@@ -2483,8 +2550,9 @@
         "title": "Premier ministre français"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 19
+    "rarity": "EPIQUE",
+    "seatOrder": 19,
+    "views": 167393
   },
   {
     "slug": "antoine-barnave",
@@ -2510,7 +2578,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 2770
   },
   {
     "slug": "adolphe-thiers",
@@ -2556,7 +2625,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 1
+    "seatOrder": 1,
+    "views": 23554
   },
   {
     "slug": "patrice-de-mac-mahon",
@@ -2586,7 +2656,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 2
+    "seatOrder": 2,
+    "views": 16642
   },
   {
     "slug": "alexandre-millerand",
@@ -2623,8 +2694,9 @@
         "title": "Président du Conseil"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 3
+    "rarity": "COMMUNE",
+    "seatOrder": 3,
+    "views": 11569
   },
   {
     "slug": "raymond-poincare",
@@ -2670,7 +2742,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 4
+    "seatOrder": 4,
+    "views": 19838
   },
   {
     "slug": "paul-reynaud",
@@ -2716,7 +2789,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 5
+    "seatOrder": 5,
+    "views": 14995
   },
   {
     "slug": "georges-mandel",
@@ -2746,7 +2820,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 6
+    "seatOrder": 6,
+    "views": 9650
   },
   {
     "slug": "antoine-pinay",
@@ -2792,7 +2867,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 9
+    "seatOrder": 9,
+    "views": 7154
   },
   {
     "slug": "joseph-laniel",
@@ -2826,7 +2902,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 8
+    "seatOrder": 8,
+    "views": 987
   },
   {
     "slug": "rene-coty",
@@ -2868,7 +2945,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 7
+    "seatOrder": 7,
+    "views": 29167
   },
   {
     "slug": "charles-de-gaulle",
@@ -2910,7 +2988,8 @@
       }
     ],
     "rarity": "LEGENDAIRE",
-    "seatOrder": 10
+    "seatOrder": 10,
+    "views": 196329
   },
   {
     "slug": "michel-debre",
@@ -2955,8 +3034,9 @@
         "title": "Député européen"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 14
+    "rarity": "RARE",
+    "seatOrder": 14,
+    "views": 29552
   },
   {
     "slug": "andre-malraux",
@@ -2985,8 +3065,9 @@
         "title": "Ministre de la Culture"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 11
+    "rarity": "EPIQUE",
+    "seatOrder": 11,
+    "views": 106794
   },
   {
     "slug": "georges-pompidou",
@@ -3020,7 +3101,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 13
+    "seatOrder": 13,
+    "views": 63358
   },
   {
     "slug": "maurice-couve-de-murville",
@@ -3066,7 +3148,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 12
+    "seatOrder": 12,
+    "views": 7789
   },
   {
     "slug": "jacques-chaban-delmas",
@@ -3103,8 +3186,9 @@
         "title": "Président du conseil régional d'Aquitaine"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 15
+    "rarity": "RARE",
+    "seatOrder": 15,
+    "views": 25864
   },
   {
     "slug": "pierre-messmer",
@@ -3150,7 +3234,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 16
+    "seatOrder": 16,
+    "views": 13331
   },
   {
     "slug": "jacques-chirac",
@@ -3196,7 +3281,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 19
+    "seatOrder": 19,
+    "views": 89562
   },
   {
     "slug": "charles-pasqua",
@@ -3230,7 +3316,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 17
+    "seatOrder": 17,
+    "views": 27066
   },
   {
     "slug": "edouard-balladur",
@@ -3272,7 +3359,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 18
+    "seatOrder": 18,
+    "views": 37448
   },
   {
     "slug": "philippe-seguin",
@@ -3302,7 +3390,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 20
+    "seatOrder": 20,
+    "views": 17006
   },
   {
     "slug": "alain-juppe",
@@ -3348,7 +3437,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 21
+    "seatOrder": 21,
+    "views": 29026
   },
   {
     "slug": "michele-alliot-marie",
@@ -3394,7 +3484,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 22
+    "seatOrder": 22,
+    "views": 14861
   },
   {
     "slug": "jean-pierre-raffarin",
@@ -3431,8 +3522,9 @@
         "title": "Sénateur"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 23
+    "rarity": "RARE",
+    "seatOrder": 23,
+    "views": 19261
   },
   {
     "slug": "dominique-de-villepin",
@@ -3469,8 +3561,9 @@
         "title": "Premier ministre français"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 25
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 25,
+    "views": 416791
   },
   {
     "slug": "nicolas-sarkozy",
@@ -3515,8 +3608,9 @@
         "title": "Président de la République française"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 27
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 27,
+    "views": 142119
   },
   {
     "slug": "francois-fillon",
@@ -3562,7 +3656,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 26
+    "seatOrder": 26,
+    "views": 28867
   },
   {
     "slug": "michel-barnier",
@@ -3608,7 +3703,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 24
+    "seatOrder": 24,
+    "views": 28638
   },
   {
     "slug": "rachida-dati",
@@ -3645,8 +3741,9 @@
         "title": "Ministre de la Culture"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 28
+    "rarity": "RARE",
+    "seatOrder": 28,
+    "views": 35680
   },
   {
     "slug": "xavier-bertrand",
@@ -3692,7 +3789,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 29
+    "seatOrder": 29,
+    "views": 28959
   },
   {
     "slug": "valerie-pecresse",
@@ -3729,8 +3827,9 @@
         "title": "Conseillère régional d'Île-de-France"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 30
+    "rarity": "RARE",
+    "seatOrder": 30,
+    "views": 38633
   },
   {
     "slug": "laurent-wauquiez",
@@ -3775,8 +3874,9 @@
         "title": "Conseiller régional d'Auvergne-Rhône-Alpes"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 31
+    "rarity": "RARE",
+    "seatOrder": 31,
+    "views": 35612
   },
   {
     "slug": "paul-deroulede",
@@ -3802,7 +3902,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 5185
   },
   {
     "slug": "charles-maurras",
@@ -3831,8 +3932,9 @@
         "title": "Majoral du Félibrige"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 1
+    "rarity": "RARE",
+    "seatOrder": 1,
+    "views": 33414
   },
   {
     "slug": "pierre-poujade",
@@ -3858,7 +3960,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 2
+    "seatOrder": 2,
+    "views": 11694
   },
   {
     "slug": "jean-marie-le-pen",
@@ -3896,7 +3999,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 3
+    "seatOrder": 3,
+    "views": 68997
   },
   {
     "slug": "marine-le-pen",
@@ -3941,8 +4045,9 @@
         "title": "Conseillère départemental du Pas-de-Calais"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 5
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 5,
+    "views": 262299
   },
   {
     "slug": "marion-marechal",
@@ -3979,8 +4084,9 @@
         "title": "Députée européenne"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 6
+    "rarity": "EPIQUE",
+    "seatOrder": 6,
+    "views": 72795
   },
   {
     "slug": "eric-zemmour",
@@ -4000,8 +4106,9 @@
     "imageLicense": "CC0",
     "notoriety": 44,
     "career": [],
-    "rarity": "COMMUNE",
-    "seatOrder": 4
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 4,
+    "views": 352992
   },
   {
     "slug": "jordan-bardella",
@@ -4042,8 +4149,9 @@
         "title": "Dirigeant de parti politique"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 7
+    "rarity": "EPIQUE",
+    "seatOrder": 7,
+    "views": 168757
   },
   {
     "slug": "olympe-de-gouges",
@@ -4064,7 +4172,8 @@
     "notoriety": 61,
     "career": [],
     "rarity": "EPIQUE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 41605
   },
   {
     "slug": "abbe-gregoire",
@@ -4110,7 +4219,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 1
+    "seatOrder": 1,
+    "views": 4785
   },
   {
     "slug": "hubertine-auclert",
@@ -4131,7 +4241,8 @@
     "notoriety": 26,
     "career": [],
     "rarity": "COMMUNE",
-    "seatOrder": 2
+    "seatOrder": 2,
+    "views": 5978
   },
   {
     "slug": "louise-weiss",
@@ -4157,7 +4268,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 3
+    "seatOrder": 3,
+    "views": 4243
   },
   {
     "slug": "jean-moulin",
@@ -4202,8 +4314,9 @@
         "title": "Préfet d'Eure-et-Loir"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 4
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 4,
+    "views": 302962
   },
   {
     "slug": "pierre-brossolette",
@@ -4224,7 +4337,8 @@
     "notoriety": 16,
     "career": [],
     "rarity": "COMMUNE",
-    "seatOrder": 5
+    "seatOrder": 5,
+    "views": 21120
   },
   {
     "slug": "jean-monnet",
@@ -4250,7 +4364,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 6
+    "seatOrder": 6,
+    "views": 20117
   },
   {
     "slug": "gisele-halimi",
@@ -4279,8 +4394,9 @@
         "title": "Délégué permanent de la France auprès de l'UNESCO"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 7
+    "rarity": "EPIQUE",
+    "seatOrder": 7,
+    "views": 150340
   },
   {
     "slug": "coluche",
@@ -4300,8 +4416,9 @@
     "imageLicense": "European Parliament",
     "notoriety": 40,
     "career": [],
-    "rarity": "COMMUNE",
-    "seatOrder": 9
+    "rarity": "EPIQUE",
+    "seatOrder": 9,
+    "views": 81253
   },
   {
     "slug": "bernard-tapie",
@@ -4338,8 +4455,9 @@
         "title": "Conseiller général des Bouches-du-Rhône"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 8
+    "rarity": "RARE",
+    "seatOrder": 8,
+    "views": 50708
   },
   {
     "slug": "nicolas-hulot",
@@ -4364,8 +4482,9 @@
         "title": "Ministre de la Transition écologique et solidaire"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 10
+    "rarity": "RARE",
+    "seatOrder": 10,
+    "views": 55144
   },
   {
     "slug": "jean-lassalle",
@@ -4402,8 +4521,9 @@
         "title": "Conseiller communautaire du Haut-Béarn"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 11
+    "rarity": "RARE",
+    "seatOrder": 11,
+    "views": 33013
   },
   {
     "slug": "francisco-franco",
@@ -4433,8 +4553,9 @@
         "title": "Chef de l’État espagnol"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 0
+    "rarity": "EPIQUE",
+    "seatOrder": 0,
+    "views": 74186
   },
   {
     "slug": "juan-carlos-ier",
@@ -4464,8 +4585,9 @@
         "title": "Roi d’Espagne"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 0
+    "rarity": "EPIQUE",
+    "seatOrder": 0,
+    "views": 34792
   },
   {
     "slug": "felipe-gonzalez",
@@ -4496,7 +4618,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 13410
   },
   {
     "slug": "jose-maria-aznar",
@@ -4531,7 +4654,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 8577
   },
   {
     "slug": "pedro-sanchez",
@@ -4561,8 +4685,9 @@
         "title": "Président du gouvernement d’Espagne"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 1
+    "rarity": "EPIQUE",
+    "seatOrder": 1,
+    "views": 71334
   },
   {
     "slug": "giuseppe-garibaldi",
@@ -4596,8 +4721,9 @@
         "title": "Député à l’Assemblée nationale française"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 0
+    "rarity": "RARE",
+    "seatOrder": 0,
+    "views": 16724
   },
   {
     "slug": "benito-mussolini",
@@ -4627,8 +4753,9 @@
         "title": "Chef de la République sociale italienne"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 0
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 0,
+    "views": 79810
   },
   {
     "slug": "alcide-de-gasperi",
@@ -4659,7 +4786,8 @@
       }
     ],
     "rarity": "COMMUNE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 2006
   },
   {
     "slug": "silvio-berlusconi",
@@ -4690,7 +4818,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 16405
   },
   {
     "slug": "giorgia-meloni",
@@ -4724,8 +4853,9 @@
         "title": "Présidente du Conseil des ministres"
       }
     ],
-    "rarity": "COMMUNE",
-    "seatOrder": 1
+    "rarity": "EPIQUE",
+    "seatOrder": 1,
+    "views": 74203
   },
   {
     "slug": "otto-von-bismarck",
@@ -4755,8 +4885,9 @@
         "title": "Chancelier de l’Empire allemand"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 0
+    "rarity": "EPIQUE",
+    "seatOrder": 0,
+    "views": 31871
   },
   {
     "slug": "rosa-luxemburg",
@@ -4787,7 +4918,8 @@
       }
     ],
     "rarity": "RARE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 17862
   },
   {
     "slug": "konrad-adenauer",
@@ -4817,8 +4949,9 @@
         "title": "Chancelier fédéral d’Allemagne"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 1
+    "rarity": "COMMUNE",
+    "seatOrder": 1,
+    "views": 7785
   },
   {
     "slug": "willy-brandt",
@@ -4852,8 +4985,9 @@
         "title": "Chancelier fédéral d’Allemagne"
       }
     ],
-    "rarity": "RARE",
-    "seatOrder": 0
+    "rarity": "COMMUNE",
+    "seatOrder": 0,
+    "views": 5250
   },
   {
     "slug": "angela-merkel",
@@ -4884,7 +5018,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 2
+    "seatOrder": 2,
+    "views": 18395
   },
   {
     "slug": "george-washington",
@@ -4914,8 +5049,9 @@
         "title": "Président des États-Unis"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 0
+    "rarity": "EPIQUE",
+    "seatOrder": 0,
+    "views": 23411
   },
   {
     "slug": "abraham-lincoln",
@@ -4945,8 +5081,9 @@
         "title": "Président des États-Unis"
       }
     ],
-    "rarity": "LEGENDAIRE",
-    "seatOrder": 1
+    "rarity": "EPIQUE",
+    "seatOrder": 1,
+    "views": 33486
   },
   {
     "slug": "franklin-delano-roosevelt",
@@ -4977,7 +5114,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 0
+    "seatOrder": 0,
+    "views": 57716
   },
   {
     "slug": "john-fitzgerald-kennedy",
@@ -5008,7 +5146,8 @@
       }
     ],
     "rarity": "EPIQUE",
-    "seatOrder": 1
+    "seatOrder": 1,
+    "views": 48435
   },
   {
     "slug": "barack-obama",
@@ -5038,8 +5177,9 @@
         "title": "Président des États-Unis"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 2
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 2,
+    "views": 64751
   },
   {
     "slug": "donald-trump",
@@ -5069,7 +5209,8 @@
         "title": "Président des États-Unis"
       }
     ],
-    "rarity": "EPIQUE",
-    "seatOrder": 0
+    "rarity": "LEGENDAIRE",
+    "seatOrder": 0,
+    "views": 233179
   }
 ]

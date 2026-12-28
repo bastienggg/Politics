@@ -10,6 +10,7 @@ import { db } from "@/lib/db";
 import { getCatalogue, getOwned } from "@/lib/game/cards";
 import { getOffers, settleExpiredListings } from "@/lib/game/market";
 import { getPlayer } from "@/lib/game/player";
+import { getWishlist } from "@/lib/game/wishlist";
 import { cn } from "@/lib/utils";
 
 // Données propres au joueur : rendu à chaque requête.
@@ -17,7 +18,7 @@ export const instant = false;
 
 export const metadata: Metadata = { title: "Marché" };
 
-const SORTS = { recentes: "Récentes", prix: "Moins chères", legendaires: "Légendaires", manquantes: "Il me manque" } as const;
+const SORTS = { recentes: "Récentes", prix: "Moins chères", legendaires: "Légendaires", manquantes: "Il me manque", wishlist: "Ma wishlist" } as const;
 type Sort = keyof typeof SORTS;
 
 /** Écrans 23 Marché, 24 aucun résultat et 31 Mes ventes. */
@@ -49,7 +50,12 @@ export default async function MarchePage({ searchParams }: PageProps<"/marche">)
 const normalize = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
 async function BuyTab({ userId, q, sort }: { userId: string; q: string; sort: Sort }) {
-  const [catalogue, offers, owned] = await Promise.all([getCatalogue(), getOffers(userId), getOwned(userId)]);
+  const [catalogue, offers, owned, wishlist] = await Promise.all([
+    getCatalogue(),
+    getOffers(userId),
+    getOwned(userId),
+    getWishlist(userId),
+  ]);
   const byId = new Map(catalogue.map((c) => [c.id, c]));
   const query = normalize(q.trim());
 
@@ -60,6 +66,7 @@ async function BuyTab({ userId, q, sort }: { userId: string; q: string; sort: So
   if (query) rows = rows.filter((r) => normalize(r.card.name).includes(query));
   if (sort === "legendaires") rows = rows.filter((r) => r.card.rarity === "LEGENDAIRE");
   if (sort === "manquantes") rows = rows.filter((r) => !owned.has(r.card.id));
+  if (sort === "wishlist") rows = rows.filter((r) => wishlist.includes(r.card.id));
   rows.sort((a, b) => (sort === "prix" ? a.price - b.price : b.latest.getTime() - a.latest.getTime()));
 
   const chip = (on: boolean) =>

@@ -1,7 +1,10 @@
-import type { Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+import type { CardSet, Country, Era, PoliticalSide, Rarity } from "@/generated/prisma/enums";
+
+import { SETS } from "@/lib/game/config";
 
 /** Filtres de la grille de la collection (écran 17), lus dans l'URL. */
 export type Filters = {
+  serie: CardSet;
   vue: "toutes" | "obtenues" | "manquantes";
   bord: PoliticalSide[];
   rarete: Rarity[];
@@ -26,6 +29,7 @@ export function matches(f: Filters, c: FilterableCard) {
 
 export function filtersToQuery(f: Filters) {
   const q = new URLSearchParams();
+  if (f.serie !== "FIGURES") q.set("serie", SETS[f.serie].slug);
   if (f.vue !== "toutes") q.set("vue", f.vue);
   if (f.bord.length) q.set("bord", f.bord.join(","));
   if (f.rarete.length) q.set("rarete", f.rarete.join(","));

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { type FilterableCard, type Filters, filtersToQuery, matches } from "@/lib/game/filters";
 
-const none: Filters = { vue: "toutes", bord: [], rarete: [], epoque: [], pays: [], doublons: false };
+const none: Filters = { serie: "FIGURES", vue: "toutes", bord: [], rarete: [], epoque: [], pays: [], doublons: false };
 const card = (over: Partial<FilterableCard> = {}): FilterableCard => ({
   side: "GAUCHE",
   rarity: "RARE",
@@ -39,8 +39,9 @@ describe("filtersToQuery", () => {
     expect(filtersToQuery(none)).toBe("/collection");
   });
   it("encode tous les filtres dans l'URL", () => {
-    const q = filtersToQuery({ vue: "obtenues", bord: ["GAUCHE"], rarete: ["RARE", "EPIQUE"], epoque: [], pays: ["ITALIE"], doublons: true });
+    const q = filtersToQuery({ serie: "MAIRES", vue: "obtenues", bord: ["GAUCHE"], rarete: ["RARE", "EPIQUE"], epoque: [], pays: ["ITALIE"], doublons: true });
     const sp = new URL(q, "https://x").searchParams;
+    expect(sp.get("serie")).toBe("maires");
     expect(sp.get("vue")).toBe("obtenues");
     expect(sp.get("rarete")).toBe("RARE,EPIQUE");
     expect(sp.get("pays")).toBe("ITALIE");

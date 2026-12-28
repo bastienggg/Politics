@@ -12,6 +12,7 @@ import type { Rarity } from "@/generated/prisma/enums";
 export type Sound =
   | "tap"
   | "tear"
+  | "rip"
   | "flip"
   | "rare"
   | "epic"
@@ -112,6 +113,9 @@ export function play(sound: Sound) {
     case "tear":
       noise(a, out, { dur: 0.35, gain: 0.35, from: 900, to: 5000 });
       tone(a, out, { freq: 220, to: 440, dur: 0.3, type: "triangle", gain: 0.06 });
+      break;
+    case "rip":
+      noise(a, out, { dur: 0.07, gain: 0.22, from: 1400 + Math.random() * 900, to: 3600 });
       break;
     case "flip":
       noise(a, out, { dur: 0.09, gain: 0.18, from: 3000, to: 1500 });

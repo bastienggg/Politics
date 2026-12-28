@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Mail, X } from "lucide-react";
+import type { BoosterKind } from "@/generated/prisma/enums";
 import type { CardData } from "@/lib/game/cards";
 import { RARITIES } from "@/lib/game/config";
 import { play, REVEAL_SOUND } from "@/lib/sound";
@@ -17,7 +18,7 @@ type Drawn = { card: CardData; isNew: boolean; quantity: number };
 const SUNBURST =
   "repeating-conic-gradient(from 0deg at 50% 45%, #f7dc8b33 0deg 9deg, transparent 9deg 18deg), radial-gradient(circle at 50% 45%, #d99b1f88 0%, transparent 60%)";
 
-export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) {
+export function RevealFlow({ cards, stock, kind }: { cards: Drawn[]; stock: number; kind: BoosterKind }) {
   // -1 : pile retournée. 0..n-1 : carte affichée. n : récapitulatif.
   const [step, setStep] = useState(-1);
   const total = cards.length;
@@ -34,7 +35,7 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
     setStep(next);
   }
 
-  if (step >= total) return <Recap cards={cards} stock={stock} />;
+  if (step >= total) return <Recap cards={cards} stock={stock} kind={kind} />;
 
   const current = step >= 0 ? cards[step] : null;
   const legendary = current?.card.rarity === "LEGENDAIRE";
@@ -105,7 +106,7 @@ export function RevealFlow({ cards, stock }: { cards: Drawn[]; stock: number }) 
 }
 
 /** 14 Dépouillement terminé. */
-function Recap({ cards, stock }: { cards: Drawn[]; stock: number }) {
+function Recap({ cards, stock, kind }: { cards: Drawn[]; stock: number; kind: BoosterKind }) {
   const fresh = cards.filter((c) => c.isNew).length;
   const doubles = cards.length - fresh;
   const duplicate = cards.find((c) => !c.isNew && c.quantity > 1);
@@ -159,7 +160,7 @@ function Recap({ cards, stock }: { cards: Drawn[]; stock: number }) {
       </div>
       <div className="flex flex-col items-center gap-2 px-6 pt-5" style={{ paddingBottom: "max(34px, env(safe-area-inset-bottom))" }}>
         {stock > 0 && (
-          <Link href="/boosters/ouverture" className={cn(button.base, button.kraft, button.l)}>
+          <Link href={`/boosters/ouverture?type=${kind}`} className={cn(button.base, button.kraft, button.l)}>
             <Mail className="size-[22px]" />
             Ouvrir le booster suivant ({stock} en stock)
           </Link>

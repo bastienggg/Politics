@@ -1,9 +1,10 @@
 import "server-only";
 import { randomInt } from "node:crypto";
 import type { Prisma } from "@/generated/prisma/client";
-import type { Rarity } from "@/generated/prisma/enums";
+import type { BoosterKind } from "@/generated/prisma/enums";
 import { db } from "@/lib/db";
 import { GAME, RARITIES } from "@/lib/game/config";
+import { drawBooster } from "@/lib/game/draw";
 
 type Tx = Prisma.TransactionClient;
 
@@ -63,20 +64,10 @@ export async function syncBoosters(userId: string): Promise<BoosterStatus> {
 // Ouverture
 // ─────────────────────────────────────────────────────────────
 
-function drawRarity(): Rarity {
-  // Tirage sur 10 000 pour respecter les probabilités affichées dans les règles.
-  let roll = randomInt(10_000) / 10_000;
-  for (const [rarity, { probability }] of Object.entries(RARITIES) as [Rarity, { probability: number }][]) {
-    if (roll < probability) return rarity;
-    roll -= probability;
-  }
-  return "COMMUNE";
-}
-
 export class NoBoosterError extends Error {}
 
-/** Ouvre le plus ancien booster en stock et ajoute ses 5 cartes à la collection. */
-export async function openBooster(userId: string): Promise<string> {
+/** Ouvre le plus ancien booster en stock, du type choisi, et ajoute ses 5 cartes à la collection. */
+export async function openBooster(userId: string, kind: BoosterKind = "CLASSIQUE"): Promise<string> {
   return db.$transaction(async (tx) => {
     await lockUser(tx, userId);
     await grantTimerBoosters(tx, userId);
@@ -88,10 +79,7 @@ export async function openBooster(userId: string): Promise<string> {
     });
     if (!booster) throw new NoBoosterError();
 
-    const pool = await tx.personality.findMany({ select: { id: true, rarity: true } });
-    const byRarity = new Map<Rarity, string[]>();
-    for (const p of pool) byRarity.set(p.rarity, [...(byRarity.get(p.rarity) ?? []), p.id]);
-
+    const pool = await tx.personality.findMany({ select: { id: true, rarity: true, country: true, set: true } });
     const owned = new Set(
       (await tx.userCard.findMany({ where: { userId, quantity: { gt: 0 } }, select: { personalityId: true } })).map(
         (c) => c.personalityId,
@@ -99,15 +87,7 @@ export async function openBooster(userId: string): Promise<string> {
     );
 
     // Cinq personnalités différentes dans une même enveloppe.
-    const picked: string[] = [];
-    for (let position = 0; position < GAME.cardsPerBooster; position++) {
-      let candidates: string[] = [];
-      for (let attempt = 0; attempt < 10 && candidates.length === 0; attempt++) {
-        candidates = (byRarity.get(drawRarity()) ?? []).filter((id) => !picked.includes(id));
-      }
-      if (candidates.length === 0) candidates = pool.map((p) => p.id).filter((id) => !picked.includes(id));
-      picked.push(candidates[randomInt(candidates.length)]);
-    }
+    const picked = drawBooster(kind, pool, (max) => randomInt(max));
 
     await tx.boosterCard.createMany({
       data: picked.map((personalityId, position) => ({
@@ -124,7 +104,9 @@ export async function openBooster(userId: string): Promise<string> {
         update: { quantity: { increment: 1 } },
       });
     }
-    await tx.booster.update({ where: { id: booster.id }, data: { openedAt: new Date() } });
+    await tx.booster.update({ where: { id: booster.id }, data: { openedAt: new Date(), kind } });
+    // Une carte obtenue n'est plus recherchée.
+    await tx.wishlistItem.deleteMany({ where: { userId, personalityId: { in: picked } } });
     return booster.id;
   });
 }

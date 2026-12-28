@@ -32,8 +32,10 @@ npm run dev
 | `npm run db:migrate` | Crée et applique une migration |
 | `npm run db:studio` | Explorer la base |
 | `npm run admin:create -- email` | Crée un administrateur ou promeut un compte |
-| `npm run db:seed` | Ajoute les 120 personnalités manquantes (`-- --update` rafraîchit aussi les existantes, sauf la rareté) |
+| `npm run db:seed` | Ajoute les cartes manquantes : figures, députés, maires (`-- --update` rafraîchit aussi les existantes, sauf la rareté) |
 | `npm run seed:fetch` | Régénère `prisma/seed/personalities.json` et `public/cartes/` depuis Wikipédia, Wikidata et Commons |
+| `npm run seed:fetch-elus` | Régénère `deputes.json` et `maires.json` (Assemblée nationale, Répertoire national des élus, Wikidata) : numéros et raretés déjà attribués sont gardés |
+| `npm run seed:rarities` | Recalcule les raretés selon la notoriété (visites et langues de Wikipédia) et écrit le SQL à mettre dans une migration |
 | `npm run deploy` | Déploie `main` sur le VPS |
 
 ## Tests
@@ -56,7 +58,10 @@ npx playwright install chromium   # une fois
 ## Organisation
 
 - `prisma/schema.prisma` : comptes, personnalités, collection, boosters, jetons, marché, missions, notifications
-- `src/lib/game/config.ts` : règles du jeu (raretés 60/28/10/2 %, booster toutes les 3 h, frais de marché 5 %…)
+- `src/lib/game/config.ts` : règles du jeu (raretés 60/28/10/2 %, 5 boosters toutes les 2 h, frais de marché 5 %…)
+- `src/lib/game/draw.ts` : tirage des cartes selon le type de booster (classique, pays, Assemblée, Mairies)
+- `src/lib/game/wishlist.ts` : cartes recherchées et alertes quand elles arrivent au marché
+- `src/lib/game/news.ts` : annonce de nouveautés, montrée une fois par joueur (changer `id`, date et texte à chaque mise à jour)
 - `src/lib/auth.ts` : configuration Better Auth, bonus de bienvenue (200 jetons et un booster)
 - `src/lib/session.ts` : `getSession`, `requireUser`, `requireOnboardedUser`
 - `src/proxy.ts` : redirection vers `/connexion` sans cookie de session

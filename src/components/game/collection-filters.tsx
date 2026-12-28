@@ -138,7 +138,7 @@ function FilterSheet({
           </button>
         </div>
         <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto px-6 pb-4">
-          <Group title="Pays">
+          {f.serie === "FIGURES" && <Group title="Pays">
             {(Object.keys(COUNTRIES) as Country[]).map((c) => (
               <button
                 key={c}
@@ -150,7 +150,7 @@ function FilterSheet({
                 {COUNTRIES[c].flag} {COUNTRIES[c].label}
               </button>
             ))}
-          </Group>
+          </Group>}
           <Group title="Bord politique">
             {(Object.keys(SIDES) as PoliticalSide[]).map((s) => (
               <button
@@ -177,7 +177,7 @@ function FilterSheet({
               </button>
             ))}
           </Group>
-          <Group title="Époque">
+          {f.serie === "FIGURES" && <Group title="Époque">
             {(Object.keys(ERAS) as Era[]).map((e) => (
               <button
                 key={e}
@@ -190,7 +190,7 @@ function FilterSheet({
                 <span className="ml-1 opacity-70">({ERAS[e].period})</span>
               </button>
             ))}
-          </Group>
+          </Group>}
           <label className="flex items-center justify-between rounded-[14px] bg-white px-4 py-3.5">
             <span className="text-libelle-l text-encre-900">
               Doublons seulement
@@ -229,6 +229,7 @@ function FilterSheet({
             type="button"
             onClick={() =>
               apply({
+                serie: f.serie,
                 vue: f.vue,
                 bord: [],
                 rarete: [],
