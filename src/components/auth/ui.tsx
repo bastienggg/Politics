@@ -52,7 +52,7 @@ export function Field({
             type="button"
             onClick={() => setVisible((v) => !v)}
             aria-label={visible ? "Masquer le mot de passe" : "Afficher le mot de passe"}
-            className="text-encre-900"
+            className="-mr-3 flex size-11 shrink-0 items-center justify-center text-encre-900"
           >
             {visible ? <Eye className="size-5" /> : <EyeOff className="size-5" />}
           </button>

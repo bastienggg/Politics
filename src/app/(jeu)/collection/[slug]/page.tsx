@@ -249,7 +249,7 @@ export default async function CardSheetPage({
                   href={details.wikipediaUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-libelle-m text-tampon-500"
+                  className="-my-3 py-3 text-libelle-m text-tampon-500"
                 >
                   Lire l’article
                 </a>
