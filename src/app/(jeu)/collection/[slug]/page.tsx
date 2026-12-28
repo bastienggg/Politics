@@ -3,10 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Card, RarityBadge, SideBadge } from "@/components/game/card";
 import { button, BackHeader } from "@/components/game/chrome";
+import { WishButton } from "@/components/game/wish-button";
 import { db } from "@/lib/db";
 import { getCatalogue, getOwned } from "@/lib/game/cards";
-import { COUNTRIES, ERAS, RARITIES } from "@/lib/game/config";
+import { COUNTRIES, ERAS, RARITIES, SETS } from "@/lib/game/config";
 import { getPlayer } from "@/lib/game/player";
+import { getWishlist } from "@/lib/game/wishlist";
 import { cn } from "@/lib/utils";
 
 // Données propres au joueur : rendu à chaque requête.
@@ -49,13 +51,18 @@ export default async function CardSheetPage({
   if (!card) notFound();
   const owned = (await getOwned(user.id)).get(card.id);
   const rarity = RARITIES[card.rarity];
+  const back =
+    card.set === "FIGURES"
+      ? "/collection"
+      : `/collection?serie=${SETS[card.set].slug}`;
 
   if (!owned) {
+    const wished = (await getWishlist(user.id)).includes(card.id);
     return (
       <>
         <BackHeader
           title={`N° ${String(card.number).padStart(3, "0")}`}
-          href="/collection"
+          href={back}
         />
         <div className="flex flex-col items-center gap-5 px-6 pt-3 lg:mx-auto lg:w-full lg:max-w-[420px]">
           <div className="flex h-[430px] w-[300px] flex-col items-center justify-center gap-2 rounded-[18px] border-2 border-dashed border-encre-400 bg-creux px-8 text-center text-encre-600">
@@ -77,6 +84,9 @@ export default async function CardSheetPage({
           >
             Ouvrir un booster
           </Link>
+          <div className="-mt-2 w-full">
+            <WishButton id={card.id} name={`N° ${card.number}`} wished={wished} />
+          </div>
           <Link
             href={`/marche?q=${encodeURIComponent(card.shortName)}`}
             className="-mt-2 py-2 text-libelle-l text-tampon-500"
@@ -104,7 +114,7 @@ export default async function CardSheetPage({
 
   return (
     <>
-      <BackHeader title={card.name} href="/collection" />
+      <BackHeader title={card.name} href={back} />
       <div className="flex flex-col gap-5 px-6 pt-2 lg:grid lg:grid-cols-[340px_minmax(0,1fr)] lg:items-start lg:gap-x-12">
         {/* Sur ordinateur, carte et biographie côte à côte : pas d'onglets. */}
         <nav
@@ -219,7 +229,13 @@ export default async function CardSheetPage({
             </section>
           )}
           <section className="flex flex-col gap-2 rounded-[14px] bg-white p-4 text-corps-s text-encre-600">
-            <p>Résumé rédigé d’après Wikipédia (CC BY-SA).</p>
+            <p>
+              {card.set === "FIGURES"
+                ? "Résumé rédigé d’après Wikipédia (CC BY-SA)."
+                : card.set === "DEPUTES"
+                  ? "Données de l’Assemblée nationale (Licence Ouverte) et de Wikidata."
+                  : "Répertoire national des élus, ministère de l’Intérieur (Licence Ouverte), et Wikidata."}
+            </p>
             {details.imageCredit && (
               <p>
                 Photo : {details.imageCredit}

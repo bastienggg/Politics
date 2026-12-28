@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { db } from "@/lib/db";
 import { requireAdmin } from "@/lib/session";
-import { GAME, RARITIES } from "@/lib/game/config";
+import { RARITIES } from "@/lib/game/config";
 import { Panel } from "@/components/admin/ui";
 import { fmt, rarityBadge, sideDot, sideOptions } from "@/components/admin/labels";
 
@@ -23,7 +23,7 @@ export default async function AdminHome() {
 
   const stats = [
     { label: "Joueurs", value: users, hint: bannedUsers ? `${bannedUsers} suspendu(s)` : undefined },
-    { label: "Cartes au catalogue", value: cards, hint: `objectif ${GAME.totalPersonalities}` },
+    { label: "Cartes au catalogue", value: cards, hint: "toutes séries" },
     { label: "Jetons en circulation", value: tokens._sum.tokens ?? 0 },
     { label: "Boosters ouverts", value: boostersOpened },
     { label: "Annonces actives", value: activeListings },

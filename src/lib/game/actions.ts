@@ -4,8 +4,11 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { Prisma } from "@/generated/prisma/client";
+import { BoosterKind } from "@/generated/prisma/enums";
 import { db } from "@/lib/db";
 import { EMBLEM_IDS } from "@/lib/game/config";
+import { NEWS } from "@/lib/game/news";
+import { setWished, WishlistError } from "@/lib/game/wishlist";
 import { NoBoosterError, openBooster, quickSell, QuickSellError } from "@/lib/game/engine";
 import { buyListing, cancelListing, createListing, InsufficientTokensError, MarketError, PRICE_MAX, PRICE_MIN } from "@/lib/game/market";
 import { requireOnboardedUser, requireUser } from "@/lib/session";
@@ -72,11 +75,13 @@ export async function checkUsername(value: string): Promise<{ ok: boolean; messa
 // Boosters
 // ─────────────────────────────────────────────────────────────
 
-export async function openBoosterAction(): Promise<{ error: string } | never> {
+export async function openBoosterAction(kind: unknown = "CLASSIQUE"): Promise<{ error: string } | never> {
   const user = await requireOnboardedUser();
+  const chosen = z.enum(BoosterKind).safeParse(kind);
+  if (!chosen.success) return { error: "Ce booster n’existe pas." };
   let id: string;
   try {
-    id = await openBooster(user.id);
+    id = await openBooster(user.id, chosen.data);
   } catch (e) {
     if (e instanceof NoBoosterError) return { error: "Aucun booster en stock pour le moment." };
     throw e;
@@ -164,4 +169,28 @@ export async function buyListingAction(listingId: string): Promise<BuyState> {
   revalidatePath("/marche");
   revalidatePath("/collection");
   redirect(`/achat/${listingId}`);
+}
+
+// ─────────────────────────────────────────────────────────────
+// Wishlist et nouveautés
+// ─────────────────────────────────────────────────────────────
+
+export async function setWishedAction(personalityId: unknown, wished: unknown): Promise<GameActionState> {
+  const user = await requireOnboardedUser();
+  const id = idSchema.safeParse(personalityId);
+  if (!id.success || typeof wished !== "boolean") return { message: "Carte introuvable." };
+  try {
+    await setWished(user.id, id.data, wished);
+  } catch (e) {
+    if (e instanceof WishlistError) return { message: e.message };
+    throw e;
+  }
+  revalidatePath("/collection", "layout");
+  return { ok: true };
+}
+
+/** Le joueur a fermé l'annonce de nouveautés : elle ne reviendra plus. */
+export async function dismissNewsAction() {
+  const user = await requireUser();
+  await db.user.update({ where: { id: user.id }, data: { seenNews: NEWS.id } });
 }

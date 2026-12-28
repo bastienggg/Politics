@@ -5,9 +5,11 @@ export type Seat = { side: PoliticalSide; owned: boolean };
 
 const INNER = 0.42;
 
+const rowsFor = (count: number) => (count > 400 ? 14 : count > 80 ? 8 : 6);
+
 /** Positions des sièges, de gauche à droite, pour `count` sièges. */
 function layout(count: number) {
-  const ROWS = count > 80 ? 8 : 6; // garder en phase avec Hemicycle
+  const ROWS = rowsFor(count);
   const radii = Array.from({ length: ROWS }, (_, i) => INNER + ((1 - INNER) * i) / (ROWS - 1));
   const total = radii.reduce((a, b) => a + b, 0);
   const perRow = radii.map((r) => Math.max(2, Math.round((count * r) / total)));
@@ -44,9 +46,10 @@ export function Hemicycle({
   /** Couleur unique des sièges occupés (minuteur), sinon celle du bord. */
   fill?: string;
 }) {
-  const points = layout(seats.length);
+  // Une série vide (ou presque) a moins de cartes que de rangées.
+  const points = layout(seats.length).slice(0, seats.length);
   // Rayon d'un siège : 40 % de l'écart entre deux rangées.
-  const rows = seats.length > 80 ? 8 : 6;
+  const rows = rowsFor(seats.length);
   const dot = Math.round(((1 - INNER) / (rows - 1)) * 0.4 * 10_000) / 10_000;
   return (
     <svg viewBox="-1.07 -1.07 2.14 1.14" className={className} role="img" aria-label={label}>

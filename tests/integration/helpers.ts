@@ -7,7 +7,7 @@ export async function resetDb() {
   const url = process.env.DATABASE_URL ?? "";
   if (!url.includes("_test")) throw new Error("resetDb refuse de vider une base qui n'est pas de test.");
   await db.$executeRawUnsafe(`
-    TRUNCATE "ShowcaseSlot", "Friendship", "PushSubscription", "Notification", "TokenTransaction",
+    TRUNCATE "WishlistItem", "ShowcaseSlot", "Friendship", "PushSubscription", "Notification", "TokenTransaction",
       "Listing", "BoosterCard", "Booster", "UserCard", "CareerStep", "Personality",
       "session", "account", "verification", "user" RESTART IDENTITY CASCADE`);
 }

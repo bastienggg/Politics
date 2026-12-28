@@ -127,6 +127,12 @@ export function CardArt({ card, sizes, priority }: { card: CardData; sizes: stri
     <div className={cn("relative size-full overflow-hidden", SIDE_BG[card.side])}>
       {/* eslint-disable-next-line @next/next/no-img-element -- motif décoratif */}
       <img src={MOTIF[card.rarity]} alt="" className="absolute inset-0 size-full object-cover" />
+      {!card.imageUrl && (
+        // Pas de photo libre de droits : les initiales.
+        <span aria-hidden className="absolute inset-0 flex items-center justify-center font-affiche text-[56px] leading-none text-white/90">
+          {(card.firstName[0] ?? "") + (card.lastName[0] ?? "")}
+        </span>
+      )}
       {card.imageUrl && (
         <Image
           src={card.imageUrl}

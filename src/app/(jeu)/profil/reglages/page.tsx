@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BookOpen, Mail, Tag, Users } from "lucide-react";
+import { BookOpen, Mail, Tag, Users, Heart } from "lucide-react";
 import { SignOutButton } from "@/components/auth/sign-out-button";
 import { BackHeader, narrow } from "@/components/game/chrome";
 import { MenuGroup, MenuLink } from "@/components/social/menu";
@@ -16,7 +16,7 @@ export default async function ReglagesPage() {
   const user = await getPlayer();
   const prefs = await db.user.findUniqueOrThrow({
     where: { id: user.id },
-    select: { notifyBoosterReady: true, notifySales: true, notifyFriends: true },
+    select: { notifyBoosterReady: true, notifySales: true, notifyFriends: true, notifyWishlist: true },
   });
 
   return (
@@ -27,6 +27,7 @@ export default async function ReglagesPage() {
           <PushToggle publicKey={vapidPublicKey()} />
           <PrefToggle pref="notifyBoosterReady" initial={prefs.notifyBoosterReady} icon={<Mail className="size-5" />} label="Boosters disponibles" />
           <PrefToggle pref="notifySales" initial={prefs.notifySales} icon={<Tag className="size-5" />} label="Ventes et alertes" />
+          <PrefToggle pref="notifyWishlist" initial={prefs.notifyWishlist} icon={<Heart className="size-5" />} label="Wishlist" hint="Une carte recherchée arrive au marché." />
           <PrefToggle pref="notifyFriends" initial={prefs.notifyFriends} icon={<Users className="size-5" />} label="Amis" hint="Demandes et réponses." />
         </MenuGroup>
         <MenuGroup title="Son">

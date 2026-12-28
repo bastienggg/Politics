@@ -49,6 +49,25 @@ enum Era {
   CINQUIEME_REPUBLIQUE
 }
 
+/// Série de la carte : figures historiques et internationales, députés en exercice, maires des grandes villes.
+enum CardSet {
+  FIGURES
+  DEPUTES
+  MAIRES
+}
+
+/// Type de booster, choisi par le joueur au moment de l'ouverture (voir src/lib/game/config.ts).
+enum BoosterKind {
+  CLASSIQUE
+  FRANCE
+  ESPAGNE
+  ITALIE
+  ALLEMAGNE
+  ETATS_UNIS
+  ASSEMBLEE
+  MAIRIES
+}
+
 enum BoosterSource {
   TIMER
   WELCOME
@@ -132,6 +151,9 @@ model User {
   notifyBoosterReady Boolean @default(true)
   notifySales        Boolean @default(true)
   notifyFriends      Boolean @default(true)
+  notifyWishlist     Boolean @default(true)
+  /// Dernière annonce de nouveautés fermée par le joueur (voir src/lib/game/news.ts).
+  seenNews           String?
   /// Dernière notification push « boosters prêts », pour n'en envoyer qu'une par lot.
   boosterPushAt      DateTime?
 
@@ -145,6 +167,7 @@ model User {
   missions          UserMission[]
   notifications     Notification[]
   showcase          ShowcaseSlot[]
+  wishlist          WishlistItem[]
   friendRequestsSent     Friendship[]       @relation("FriendRequester")
   friendRequestsReceived Friendship[]       @relation("FriendAddressee")
   pushSubscriptions      PushSubscription[]
@@ -214,6 +237,7 @@ model Personality {
   shortName    String
   side         PoliticalSide
   country      Country       @default(FRANCE)
+  set          CardSet       @default(FIGURES)
   rarity       Rarity
   era          Era
   /// Parti ou famille politique affichée (« UDF »).
@@ -241,6 +265,7 @@ model Personality {
   boosterCards BoosterCard[]
   listings     Listing[]
   showcase     ShowcaseSlot[]
+  wishedBy     WishlistItem[]
 
   @@index([side])
   @@index([country])
@@ -285,6 +310,8 @@ model Booster {
   userId    String
   user      User          @relation(fields: [userId], references: [id], onDelete: Cascade)
   source    BoosterSource @default(TIMER)
+  /// Fixé à l'ouverture, selon le choix du joueur.
+  kind      BoosterKind   @default(CLASSIQUE)
   grantedAt DateTime      @default(now())
   /// Null tant que le booster est en stock.
   openedAt  DateTime?
@@ -305,6 +332,18 @@ model BoosterCard {
   isNew         Boolean
 
   @@unique([boosterId, position])
+}
+
+/// Carte recherchée par un joueur (wishlist) : il est prévenu quand elle arrive au marché.
+model WishlistItem {
+  userId        String
+  user          User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  personalityId String
+  personality   Personality @relation(fields: [personalityId], references: [id], onDelete: Cascade)
+  createdAt     DateTime    @default(now())
+
+  @@id([userId, personalityId])
+  @@index([personalityId])
 }
 
 /// Cartes mises en avant sur le profil (« Ma vitrine »).

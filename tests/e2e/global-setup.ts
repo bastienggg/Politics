@@ -8,7 +8,7 @@ export default async function globalSetup() {
   execSync("npx prisma migrate deploy", { env, stdio: "pipe" });
   execSync("npx tsx prisma/seed/seed.ts", { env, stdio: "pipe" });
   const { sql, close } = await import("./db");
-  await sql(`TRUNCATE "ShowcaseSlot", "Friendship", "PushSubscription", "Notification", "TokenTransaction",
+  await sql(`TRUNCATE "WishlistItem", "ShowcaseSlot", "Friendship", "PushSubscription", "Notification", "TokenTransaction",
     "Listing", "BoosterCard", "Booster", "UserCard", "session", "account", "verification", "user" CASCADE`);
   await close();
 }

@@ -1,0 +1,5036 @@
+[
+ {
+  "slug": "emmanuel-gregoire",
+  "name": "Emmanuel Grégoire",
+  "shortName": "Grégoire",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Paris",
+  "biography": "Emmanuel Grégoire, né en 1977, est maire de Paris. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 2 103 778 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q64281962",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Emmanuel_Gr%C3%A9goire",
+  "imageUrl": "/cartes/emmanuel-gregoire.webp",
+  "imageCredit": "Jacques Paquier — Wikimedia Commons",
+  "imageLicense": "CC BY 2.0",
+  "notoriety": 14,
+  "career": [
+   {
+    "period": "2013–2014",
+    "title": "Chef de cabinet du Premier ministre français"
+   },
+   {
+    "period": "2014–2020",
+    "title": "Conseiller de Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Paris"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 0,
+  "views": 44096
+ },
+ {
+  "slug": "benoit-payan",
+  "name": "Benoît Payan",
+  "shortName": "Payan",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Marseille",
+  "biography": "Benoît Payan, né en 1978, est maire de Marseille. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 886 040 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q63766719",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Beno%C3%AEt_Payan",
+  "imageUrl": "/cartes/benoit-payan.webp",
+  "imageCredit": "Theo Giacometti - European Commission — Wikimedia Commons",
+  "imageLicense": "CC BY 4.0",
+  "notoriety": 9,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental des Bouches-du-Rhône"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Marseille"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Marseille"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 1,
+  "views": 34904
+ },
+ {
+  "slug": "gregory-doucet",
+  "name": "Grégory Doucet",
+  "shortName": "Doucet",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Lyon",
+  "biography": "Grégory Doucet, né en 1973, est maire de Lyon. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 519 127 habitants.",
+  "birthYear": 1973,
+  "deathYear": null,
+  "wikidataId": "Q85305187",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Gr%C3%A9gory_Doucet",
+  "imageUrl": "/cartes/gregory-doucet.webp",
+  "imageCredit": "CloudMamma — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 11,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Lyon"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Lyon"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 2,
+  "views": 13113
+ },
+ {
+  "slug": "jean-luc-moudenc",
+  "name": "Jean-Luc Moudenc",
+  "shortName": "Moudenc",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Toulouse",
+  "biography": "Jean-Luc Moudenc, né en 1960, est maire de Toulouse. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 514 819 habitants.",
+  "birthYear": 1960,
+  "deathYear": null,
+  "wikidataId": "Q3082845",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Luc_Moudenc",
+  "imageUrl": "/cartes/jean-luc-moudenc.webp",
+  "imageCredit": "Guillaume Paumier (user:guillom) — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 13,
+  "career": [
+   {
+    "period": "2012–2014",
+    "title": "Député de la Haute-Garonne"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller de Toulouse Métropole"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Toulouse"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Toulouse"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 3,
+  "views": 18385
+ },
+ {
+  "slug": "johanna-rolland",
+  "name": "Johanna Rolland",
+  "shortName": "Rolland",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Nantes",
+  "biography": "Johanna Rolland, née en 1979, est maire de Nantes. Élue en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, elle dirige une commune de 327 734 habitants.",
+  "birthYear": 1979,
+  "deathYear": null,
+  "wikidataId": "Q16037012",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Johanna_Rolland",
+  "imageUrl": "/cartes/johanna-rolland.webp",
+  "imageCredit": "Jpjp12 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseillère de Nantes Métropole"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Nantes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Nantes"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 4,
+  "views": 16077
+ },
+ {
+  "slug": "michael-delafosse",
+  "name": "Michaël Delafosse",
+  "shortName": "Delafosse",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Montpellier",
+  "biography": "Michaël Delafosse, né en 1977, est maire de Montpellier. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 310 240 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q48456980",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Micha%C3%ABl_Delafosse",
+  "imageUrl": "/cartes/michael-delafosse.webp",
+  "imageCredit": "Ddk71 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de l'Hérault"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Montpellier"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Montpellier"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 5,
+  "views": 9844
+ },
+ {
+  "slug": "catherine-trautmann",
+  "name": "Catherine Trautmann",
+  "shortName": "Trautmann",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Strasbourg",
+  "biography": "Catherine Trautmann, née en 1951, est maire de Strasbourg. Élue en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, elle dirige une commune de 293 771 habitants.",
+  "birthYear": 1951,
+  "deathYear": null,
+  "wikidataId": "Q437405",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Catherine_Trautmann",
+  "imageUrl": "/cartes/catherine-trautmann.webp",
+  "imageCredit": "Photo Claude TRUONG-NGOC — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 14,
+  "career": [
+   {
+    "period": "1986–1997",
+    "title": "Députée du Bas-Rhin"
+   },
+   {
+    "period": "1987–1988",
+    "title": "Suppléant de l'Assemblée parlementaire du Conseil de l'Europe"
+   },
+   {
+    "period": "1989–2020",
+    "title": "Conseillère municipale de Strasbourg"
+   },
+   {
+    "period": "1989–2014",
+    "title": "Députée européenne"
+   },
+   {
+    "period": "1997–2002",
+    "title": "Ministre de la Culture"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Strasbourg"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 6,
+  "views": 13822
+ },
+ {
+  "slug": "thomas-cazenave",
+  "name": "Thomas Cazenave",
+  "shortName": "Cazenave",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union du centre",
+  "tagline": "Maire de Bordeaux",
+  "biography": "Thomas Cazenave, né en 1978, est maire de Bordeaux. Élu en 2026 sur une liste classée « Union du centre » par le ministère de l’Intérieur, il dirige une commune de 267 991 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q28653600",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Thomas_Cazenave",
+  "imageUrl": "/cartes/thomas-cazenave.webp",
+  "imageCredit": "Matpate — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 5,
+  "career": [
+   {
+    "period": "2017",
+    "title": "Secrétaire général adjoint de la présidence de la République française"
+   },
+   {
+    "period": "2017–2019",
+    "title": "Directeur"
+   },
+   {
+    "period": "2020",
+    "title": "Conseiller municipal de Bordeaux"
+   },
+   {
+    "period": "2020",
+    "title": "Conseiller de la Métropole de Bordeaux"
+   },
+   {
+    "period": "2022–2023",
+    "title": "Député de la Gironde"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Bordeaux"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 7,
+  "views": 20707
+ },
+ {
+  "slug": "arnaud-deslandes",
+  "name": "Arnaud Deslandes",
+  "shortName": "Deslandes",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Lille",
+  "biography": "Arnaud Deslandes, né en 1982, est maire de Lille. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 238 246 habitants.",
+  "birthYear": 1982,
+  "deathYear": null,
+  "wikidataId": "Q133074972",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arnaud_Deslandes",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Lille"
+   },
+   {
+    "period": "2023–2025",
+    "title": "Premier adjoint au maire de Lille"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Lille"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 8,
+  "views": 6516
+ },
+ {
+  "slug": "nathalie-appere",
+  "name": "Nathalie Appéré",
+  "shortName": "Appéré",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Rennes",
+  "biography": "Nathalie Appéré, née en 1975, est maire de Rennes. Élue en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, elle dirige une commune de 230 890 habitants.",
+  "birthYear": 1975,
+  "deathYear": null,
+  "wikidataId": "Q2920825",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Nathalie_App%C3%A9r%C3%A9",
+  "imageUrl": "/cartes/nathalie-appere.webp",
+  "imageCredit": "XIIIfromTOKYO — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "2012–2017",
+    "title": "Députée d'Ille-et-Vilaine"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Rennes"
+   },
+   {
+    "period": "2014–2020",
+    "title": "Conseillère de Rennes Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Rennes"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 9,
+  "views": 4834
+ },
+ {
+  "slug": "josee-massi",
+  "name": "Josée Massi",
+  "shortName": "Massi",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Toulon",
+  "biography": "Josée Massi, née en 1951, est maire de Toulon. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 179 116 habitants.",
+  "birthYear": 1951,
+  "deathYear": null,
+  "wikidataId": "Q117712836",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jos%C3%A9e_Massi",
+  "imageUrl": "/cartes/josee-massi.webp",
+  "imageCredit": "Alain V — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Adjointe au maire de Toulon"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Toulon"
+   },
+   {
+    "period": "2021",
+    "title": "Conseillère départementale du Var"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Toulon"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 10,
+  "views": 5484
+ },
+ {
+  "slug": "arnaud-robinet",
+  "name": "Arnaud Robinet",
+  "shortName": "Robinet",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Reims",
+  "biography": "Arnaud Robinet, né en 1975, est maire de Reims. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 177 674 habitants.",
+  "birthYear": 1975,
+  "deathYear": null,
+  "wikidataId": "Q2863211",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Arnaud_Robinet",
+  "imageUrl": "/cartes/arnaud-robinet.webp",
+  "imageCredit": "Photo Claude TRUONG-NGOC — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 5,
+  "career": [
+   {
+    "period": "2008–2017",
+    "title": "Député de la Marne"
+   },
+   {
+    "period": "2011–2014",
+    "title": "Conseiller général"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Reims"
+   },
+   {
+    "period": "2017",
+    "title": "Conseiller communautaire du Grand Reims"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Reims"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 11,
+  "views": 4441
+ },
+ {
+  "slug": "regis-juanico",
+  "name": "Régis Juanico",
+  "shortName": "Juanico",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Saint-Étienne",
+  "biography": "Régis Juanico, né en 1972, est maire de Saint-Étienne. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 173 136 habitants.",
+  "birthYear": 1972,
+  "deathYear": null,
+  "wikidataId": "Q3455745",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/R%C3%A9gis_Juanico",
+  "imageUrl": "/cartes/regis-juanico.webp",
+  "imageCredit": "Jjoassard — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2007–2022",
+    "title": "Député de la Loire"
+   },
+   {
+    "period": "2015–2026",
+    "title": "Conseiller départemental de la Loire"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Saint-Étienne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Étienne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 12,
+  "views": 4482
+ },
+ {
+  "slug": "cedric-van-styvendael",
+  "name": "Cédric Van Styvendael",
+  "shortName": "Van Styvendael",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Villeurbanne",
+  "biography": "Cédric Van Styvendael, né en 1973, est maire de Villeurbanne. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 163 684 habitants.",
+  "birthYear": 1973,
+  "deathYear": null,
+  "wikidataId": "Q96739554",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/C%C3%A9dric_Van_Styvendael",
+  "imageUrl": "/cartes/cedric-van-styvendael.webp",
+  "imageCredit": "Suzon Vincent — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Villeurbanne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Villeurbanne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 13,
+  "views": 1638
+ },
+ {
+  "slug": "nathalie-koenders",
+  "name": "Nathalie Koenders",
+  "shortName": "Koenders",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Parti socialiste",
+  "tagline": "Maire de Dijon",
+  "biography": "Nathalie Koenders, née en 1977, est maire de Dijon. Élue en 2026 sur une liste classée « Parti socialiste » par le ministère de l’Intérieur, elle dirige une commune de 161 830 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q20751699",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Nathalie_Koenders",
+  "imageUrl": "/cartes/nathalie-koenders.webp",
+  "imageCredit": "ArmandoT88 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Dijon"
+   },
+   {
+    "period": "2014",
+    "title": "Conseillère de Dijon Métropole"
+   },
+   {
+    "period": "2015",
+    "title": "Conseillère départementale de la Côte-d'Or"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Dijon"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 14,
+  "views": 6821
+ },
+ {
+  "slug": "christophe-bechu",
+  "name": "Christophe Béchu",
+  "shortName": "Béchu",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire d’Angers",
+  "biography": "Christophe Béchu, né en 1974, est maire d’Angers. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 159 022 habitants.",
+  "birthYear": 1974,
+  "deathYear": null,
+  "wikidataId": "Q544725",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Christophe_B%C3%A9chu",
+  "imageUrl": "/cartes/christophe-bechu.webp",
+  "imageCredit": "AminataDkt — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 12,
+  "career": [
+   {
+    "period": "2001–2014",
+    "title": "Conseiller général de Maine-et-Loire"
+   },
+   {
+    "period": "2009–2010",
+    "title": "Député européen"
+   },
+   {
+    "period": "2010–2011",
+    "title": "Conseiller régional des Pays de la Loire"
+   },
+   {
+    "period": "2022",
+    "title": "Ministre délégué auprès du ministre de l’Intérieur et de la ministre de la Transition écologique et de la Cohésion des territoires, chargé des Collectivités ter"
+   },
+   {
+    "period": "2022–2024",
+    "title": "Ministre de la Transition écologique et solidaire"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Angers"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 15,
+  "views": 10868
+ },
+ {
+  "slug": "laurence-ruffin",
+  "name": "Laurence Ruffin",
+  "shortName": "Ruffin",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Grenoble",
+  "biography": "Laurence Ruffin, née en 1978, est maire de Grenoble. Élue en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, elle dirige une commune de 156 140 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q124817977",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Laurence_Ruffin",
+  "imageUrl": "/cartes/laurence-ruffin.webp",
+  "imageCredit": "Jean-Paul Corlin — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2011–2025",
+    "title": "Présidente-directrice générale"
+   },
+   {
+    "period": "2026",
+    "title": "Conseillère municipale de Grenoble"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Grenoble"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 16,
+  "views": 23573
+ },
+ {
+  "slug": "ericka-bareigts",
+  "name": "Ericka Bareigts",
+  "shortName": "Bareigts",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Saint-Denis",
+  "biography": "Ericka Bareigts, née en 1967, est maire de Saint-Denis. Élue en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, elle dirige une commune de 155 634 habitants.",
+  "birthYear": 1967,
+  "deathYear": null,
+  "wikidataId": "Q3056510",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ericka_Bareigts",
+  "imageUrl": "/cartes/ericka-bareigts.webp",
+  "imageCredit": "Alain Busser — Wikimedia Commons",
+  "imageLicense": "CC BY 3.0",
+  "notoriety": 11,
+  "career": [
+   {
+    "period": "2010–2012",
+    "title": "Conseillère régionale de La Réunion"
+   },
+   {
+    "period": "2012–2020",
+    "title": "Députée de La Réunion"
+   },
+   {
+    "period": "2016–2017",
+    "title": "Ministre des Outre-mer"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Saint-Denis (La Réunion)"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Denis"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 17,
+  "views": 2016
+ },
+ {
+  "slug": "vincent-bouget",
+  "name": "Vincent Bouget",
+  "shortName": "Bouget",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Nîmes",
+  "biography": "Vincent Bouget, né en 1979, est maire de Nîmes. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 151 839 habitants.",
+  "birthYear": 1979,
+  "deathYear": null,
+  "wikidataId": "Q60243842",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Vincent_Bouget",
+  "imageUrl": "/cartes/vincent-bouget.webp",
+  "imageCredit": "Ernest'Dan — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Nîmes"
+   },
+   {
+    "period": "2021",
+    "title": "Conseiller départemental du Gard"
+   },
+   {
+    "period": "2026",
+    "title": "Président de la communauté d'agglomération Nîmes Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Nîmes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 18,
+  "views": 7523
+ },
+ {
+  "slug": "sophie-joissains",
+  "name": "Sophie Joissains",
+  "shortName": "Joissains",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Aix-en-Provence",
+  "biography": "Sophie Joissains, née en 1969, est maire d’Aix-en-Provence. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 149 695 habitants.",
+  "birthYear": 1969,
+  "deathYear": null,
+  "wikidataId": "Q3490954",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sophie_Joissains",
+  "imageUrl": "/cartes/sophie-joissains.webp",
+  "imageCredit": "Lpa.sj.aix — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2008–2020",
+    "title": "Sénatrice de la Cinquième République"
+   },
+   {
+    "period": "2015–2016",
+    "title": "Conseillère régionale de Provence-Alpes-Côte d'Azur"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale d'Aix-en-Provence"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Aix-en-Provence"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 19,
+  "views": 3671
+ },
+ {
+  "slug": "bally-bagayoko",
+  "name": "Bally Bagayoko",
+  "shortName": "Bagayoko",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "La France insoumise",
+  "tagline": "Maire de Saint-Denis",
+  "biography": "Bally Bagayoko, né en 1973, est maire de Saint-Denis. Élu en 2026 sur une liste classée « La France insoumise » par le ministère de l’Intérieur, il dirige une commune de 149 077 habitants.",
+  "birthYear": 1973,
+  "deathYear": null,
+  "wikidataId": "Q137612820",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bally_Bagayoko",
+  "imageUrl": "/cartes/bally-bagayoko.webp",
+  "imageCredit": "Segolene Liger — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 10,
+  "career": [
+   {
+    "period": "2001–2020",
+    "title": "Conseiller municipal de Saint-Denis (Seine-Saint-Denis, -2024)"
+   },
+   {
+    "period": "2008–2015",
+    "title": "Conseiller général de Seine-Saint-Denis"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Saint-Denis"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Denis"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 20,
+  "views": 72063
+ },
+ {
+  "slug": "julien-bony",
+  "name": "Julien Bony",
+  "shortName": "Bony",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Clermont-Ferrand",
+  "biography": "Julien Bony, né en 1979, est maire de Clermont-Ferrand. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 146 351 habitants.",
+  "birthYear": 1979,
+  "deathYear": null,
+  "wikidataId": "Q138680011",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Julien_Bony",
+  "imageUrl": "/cartes/julien-bony.webp",
+  "imageCredit": "(:Julien:) — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Clermont-Ferrand"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Clermont-Ferrand"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 21,
+  "views": 7327
+ },
+ {
+  "slug": "stephane-le-foll",
+  "name": "Stéphane Le Foll",
+  "shortName": "Le Foll",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Parti socialiste",
+  "tagline": "Maire du Mans",
+  "biography": "Stéphane Le Foll, né en 1960, est maire du Mans. Élu en 2026 sur une liste classée « Parti socialiste » par le ministère de l’Intérieur, il dirige une commune de 146 249 habitants.",
+  "birthYear": 1960,
+  "deathYear": null,
+  "wikidataId": "Q960150",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Le_Foll",
+  "imageUrl": "/cartes/stephane-le-foll.webp",
+  "imageCredit": "Jackolan1 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 19,
+  "career": [
+   {
+    "period": "2004–2012",
+    "title": "Député européen"
+   },
+   {
+    "period": "2012–2017",
+    "title": "Ministre de l'Agriculture et de l'Agroalimentaire et de la Forêt"
+   },
+   {
+    "period": "2012",
+    "title": "Ministre de l'Agriculture et de l'Agroalimentaire"
+   },
+   {
+    "period": "2012–2018",
+    "title": "Député de la Sarthe"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Le Mans Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire du Mans"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 22,
+  "views": 8695
+ },
+ {
+  "slug": "stephane-roudaut",
+  "name": "Stéphane Roudaut",
+  "shortName": "Roudaut",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Brest",
+  "biography": "Stéphane Roudaut, né en 1978, est maire de Brest. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 142 346 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q63105994",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Roudaut",
+  "imageUrl": "/cartes/stephane-roudaut.webp",
+  "imageCredit": "Anne-Emmanuelle Kervella — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Gouesnou"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller de Brest Métropole"
+   },
+   {
+    "period": "2015–2026",
+    "title": "Conseiller régional de Bretagne"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Brest"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Brest"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 23,
+  "views": 4029
+ },
+ {
+  "slug": "emmanuel-denis",
+  "name": "Emmanuel Denis",
+  "shortName": "Denis",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Tours",
+  "biography": "Emmanuel Denis, né en 1971, est maire de Tours. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 139 259 habitants.",
+  "birthYear": 1971,
+  "deathYear": null,
+  "wikidataId": "Q84564783",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Emmanuel_Denis",
+  "imageUrl": "/cartes/emmanuel-denis.webp",
+  "imageCredit": "Samuel Chailleux — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Tours"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Tours"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 24,
+  "views": 3937
+ },
+ {
+  "slug": "frederic-fauvet",
+  "name": "Frédéric Fauvet",
+  "shortName": "Fauvet",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire d’Amiens",
+  "biography": "Frédéric Fauvet, né en 1968, est maire d’Amiens. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 136 449 habitants.",
+  "birthYear": 1968,
+  "deathYear": null,
+  "wikidataId": "Q139008340",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Fauvet",
+  "imageUrl": "/cartes/frederic-fauvet.webp",
+  "imageCredit": "Pour Amiens avec Frédéric Fauvet — Wikimedia Commons",
+  "imageLicense": "CC BY 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2021",
+    "title": "Conseiller départemental de la Somme"
+   },
+   {
+    "period": "2026",
+    "title": "Président de la communauté d'agglomération Amiens Métropole"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal d'Amiens"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller communautaire d'Amiens Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Amiens"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 25,
+  "views": 3391
+ },
+ {
+  "slug": "antoine-armand",
+  "name": "Antoine Armand",
+  "shortName": "Armand",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union du centre",
+  "tagline": "Maire d’Annecy",
+  "biography": "Antoine Armand, né en 1991, est maire d’Annecy. Élu en 2026 sur une liste classée « Union du centre » par le ministère de l’Intérieur, il dirige une commune de 132 117 habitants.",
+  "birthYear": 1991,
+  "deathYear": null,
+  "wikidataId": "Q63436533",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Antoine_Armand",
+  "imageUrl": "/cartes/antoine-armand.webp",
+  "imageCredit": "Boungawa — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 11,
+  "career": [
+   {
+    "period": "2019",
+    "title": "Inspecteur des finances"
+   },
+   {
+    "period": "2022–2024",
+    "title": "Député de la Haute-Savoie"
+   },
+   {
+    "period": "2024",
+    "title": "Ministre de l'Économie, des Finances et de la Souveraineté industrielle et numérique"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal d'Annecy"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Annecy"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 26,
+  "views": 8798
+ },
+ {
+  "slug": "guillaume-guerin",
+  "name": "Guillaume Guérin",
+  "shortName": "Guerin",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Limoges",
+  "biography": "Guillaume Guérin, né en 1987, est maire de Limoges. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 129 937 habitants.",
+  "birthYear": 1987,
+  "deathYear": null,
+  "wikidataId": "Q63349014",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Guillaume_Gu%C3%A9rin_(homme_politique)",
+  "imageUrl": "/cartes/guillaume-guerin.webp",
+  "imageCredit": "Thierry Laporte — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Limoges Métropole"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller régional de la Nouvelle-Aquitaine"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Limoges"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Limoges"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 27,
+  "views": 19783
+ },
+ {
+  "slug": "francois-grosdidier",
+  "name": "François Grosdidier",
+  "shortName": "Grosdidier",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Metz",
+  "biography": "François Grosdidier, né en 1961, est maire de Metz. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 122 572 habitants.",
+  "birthYear": 1961,
+  "deathYear": null,
+  "wikidataId": "Q3084783",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Grosdidier",
+  "imageUrl": "/cartes/francois-grosdidier.webp",
+  "imageCredit": "Woippycien — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1989–2026",
+    "title": "Conseiller municipal de Metz"
+   },
+   {
+    "period": "1992–2002",
+    "title": "Conseiller régional de Lorraine"
+   },
+   {
+    "period": "1993–2011",
+    "title": "Député de la Moselle"
+   },
+   {
+    "period": "2001–2020",
+    "title": "Conseiller municipal de Woippy"
+   },
+   {
+    "period": "2011–2020",
+    "title": "Sénateur"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Metz"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 28,
+  "views": 4584
+ },
+ {
+  "slug": "louis-aliot",
+  "name": "Louis Aliot",
+  "shortName": "Aliot",
+  "set": "MAIRES",
+  "side": "EXTREME_DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Rassemblement national",
+  "tagline": "Maire de Perpignan",
+  "biography": "Louis Aliot, né en 1969, est maire de Perpignan. Élu en 2026 sur une liste classée « Rassemblement national » par le ministère de l’Intérieur, il dirige une commune de 121 616 habitants.",
+  "birthYear": 1969,
+  "deathYear": null,
+  "wikidataId": "Q3261014",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Louis_Aliot",
+  "imageUrl": "/cartes/louis-aliot.webp",
+  "imageCredit": "Pablo Tupin-Noriega — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 50,
+  "career": [
+   {
+    "period": "2014–2017",
+    "title": "Député européen"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Perpignan"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Perpignan Méditerranée Métropole"
+   },
+   {
+    "period": "2017–2020",
+    "title": "Député des Pyrénées-Orientales"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Perpignan"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 29,
+  "views": 50919
+ },
+ {
+  "slug": "pierre-christophe-baguet",
+  "name": "Pierre-Christophe Baguet",
+  "shortName": "Baguet",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Boulogne-Billancourt",
+  "biography": "Pierre-Christophe Baguet, né en 1955, est maire de Boulogne-Billancourt. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 119 019 habitants.",
+  "birthYear": 1955,
+  "deathYear": null,
+  "wikidataId": "Q3382938",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Pierre-Christophe_Baguet",
+  "imageUrl": "/cartes/pierre-christophe-baguet.webp",
+  "imageCredit": "AntonyB — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1997–2012",
+    "title": "Député des Hauts-de-Seine"
+   },
+   {
+    "period": "2001–2008",
+    "title": "Conseiller général"
+   },
+   {
+    "period": "2008–2026",
+    "title": "Conseiller municipal de Boulogne-Billancourt"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental des Hauts-de-Seine"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Boulogne-Billancourt"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 30,
+  "views": 1893
+ },
+ {
+  "slug": "ludovic-fagaut",
+  "name": "Ludovic Fagaut",
+  "shortName": "Fagaut",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Besançon",
+  "biography": "Ludovic Fagaut, né en 1978, est maire de Besançon. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 118 489 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q63763423",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Ludovic_Fagaut",
+  "imageUrl": "/cartes/ludovic-fagaut.webp",
+  "imageCredit": "Antonin Del Fabbro — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Besançon"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller communautaire de Grand Besançon Métropole"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental du Doubs"
+   },
+   {
+    "period": "2026",
+    "title": "Président de Grand Besançon Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Besançon"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 31,
+  "views": 5382
+ },
+ {
+  "slug": "nicolas-mayer-rossignol",
+  "name": "Nicolas Mayer-Rossignol",
+  "shortName": "Mayer-Rossignol",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Rouen",
+  "biography": "Nicolas Mayer-Rossignol, né en 1977, est maire de Rouen. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 117 662 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q16666509",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Nicolas_Mayer-Rossignol",
+  "imageUrl": "/cartes/nicolas-mayer-rossignol.webp",
+  "imageCredit": "Alexandre Moatti — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2016",
+    "title": "Conseiller régional de Normandie"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Rouen"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Rouen"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 32,
+  "views": 7867
+ },
+ {
+  "slug": "serge-grouard",
+  "name": "Serge Grouard",
+  "shortName": "Grouard",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Orléans",
+  "biography": "Serge Grouard, né en 1959, est maire d’Orléans. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 116 357 habitants.",
+  "birthYear": 1959,
+  "deathYear": null,
+  "wikidataId": "Q3479338",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Serge_Grouard",
+  "imageUrl": "/cartes/serge-grouard.webp",
+  "imageCredit": "Claude Humbert — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "2001–2026",
+    "title": "Conseiller municipal d'Orléans"
+   },
+   {
+    "period": "2002–2017",
+    "title": "Député du Loiret"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller d'Orléans Métropole"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Orléans"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 33,
+  "views": 15812
+ },
+ {
+  "slug": "patrice-bessac",
+  "name": "Patrice Bessac",
+  "shortName": "Bessac",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Montreuil",
+  "biography": "Patrice Bessac, né en 1978, est maire de Montreuil. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 111 934 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q3368872",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Patrice_Bessac",
+  "imageUrl": "/cartes/patrice-bessac.webp",
+  "imageCredit": "Photographe : Gilles Delbos - Mairie de Montreuil-sous-bois (93) — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Montreuil"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Montreuil"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 34,
+  "views": 2835
+ },
+ {
+  "slug": "aristide-olivier",
+  "name": "Aristide Olivier",
+  "shortName": "Olivier",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Caen",
+  "biography": "Aristide Olivier, né en 1981, est maire de Caen. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 109 400 habitants.",
+  "birthYear": 1981,
+  "deathYear": null,
+  "wikidataId": "Q127503914",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Aristide_Olivier",
+  "imageUrl": "/cartes/aristide-olivier.webp",
+  "imageCredit": "VictorLcs — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Caen"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Caen"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 35,
+  "views": 4983
+ },
+ {
+  "slug": "emmanuel-seraphin",
+  "name": "Emmanuel Séraphin",
+  "shortName": "Séraphin",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Saint-Paul",
+  "biography": "Emmanuel Séraphin, né en 1972, est maire de Saint-Paul. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 108 088 habitants.",
+  "birthYear": 1972,
+  "deathYear": null,
+  "wikidataId": "Q107451744",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Emmanuel_S%C3%A9raphin",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Saint-Paul"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Paul"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 36,
+  "views": 511
+ },
+ {
+  "slug": "georges-mothron",
+  "name": "Georges Mothron",
+  "shortName": "Mothron",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Argenteuil",
+  "biography": "Georges Mothron, né en 1948, est maire d’Argenteuil. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 106 130 habitants.",
+  "birthYear": 1948,
+  "deathYear": null,
+  "wikidataId": "Q3103241",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Georges_Mothron",
+  "imageUrl": "/cartes/georges-mothron.webp",
+  "imageCredit": "Claude PIARD — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "1993–2012",
+    "title": "Député du Val-d'Oise"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal d'Argenteuil"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Argenteuil"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 37,
+  "views": 1359
+ },
+ {
+  "slug": "frederic-marquet",
+  "name": "Frédéric Marquet",
+  "shortName": "Marquet",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Mulhouse",
+  "biography": "Frédéric Marquet, né en 1974, est maire de Mulhouse. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 104 978 habitants.",
+  "birthYear": 1974,
+  "deathYear": null,
+  "wikidataId": "Q138679933",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Marquet",
+  "imageUrl": "/cartes/frederic-marquet.webp",
+  "imageCredit": "MlibFR — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2008–2011",
+    "title": "Conseiller municipal de Mulhouse"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Mulhouse"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 38,
+  "views": 2314
+ },
+ {
+  "slug": "mathieu-klein",
+  "name": "Mathieu Klein",
+  "shortName": "Klein",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Nancy",
+  "biography": "Mathieu Klein, né en 1976, est maire de Nancy. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 103 671 habitants.",
+  "birthYear": 1976,
+  "deathYear": null,
+  "wikidataId": "Q16663734",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Mathieu_Klein",
+  "imageUrl": "/cartes/mathieu-klein.webp",
+  "imageCredit": "G.Garitan — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Nancy"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller de la Métropole du Grand Nancy"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de Meurthe-et-Moselle"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Nancy"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 39,
+  "views": 5253
+ },
+ {
+  "slug": "doriane-becue",
+  "name": "Doriane Becue",
+  "shortName": "Becue",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Tourcoing",
+  "biography": "Doriane Becue, née en 1985, est maire de Tourcoing. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 98 772 habitants.",
+  "birthYear": 1985,
+  "deathYear": null,
+  "wikidataId": "Q63765001",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Tourcoing"
+   },
+   {
+    "period": "2014",
+    "title": "Conseillère de la Métropole européenne de Lille"
+   },
+   {
+    "period": "2015",
+    "title": "Conseillère départementale du Nord"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Tourcoing"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 40,
+  "views": 0
+ },
+ {
+  "slug": "david-guiraud",
+  "name": "David Guiraud",
+  "shortName": "Guiraud",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "La France insoumise",
+  "tagline": "Maire de Roubaix",
+  "biography": "David Guiraud, né en 1992, est maire de Roubaix. Élu en 2026 sur une liste classée « La France insoumise » par le ministère de l’Intérieur, il dirige une commune de 98 286 habitants.",
+  "birthYear": 1992,
+  "deathYear": null,
+  "wikidataId": "Q112651457",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/David_Guiraud_(homme_politique)",
+  "imageUrl": "/cartes/david-guiraud.webp",
+  "imageCredit": "TrisHR — Wikimedia Commons",
+  "imageLicense": "CC BY 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2022–2024",
+    "title": "Député du Nord"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Roubaix"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Roubaix"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 41,
+  "views": 39273
+ },
+ {
+  "slug": "raphael-adam",
+  "name": "Raphaël Adam",
+  "shortName": "Adam",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Nanterre",
+  "biography": "Raphaël Adam, né en 1987, est maire de Nanterre. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 97 783 habitants.",
+  "birthYear": 1987,
+  "deathYear": null,
+  "wikidataId": "Q123155273",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Adam_(homme_politique)",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2008–2014",
+    "title": "Conseiller municipal de Beaulieu"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Nanterre"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Nanterre"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 42,
+  "views": 2836
+ },
+ {
+  "slug": "pierre-bell-lloch",
+  "name": "Pierre Bell-Lloch",
+  "shortName": "Bell-Lloch",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Vitry-sur-Seine",
+  "biography": "Pierre Bell-Lloch, né en 1977, est maire de Vitry-sur-Seine. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 93 963 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q63765082",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental du Val-de-Marne"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Vitry-sur-Seine"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Vitry-sur-Seine"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 43,
+  "views": 0
+ },
+ {
+  "slug": "manuel-aeschlimann",
+  "name": "Manuel Aeschlimann",
+  "shortName": "Aeschlimann",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire d’Asnières-sur-Seine",
+  "biography": "Manuel Aeschlimann, né en 1964, est maire d’Asnières-sur-Seine. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 93 941 habitants.",
+  "birthYear": 1964,
+  "deathYear": null,
+  "wikidataId": "Q3286733",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Manuel_Aeschlimann",
+  "imageUrl": "/cartes/manuel-aeschlimann.webp",
+  "imageCredit": "Brumathechec — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "1995–2026",
+    "title": "Conseiller municipal d'Asnières-sur-Seine"
+   },
+   {
+    "period": "2002–2012",
+    "title": "Député des Hauts-de-Seine"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Asnières-sur-Seine"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 44,
+  "views": 3255
+ },
+ {
+  "slug": "laurent-cathala",
+  "name": "Laurent Cathala",
+  "shortName": "Cathala",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Créteil",
+  "biography": "Laurent Cathala, né en 1945, est maire de Créteil. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 93 397 habitants.",
+  "birthYear": 1945,
+  "deathYear": null,
+  "wikidataId": "Q3219106",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Laurent_Cathala",
+  "imageUrl": "/cartes/laurent-cathala.webp",
+  "imageCredit": "Icipourtous — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1981–2017",
+    "title": "Député du Val-de-Marne"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Créteil"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Créteil"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 45,
+  "views": 3847
+ },
+ {
+  "slug": "olivier-galzi",
+  "name": "Olivier Galzi",
+  "shortName": "Galzi",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Avignon",
+  "biography": "Olivier Galzi, né en 1971, est maire d’Avignon. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 92 188 habitants.",
+  "birthYear": 1971,
+  "deathYear": null,
+  "wikidataId": "Q3351059",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Olivier_Galzi",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal d'Avignon"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Avignon"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 46,
+  "views": 48787
+ },
+ {
+  "slug": "joakim-giacomoni",
+  "name": "Joakim Giacomoni",
+  "shortName": "Giacomoni",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Colombes",
+  "biography": "Joakim Giacomoni, né en 1975, est maire de Colombes. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 91 053 habitants.",
+  "birthYear": 1975,
+  "deathYear": null,
+  "wikidataId": "Q139617807",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Colombes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Colombes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 47,
+  "views": 0
+ },
+ {
+  "slug": "anthony-brottier",
+  "name": "Anthony Brottier",
+  "shortName": "Brottier",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Poitiers",
+  "biography": "Anthony Brottier, né en 1986, est maire de Poitiers. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 89 916 habitants.",
+  "birthYear": 1986,
+  "deathYear": null,
+  "wikidataId": "Q139617307",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Poitiers"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Poitiers"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 48,
+  "views": 0
+ },
+ {
+  "slug": "sofienne-karroumi",
+  "name": "Sofienne Karroumi",
+  "shortName": "Karroumi",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire d’Aubervilliers",
+  "biography": "Sofienne Karroumi, né en 1991, est maire d’Aubervilliers. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 88 365 habitants.",
+  "birthYear": 1991,
+  "deathYear": null,
+  "wikidataId": "Q138448383",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal d'Aubervilliers"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Aubervilliers"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 49,
+  "views": 0
+ },
+ {
+  "slug": "bruno-beschizza",
+  "name": "Bruno Beschizza",
+  "shortName": "Beschizza",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire d’Aulnay-sous-Bois",
+  "biography": "Bruno Beschizza, né en 1968, est maire d’Aulnay-sous-Bois. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 87 599 habitants.",
+  "birthYear": 1968,
+  "deathYear": null,
+  "wikidataId": "Q2926637",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bruno_Beschizza",
+  "imageUrl": "/cartes/bruno-beschizza.webp",
+  "imageCredit": "UMP — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal d'Aulnay-sous-Bois"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller régional d'Île-de-France"
+   },
+   {
+    "period": "2015–2016",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Aulnay-sous-Bois"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 50,
+  "views": 2911
+ },
+ {
+  "slug": "patrice-vergriete",
+  "name": "Patrice Vergriete",
+  "shortName": "Vergriete",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Dunkerque",
+  "biography": "Patrice Vergriete, né en 1968, est maire de Dunkerque. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 86 263 habitants.",
+  "birthYear": 1968,
+  "deathYear": null,
+  "wikidataId": "Q16669152",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Patrice_Vergriete",
+  "imageUrl": "/cartes/patrice-vergriete.webp",
+  "imageCredit": "Jérémy-Günther-Heinz Jähnick — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Dunkerque"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de la communauté urbaine de Dunkerque"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Dunkerque"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 51,
+  "views": 3324
+ },
+ {
+  "slug": "sonia-lagarde",
+  "name": "Sonia Lagarde",
+  "shortName": "Lagarde",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Nouméa",
+  "biography": "Sonia Lagarde, née en 1948, est maire de Nouméa. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 85 976 habitants.",
+  "birthYear": 1948,
+  "deathYear": null,
+  "wikidataId": "Q3490433",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Sonia_Lagarde",
+  "imageUrl": "/cartes/sonia-lagarde.webp",
+  "imageCredit": "U.S. Army photo by Staff Sgt. Brady Ellis — Wikimedia Commons",
+  "imageLicense": "Public domain",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014–2020",
+    "title": "Conseillère municipale de Nouméa"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Nouméa"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 52,
+  "views": 636
+ },
+ {
+  "slug": "david-lorion",
+  "name": "David Lorion",
+  "shortName": "Lorion",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Saint-Pierre",
+  "biography": "David Lorion, né en 1964, est maire de Saint-Pierre. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 85 038 habitants.",
+  "birthYear": 1964,
+  "deathYear": null,
+  "wikidataId": "Q30334974",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/David_Lorion",
+  "imageUrl": "/cartes/david-lorion.webp",
+  "imageCredit": "User:Paul Brounais — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2015–2017",
+    "title": "Conseiller régional de La Réunion"
+   },
+   {
+    "period": "2017–2022",
+    "title": "Député de La Réunion"
+   },
+   {
+    "period": "2025–2026",
+    "title": "Conseiller municipal de Saint-Pierre"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Pierre"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 53,
+  "views": 609
+ },
+ {
+  "slug": "francois-de-mazieres",
+  "name": "François de Mazières",
+  "shortName": "De Mazières",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Versailles",
+  "biography": "François de Mazières, né en 1960, est maire de Versailles. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 84 095 habitants.",
+  "birthYear": 1960,
+  "deathYear": null,
+  "wikidataId": "Q3086255",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_de_Mazi%C3%A8res",
+  "imageUrl": "/cartes/francois-de-mazieres.webp",
+  "imageCredit": "Emnkria — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1995–2026",
+    "title": "Conseiller municipal de Versailles"
+   },
+   {
+    "period": "2012–2017",
+    "title": "Député des Yvelines"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Versailles"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 54,
+  "views": 3043
+ },
+ {
+  "slug": "jacques-kossowski",
+  "name": "Jacques Kossowski",
+  "shortName": "Kossowski",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Courbevoie",
+  "biography": "Jacques Kossowski, né en 1940, est maire de Courbevoie. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 82 902 habitants.",
+  "birthYear": 1940,
+  "deathYear": null,
+  "wikidataId": "Q962891",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jacques_Kossowski",
+  "imageUrl": "/cartes/jacques-kossowski.webp",
+  "imageCredit": "Poissons1957 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1997–2017",
+    "title": "Député des Hauts-de-Seine"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Courbevoie"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Courbevoie"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 55,
+  "views": 2397
+ },
+ {
+  "slug": "patrick-ollier",
+  "name": "Patrick Ollier",
+  "shortName": "Ollier",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Rueil-Malmaison",
+  "biography": "Patrick Ollier, né en 1944, est maire de Rueil-Malmaison. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 82 874 habitants.",
+  "birthYear": 1944,
+  "deathYear": null,
+  "wikidataId": "Q976436",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Patrick_Ollier",
+  "imageUrl": "/cartes/patrick-ollier.webp",
+  "imageCredit": "Jacques Paquier — Wikimedia Commons",
+  "imageLicense": "CC BY 2.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "1988–2002",
+    "title": "Député des Hautes-Alpes"
+   },
+   {
+    "period": "2002–2017",
+    "title": "Député des Hauts-de-Seine"
+   },
+   {
+    "period": "2007",
+    "title": "Président de l'Assemblée nationale"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Rueil-Malmaison"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Rueil-Malmaison"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 56,
+  "views": 7922
+ },
+ {
+  "slug": "alexis-chaussalet",
+  "name": "Alexis Chaussalet",
+  "shortName": "Chaussalet",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire du Tampon",
+  "biography": "Alexis Chaussalet, né en 1993, est maire du Tampon. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 82 579 habitants.",
+  "birthYear": 1993,
+  "deathYear": null,
+  "wikidataId": "Q127277468",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal du Tampon"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire du Tampon"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 57,
+  "views": 0
+ },
+ {
+  "slug": "robert-menard",
+  "name": "Robert Ménard",
+  "shortName": "Ménard",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Béziers",
+  "biography": "Robert Ménard, né en 1953, est maire de Béziers. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 81 545 habitants.",
+  "birthYear": 1953,
+  "deathYear": null,
+  "wikidataId": "Q2976160",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Robert_M%C3%A9nard",
+  "imageUrl": "/cartes/robert-menard.webp",
+  "imageCredit": "Pablo029 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 14,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Béziers Méditerranée"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Béziers"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Béziers"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 58,
+  "views": 153860
+ },
+ {
+  "slug": "jerome-marbot",
+  "name": "Jérôme Marbot",
+  "shortName": "Marbot",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Pau",
+  "biography": "Jérôme Marbot, né en 1976, est maire de Pau. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 80 441 habitants.",
+  "birthYear": 1976,
+  "deathYear": null,
+  "wikidataId": "Q28924637",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/jerome-marbot.webp",
+  "imageCredit": "Micelo of Pau — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2018",
+    "title": "Premier secrétaire"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Pau"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Pau"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 59,
+  "views": 0
+ },
+ {
+  "slug": "olivier-falorni",
+  "name": "Olivier Falorni",
+  "shortName": "Falorni",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de La Rochelle",
+  "biography": "Olivier Falorni, né en 1972, est maire de La Rochelle. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 79 851 habitants.",
+  "birthYear": 1972,
+  "deathYear": null,
+  "wikidataId": "Q3351009",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Olivier_Falorni",
+  "imageUrl": "/cartes/olivier-falorni.webp",
+  "imageCredit": "Antoine Lamielle — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2010–2012",
+    "title": "Conseiller régional de Poitou-Charentes"
+   },
+   {
+    "period": "2012–2026",
+    "title": "Député de la Charente-Maritime"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de La Rochelle"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de La Rochelle"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 60,
+  "views": 3595
+ },
+ {
+  "slug": "camille-margueritte",
+  "name": "Camille Margueritte",
+  "shortName": "Margueritte",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Cherbourg-en-Cotentin",
+  "biography": "Camille Margueritte, née en 1981, est maire de Cherbourg-en-Cotentin. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 78 258 habitants.",
+  "birthYear": 1981,
+  "deathYear": null,
+  "wikidataId": "Q127276107",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseillère municipale de Cherbourg-en-Cotentin"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cherbourg-en-Cotentin"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 61,
+  "views": 0
+ },
+ {
+  "slug": "thierry-trijoulet",
+  "name": "Thierry Trijoulet",
+  "shortName": "Trijoulet",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Mérignac",
+  "biography": "Thierry Trijoulet, né en 1959, est maire de Mérignac. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 78 090 habitants.",
+  "birthYear": 1959,
+  "deathYear": null,
+  "wikidataId": "Q63349036",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller de la Métropole de Bordeaux"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller régional de la Nouvelle-Aquitaine"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Mérignac"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Mérignac"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 62,
+  "views": 0
+ },
+ {
+  "slug": "laurent-jeanne",
+  "name": "Laurent Jeanne",
+  "shortName": "Jeanne",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Champigny-sur-Marne",
+  "biography": "Laurent Jeanne, né en 1970, est maire de Champigny-sur-Marne. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 78 072 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q63537167",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2017",
+    "title": "Conseiller régional d'Île-de-France"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Champigny-sur-Marne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Champigny-sur-Marne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 63,
+  "views": 0
+ },
+ {
+  "slug": "jean-leonetti",
+  "name": "Jean Leonetti",
+  "shortName": "Leonetti",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire d’Antibes",
+  "biography": "Jean Leonetti, né en 1948, est maire d’Antibes. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 77 637 habitants.",
+  "birthYear": 1948,
+  "deathYear": null,
+  "wikidataId": "Q3083582",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean_Leonetti",
+  "imageUrl": "/cartes/jean-leonetti.webp",
+  "imageCredit": "Ziel — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "1997–2017",
+    "title": "Député des Alpes-Maritimes"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal d'Antibes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Antibes"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 64,
+  "views": 3432
+ },
+ {
+  "slug": "pierre-michel-delecroix",
+  "name": "Pierre-Michel Delecroix",
+  "shortName": "Delecroix",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Saint-Maur-des-Fossés",
+  "biography": "Pierre-Michel Delecroix, né en 1964, est maire de Saint-Maur-des-Fossés. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 76 572 habitants.",
+  "birthYear": 1964,
+  "deathYear": null,
+  "wikidataId": "Q138762245",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Saint-Maur-des-Fossés"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Maur-des-Fossés"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 65,
+  "views": 0
+ },
+ {
+  "slug": "stephane-sbraggia",
+  "name": "Stéphane Sbraggia",
+  "shortName": "Sbraggia",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Ajaccio",
+  "biography": "Stéphane Sbraggia, né en 1974, est maire d’Ajaccio. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 76 320 habitants.",
+  "birthYear": 1974,
+  "deathYear": null,
+  "wikidataId": "Q138759800",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/St%C3%A9phane_Sbraggia",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal d'Ajaccio"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Ajaccio"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 66,
+  "views": 600
+ },
+ {
+  "slug": "didier-laguerre",
+  "name": "Didier Laguerre",
+  "shortName": "Laguerre",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Fort-de-France",
+  "biography": "Didier Laguerre, né en 1966, est maire de Fort-de-France. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 75 506 habitants.",
+  "birthYear": 1966,
+  "deathYear": null,
+  "wikidataId": "Q16628764",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Fort-de-France"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire du Centre de la Martinique"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Fort-de-France"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 67,
+  "views": 0
+ },
+ {
+  "slug": "david-samzun",
+  "name": "David Samzun",
+  "shortName": "Samzun",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Saint-Nazaire",
+  "biography": "David Samzun, né en 1970, est maire de Saint-Nazaire. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 74 568 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q65601727",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de la CARENE Saint-Nazaire Agglomération"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Saint-Nazaire"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Nazaire"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 68,
+  "views": 0
+ },
+ {
+  "slug": "david-lisnard",
+  "name": "David Lisnard",
+  "shortName": "Lisnard",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Cannes",
+  "biography": "David Lisnard, né en 1969, est maire de Cannes. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 74 350 habitants.",
+  "birthYear": 1969,
+  "deathYear": null,
+  "wikidataId": null,
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cannes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 69,
+  "views": 0
+ },
+ {
+  "slug": "vincent-monnier",
+  "name": "Vincent Monnier",
+  "shortName": "Monnier",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Noisy-le-Grand",
+  "biography": "Vincent Monnier, né en 1984, est maire de Noisy-le-Grand. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 72 978 habitants.",
+  "birthYear": 1984,
+  "deathYear": null,
+  "wikidataId": "Q139617814",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Noisy-le-Grand"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Noisy-le-Grand"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 70,
+  "views": 0
+ },
+ {
+  "slug": "jean-christophe-lagarde",
+  "name": "Jean-Christophe Lagarde",
+  "shortName": "Lagarde",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "UDI",
+  "tagline": "Maire de Drancy",
+  "biography": "Jean-Christophe Lagarde, né en 1967, est maire de Drancy. Élu en 2026 sur une liste classée « UDI » par le ministère de l’Intérieur, il dirige une commune de 72 390 habitants.",
+  "birthYear": 1967,
+  "deathYear": null,
+  "wikidataId": "Q3164758",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Christophe_Lagarde",
+  "imageUrl": "/cartes/jean-christophe-lagarde.webp",
+  "imageCredit": "Centriste2015 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 9,
+  "career": [
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Drancy"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Drancy"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 71,
+  "views": 4571
+ },
+ {
+  "slug": "ambdilwahedou-soumaila",
+  "name": "Ambdilwahedou Soumaila",
+  "shortName": "Soumaila",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Mamoudzou",
+  "biography": "Ambdilwahedou Soumaila, né en 1982, est maire de Mamoudzou. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 71 437 habitants.",
+  "birthYear": 1982,
+  "deathYear": null,
+  "wikidataId": "Q123497981",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/ambdilwahedou-soumaila.webp",
+  "imageCredit": "Claudio Centonze / European Union, 2023 / EC - Audiovisual Service — Wikimedia Commons",
+  "imageLicense": "CC BY 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Mamoudzou"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Mamoudzou"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 72,
+  "views": 0
+ },
+ {
+  "slug": "jean-paul-jeandon",
+  "name": "Jean-Paul Jeandon",
+  "shortName": "Jeandon",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Cergy",
+  "biography": "Jean-Paul Jeandon, né en 1958, est maire de Cergy. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 70 906 habitants.",
+  "birthYear": 1958,
+  "deathYear": null,
+  "wikidataId": "Q33113360",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Cergy"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Cergy-Pontoise"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cergy"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 73,
+  "views": 0
+ },
+ {
+  "slug": "agnes-pottier-dumas",
+  "name": "Agnès Pottier-Dumas",
+  "shortName": "Pottier-Dumas",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Levallois-Perret",
+  "biography": "Agnès Pottier-Dumas, née en 1985, est maire de Levallois-Perret. Élue en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, elle dirige une commune de 68 092 habitants.",
+  "birthYear": 1985,
+  "deathYear": null,
+  "wikidataId": "Q106428236",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/agnes-pottier-dumas.webp",
+  "imageCredit": "Valentin Marsal — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Levallois-Perret"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Levallois-Perret"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 74,
+  "views": 0
+ },
+ {
+  "slug": "thierry-lefevre",
+  "name": "Thierry Lefevre",
+  "shortName": "Lefevre",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union du centre",
+  "tagline": "Maire d’Issy-les-Moulineaux",
+  "biography": "Thierry Lefevre, né en 1958, est maire d’Issy-les-Moulineaux. Élu en 2026 sur une liste classée « Union du centre » par le ministère de l’Intérieur, il dirige une commune de 67 669 habitants.",
+  "birthYear": 1958,
+  "deathYear": null,
+  "wikidataId": "Q140288247",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal d'Issy-les-Moulineaux"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Issy-les-Moulineaux"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 75,
+  "views": 0
+ },
+ {
+  "slug": "natacha-bouchart",
+  "name": "Natacha Bouchart",
+  "shortName": "Bouchart",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Calais",
+  "biography": "Natacha Bouchart, née en 1963, est maire de Calais. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 67 571 habitants.",
+  "birthYear": 1963,
+  "deathYear": null,
+  "wikidataId": "Q3336315",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Natacha_Bouchart",
+  "imageUrl": "/cartes/natacha-bouchart.webp",
+  "imageCredit": "Supporterhéninois — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 5,
+  "career": [
+   {
+    "period": "2011–2016",
+    "title": "Sénatrice de la Cinquième République"
+   },
+   {
+    "period": "2014",
+    "title": "Conseillère communautaire du Grand Calais Terres et Mers"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Calais"
+   },
+   {
+    "period": "2016",
+    "title": "Conseillère régionale des Hauts-de-France"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Calais"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 76,
+  "views": 2710
+ },
+ {
+  "slug": "franck-raynal",
+  "name": "Franck Raynal",
+  "shortName": "Raynal",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Pessac",
+  "biography": "Franck Raynal, né en 1971, est maire de Pessac. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 67 339 habitants.",
+  "birthYear": 1971,
+  "deathYear": null,
+  "wikidataId": "Q65597676",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller de la Métropole de Bordeaux"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Pessac"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Pessac"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 77,
+  "views": 0
+ },
+ {
+  "slug": "eric-straumann",
+  "name": "Éric Straumann",
+  "shortName": "Straumann",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Colmar",
+  "biography": "Éric Straumann, né en 1964, est maire de Colmar. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 66 970 habitants.",
+  "birthYear": 1964,
+  "deathYear": null,
+  "wikidataId": "Q3591368",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/%C3%89ric_Straumann",
+  "imageUrl": "/cartes/eric-straumann.webp",
+  "imageCredit": "Eric STRAUMANN — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2007–2020",
+    "title": "Député du Haut-Rhin"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental du Haut-Rhin"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Colmar"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Colmar"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 78,
+  "views": 1614
+ },
+ {
+  "slug": "stephane-beaudet",
+  "name": "Stéphane Beaudet",
+  "shortName": "Beaudet",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire d’Évry-Courcouronnes",
+  "biography": "Stéphane Beaudet, né en 1972, est maire d’Évry-Courcouronnes. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 66 919 habitants.",
+  "birthYear": 1972,
+  "deathYear": null,
+  "wikidataId": "Q62077956",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/stephane-beaudet.webp",
+  "imageCredit": "Pinky91 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2015–2021",
+    "title": "Conseiller régional d'Île-de-France"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller communautaire du Grand Paris Sud"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal d'Évry-Courcouronnes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Évry-Courcouronnes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 79,
+  "views": 0
+ },
+ {
+  "slug": "philippe-bouyssou",
+  "name": "Philippe Bouyssou",
+  "shortName": "Bouyssou",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire d’Ivry-sur-Seine",
+  "biography": "Philippe Bouyssou, né en 1966, est maire d’Ivry-sur-Seine. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 65 064 habitants.",
+  "birthYear": 1966,
+  "deathYear": null,
+  "wikidataId": "Q62078136",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal d'Ivry-sur-Seine"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Ivry-sur-Seine"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 80,
+  "views": 0
+ },
+ {
+  "slug": "nicolas-daragon",
+  "name": "Nicolas Daragon",
+  "shortName": "Daragon",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Valence",
+  "biography": "Nicolas Daragon, né en 1972, est maire de Valence. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 64 458 habitants.",
+  "birthYear": 1972,
+  "deathYear": null,
+  "wikidataId": "Q24940106",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Nicolas_Daragon",
+  "imageUrl": "/cartes/nicolas-daragon.webp",
+  "imageCredit": "NikiD50 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 5,
+  "career": [
+   {
+    "period": "2004–2015",
+    "title": "Conseiller général de la Drôme"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Valence"
+   },
+   {
+    "period": "2015–2016",
+    "title": "Conseiller départemental de la Drôme"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller régional d'Auvergne-Rhône-Alpes"
+   },
+   {
+    "period": "2017",
+    "title": "Conseiller communautaire de Valence Romans Agglo"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Valence"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 81,
+  "views": 2969
+ },
+ {
+  "slug": "remi-muzeau",
+  "name": "Rémi Muzeau",
+  "shortName": "Muzeau",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Clichy",
+  "biography": "Rémi Muzeau, né en 1947, est maire de Clichy. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 64 410 habitants.",
+  "birthYear": 1947,
+  "deathYear": null,
+  "wikidataId": "Q62078099",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "1995–2026",
+    "title": "Conseiller municipal de Clichy"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental des Hauts-de-Seine"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Clichy"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 82,
+  "views": 0
+ },
+ {
+  "slug": "isabelle-assih",
+  "name": "Isabelle Assih",
+  "shortName": "Assih",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Quimper",
+  "biography": "Isabelle Assih, née en 1970, est maire de Quimper. Élue en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, elle dirige une commune de 64 385 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q63763816",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Isabelle_Assih",
+  "imageUrl": "/cartes/isabelle-assih.webp",
+  "imageCredit": "Yves Formentin-Mory — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseillère départementale du Finistère"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Quimper"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Quimper"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 83,
+  "views": 1993
+ },
+ {
+  "slug": "aude-node-langlois",
+  "name": "Aude Nodé-Langlois",
+  "shortName": "Nodé-Langlois",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Antony",
+  "biography": "Aude Nodé-Langlois, née en 1980, est maire d’Antony. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 64 263 habitants.",
+  "birthYear": 1980,
+  "deathYear": null,
+  "wikidataId": "Q138847767",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseillère municipale d'Antony"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Antony"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 84,
+  "views": 0
+ },
+ {
+  "slug": "yann-galut",
+  "name": "Yann Galut",
+  "shortName": "Galut",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Bourges",
+  "biography": "Yann Galut, né en 1966, est maire de Bourges. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 64 186 habitants.",
+  "birthYear": 1966,
+  "deathYear": null,
+  "wikidataId": "Q2507343",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Yann_Galut",
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "1997–2017",
+    "title": "Député du Cher"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental du Cher"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Bourges"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Bourges"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 85,
+  "views": 2225
+ },
+ {
+  "slug": "dorian-munoz",
+  "name": "Dorian Munoz",
+  "shortName": "Munoz",
+  "set": "MAIRES",
+  "side": "EXTREME_DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union à l’extrême droite",
+  "tagline": "Maire de La Seyne-sur-Mer",
+  "biography": "Dorian Munoz, né en 1991, est maire de La Seyne-sur-Mer. Élu en 2026 sur une liste classée « Union à l’extrême droite » par le ministère de l’Intérieur, il dirige une commune de 63 732 habitants.",
+  "birthYear": 1991,
+  "deathYear": null,
+  "wikidataId": "Q139887908",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de La Seyne-sur-Mer"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de La Seyne-sur-Mer"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 86,
+  "views": 0
+ },
+ {
+  "slug": "didier-lallemand",
+  "name": "Didier Lallemand",
+  "shortName": "Lallemand",
+  "set": "MAIRES",
+  "side": "EXTREME_DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union à l’extrême droite",
+  "tagline": "Maire de Montauban",
+  "biography": "Didier Lallemand, né en 1956, est maire de Montauban. Élu en 2026 sur une liste classée « Union à l’extrême droite » par le ministère de l’Intérieur, il dirige une commune de 62 945 habitants.",
+  "birthYear": 1956,
+  "deathYear": null,
+  "wikidataId": "Q138834327",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Montauban"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Montauban"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 87,
+  "views": 0
+ },
+ {
+  "slug": "sylvain-estager",
+  "name": "Sylvain Estager",
+  "shortName": "Estager",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Villeneuve-d'Ascq",
+  "biography": "Sylvain Estager, né en 1974, est maire de Villeneuve-d'Ascq. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 62 868 habitants.",
+  "birthYear": 1974,
+  "deathYear": null,
+  "wikidataId": "Q139613154",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Villeneuve-d'Ascq"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Villeneuve-d'Ascq"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 88,
+  "views": 0
+ },
+ {
+  "slug": "sandra-trochimara",
+  "name": "Sandra Trochimara",
+  "shortName": "Trochimara",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Cayenne",
+  "biography": "Sandra Trochimara, née en 1963, est maire de Cayenne. Élue en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, elle dirige une commune de 62 675 habitants.",
+  "birthYear": 1963,
+  "deathYear": null,
+  "wikidataId": "Q116025023",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Cayenne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cayenne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 89,
+  "views": 0
+ },
+ {
+  "slug": "demba-traore",
+  "name": "Demba Traore",
+  "shortName": "Traore",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire du Blanc-Mesnil",
+  "biography": "Demba Traore, né en 1985, est maire du Blanc-Mesnil. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 62 376 habitants.",
+  "birthYear": 1985,
+  "deathYear": null,
+  "wikidataId": "Q139617811",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal du Blanc-Mesnil"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire du Blanc-Mesnil"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 90,
+  "views": 0
+ },
+ {
+  "slug": "francois-baroin",
+  "name": "François Baroin",
+  "shortName": "Baroin",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Troyes",
+  "biography": "François Baroin, né en 1965, est maire de Troyes. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 62 088 habitants.",
+  "birthYear": 1965,
+  "deathYear": null,
+  "wikidataId": "Q736013",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Baroin",
+  "imageUrl": "/cartes/francois-baroin.webp",
+  "imageCredit": "Anonymous42 — Wikimedia Commons",
+  "imageLicense": "CC0",
+  "notoriety": 29,
+  "career": [
+   {
+    "period": "1993–2014",
+    "title": "Député de l'Aube"
+   },
+   {
+    "period": "2007",
+    "title": "Ministre de l'Intérieur"
+   },
+   {
+    "period": "2010–2011",
+    "title": "Porte-parole du gouvernement"
+   },
+   {
+    "period": "2011–2012",
+    "title": "Ministre de l'Économie, des Finances et de la Souveraineté industrielle et numérique"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Troyes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Troyes"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 91,
+  "views": 62465
+ },
+ {
+  "slug": "bertrand-kern",
+  "name": "Bertrand Kern",
+  "shortName": "Kern",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Pantin",
+  "biography": "Bertrand Kern, né en 1962, est maire de Pantin. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 61 929 habitants.",
+  "birthYear": 1962,
+  "deathYear": null,
+  "wikidataId": "Q2899586",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bertrand_Kern",
+  "imageUrl": "/cartes/bertrand-kern.webp",
+  "imageCredit": "Chris93 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Pantin"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Pantin"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 92,
+  "views": 1840
+ },
+ {
+  "slug": "pierre-garzon",
+  "name": "Pierre Garzon",
+  "shortName": "Garzon",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Villejuif",
+  "biography": "Pierre Garzon, né en 1974, est maire de Villejuif. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 60 183 habitants.",
+  "birthYear": 1974,
+  "deathYear": null,
+  "wikidataId": "Q63764446",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/pierre-garzon.webp",
+  "imageCredit": "Aubryz — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental du Val-de-Marne"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Villejuif"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Villejuif"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 93,
+  "views": 0
+ },
+ {
+  "slug": "thierry-repentin",
+  "name": "Thierry Repentin",
+  "shortName": "Repentin",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Chambéry",
+  "biography": "Thierry Repentin, né en 1963, est maire de Chambéry. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 59 964 habitants.",
+  "birthYear": 1963,
+  "deathYear": null,
+  "wikidataId": "Q3524492",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Thierry_Repentin",
+  "imageUrl": "/cartes/thierry-repentin.webp",
+  "imageCredit": "Photo Claude TRUONG-NGOC — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 7,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de la Savoie"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller régional d'Auvergne-Rhône-Alpes"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Chambéry"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Chambéry"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 94,
+  "views": 2342
+ },
+ {
+  "slug": "jerome-baloge",
+  "name": "Jérôme Baloge",
+  "shortName": "Baloge",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Niort",
+  "biography": "Jérôme Baloge, né en 1973, est maire de Niort. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 59 854 habitants.",
+  "birthYear": 1973,
+  "deathYear": null,
+  "wikidataId": "Q16647734",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Baloge",
+  "imageUrl": "/cartes/jerome-baloge.webp",
+  "imageCredit": "Chris79410 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Niort Agglo"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Niort"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Niort"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 95,
+  "views": 2054
+ },
+ {
+  "slug": "david-rachline",
+  "name": "David Rachline",
+  "shortName": "Rachline",
+  "set": "MAIRES",
+  "side": "EXTREME_DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Rassemblement national",
+  "tagline": "Maire de Fréjus",
+  "biography": "David Rachline, né en 1987, est maire de Fréjus. Élu en 2026 sur une liste classée « Rassemblement national » par le ministère de l’Intérieur, il dirige une commune de 59 719 habitants.",
+  "birthYear": 1987,
+  "deathYear": null,
+  "wikidataId": "Q5238859",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/David_Rachline",
+  "imageUrl": "/cartes/david-rachline.webp",
+  "imageCredit": "Jérémy-Günther-Heinz Jähnick — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2010",
+    "title": "Conseiller régional de Provence-Alpes-Côte d'Azur"
+   },
+   {
+    "period": "2014–2017",
+    "title": "Sénateur"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de Var Estérel Méditerranée"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Fréjus"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Fréjus"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 96,
+  "views": 15647
+ },
+ {
+  "slug": "jean-christophe-fromantin",
+  "name": "Jean-Christophe Fromantin",
+  "shortName": "Fromantin",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Neuilly-sur-Seine",
+  "biography": "Jean-Christophe Fromantin, né en 1962, est maire de Neuilly-sur-Seine. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 59 538 habitants.",
+  "birthYear": 1962,
+  "deathYear": null,
+  "wikidataId": "Q3164746",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Christophe_Fromantin",
+  "imageUrl": "/cartes/jean-christophe-fromantin.webp",
+  "imageCredit": "Photo Claude TRUONG-NGOC — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 5,
+  "career": [
+   {
+    "period": "2008–2026",
+    "title": "Conseiller municipal de Neuilly-sur-Seine"
+   },
+   {
+    "period": "2011–2012",
+    "title": "Conseiller général des Hauts-de-Seine"
+   },
+   {
+    "period": "2012–2017",
+    "title": "Député des Hauts-de-Seine"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Neuilly-sur-Seine"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 97,
+  "views": 3092
+ },
+ {
+  "slug": "bassi-konate",
+  "name": "Bassi Konate",
+  "shortName": "Konate",
+  "set": "MAIRES",
+  "side": "HORS_CLIVAGE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers",
+  "tagline": "Maire de Sarcelles",
+  "biography": "Bassi Konate, né en 1987, est maire de Sarcelles. Élu en 2026 sur une liste classée « Divers » par le ministère de l’Intérieur, il dirige une commune de 59 173 habitants.",
+  "birthYear": 1987,
+  "deathYear": null,
+  "wikidataId": "Q138773254",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Sarcelles"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Sarcelles"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 98,
+  "views": 0
+ },
+ {
+  "slug": "joe-bedier",
+  "name": "Joé Bedier",
+  "shortName": "Bedier",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Saint-André",
+  "biography": "Joé Bedier, né en 1959, est maire de Saint-André. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 58 885 habitants.",
+  "birthYear": 1959,
+  "deathYear": null,
+  "wikidataId": "Q63607714",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Saint-André"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire de la communauté intercommunale Réunion Est"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller régional de La Réunion"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-André"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 99,
+  "views": 0
+ },
+ {
+  "slug": "yves-coscas",
+  "name": "Yves Coscas",
+  "shortName": "Coscas",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Clamart",
+  "biography": "Yves Coscas, né en 1959, est maire de Clamart. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 58 576 habitants.",
+  "birthYear": 1959,
+  "deathYear": null,
+  "wikidataId": "Q131703028",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Clamart"
+   },
+   {
+    "period": "2021",
+    "title": "Conseiller départemental des Hauts-de-Seine"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Clamart"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 100,
+  "views": 0
+ },
+ {
+  "slug": "fabrice-loher",
+  "name": "Fabrice Loher",
+  "shortName": "Loher",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Lorient",
+  "biography": "Fabrice Loher, né en 1966, est maire de Lorient. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 58 329 habitants.",
+  "birthYear": 1966,
+  "deathYear": null,
+  "wikidataId": "Q96757595",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fabrice_Loher",
+  "imageUrl": "/cartes/fabrice-loher.webp",
+  "imageCredit": "XIIIfromTOKYO — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Lorient"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Lorient"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 101,
+  "views": 2538
+ },
+ {
+  "slug": "bertrand-malquier",
+  "name": "Bertrand Malquier",
+  "shortName": "Malquier",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Narbonne",
+  "biography": "Bertrand Malquier, né en 1978, est maire de Narbonne. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 57 587 habitants.",
+  "birthYear": 1978,
+  "deathYear": null,
+  "wikidataId": "Q123018684",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Narbonne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Narbonne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 102,
+  "views": 0
+ },
+ {
+  "slug": "abdel-sadi",
+  "name": "Abdel Sadi",
+  "shortName": "Sadi",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de Bobigny",
+  "biography": "Abdel Sadi, né en 1962, est maire de Bobigny. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 56 927 habitants.",
+  "birthYear": 1962,
+  "deathYear": null,
+  "wikidataId": "Q63765948",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/abdel-sadi.webp",
+  "imageCredit": "No machine-readable author provided. S.pariyski assumed (based on copyright claims). — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Bobigny"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Bobigny"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 103,
+  "views": 0
+ },
+ {
+  "slug": "jean-francois-cope",
+  "name": "Jean-François Copé",
+  "shortName": "Cope",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Meaux",
+  "biography": "Jean-François Copé, né en 1964, est maire de Meaux. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 56 905 habitants.",
+  "birthYear": 1964,
+  "deathYear": null,
+  "wikidataId": "Q62354",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Cop%C3%A9",
+  "imageUrl": "/cartes/jean-francois-cope.webp",
+  "imageCredit": "Astrakan25 — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 20,
+  "career": [
+   {
+    "period": "1995–2017",
+    "title": "Député de Seine-et-Marne ‎"
+   },
+   {
+    "period": "2002–2007",
+    "title": "Porte-parole de gouvernement"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Meaux"
+   },
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire du Pays de Meaux"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Meaux"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 104,
+  "views": 40626
+ },
+ {
+  "slug": "romain-maria",
+  "name": "Romain Maria",
+  "shortName": "Maria",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Maisons-Alfort",
+  "biography": "Romain Maria, né en 1990, est maire de Maisons-Alfort. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 56 799 habitants.",
+  "birthYear": 1990,
+  "deathYear": null,
+  "wikidataId": "Q139617822",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Maisons-Alfort"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Maisons-Alfort"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 105,
+  "views": 0
+ },
+ {
+  "slug": "veronique-bernardini",
+  "name": "Véronique Bernardini",
+  "shortName": "Bernardini",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Hyères",
+  "biography": "Véronique Bernardini, née en 1966, est maire de Hyères. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 55 858 habitants.",
+  "birthYear": 1966,
+  "deathYear": null,
+  "wikidataId": "Q63765915",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/veronique-bernardini.webp",
+  "imageCredit": "Gnrc — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseillère de la Métropole Toulon-Provence-Méditerranée"
+   },
+   {
+    "period": "2015",
+    "title": "Conseillère départementale du Var"
+   },
+   {
+    "period": "2026",
+    "title": "Conseillère municipale de Hyères"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Hyères"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 106,
+  "views": 0
+ },
+ {
+  "slug": "david-robo",
+  "name": "David Robo",
+  "shortName": "Robo",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Vannes",
+  "biography": "David Robo, né en 1970, est maire de Vannes. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 55 790 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q3018703",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/David_Robo",
+  "imageUrl": "/cartes/david-robo.webp",
+  "imageCredit": "MFonzatti — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Vannes"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller régional de Bretagne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Vannes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 107,
+  "views": 4108
+ },
+ {
+  "slug": "franck-pia",
+  "name": "Franck Pia",
+  "shortName": "Pia",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Beauvais",
+  "biography": "Franck Pia, né en 1961, est maire de Beauvais. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 55 550 habitants.",
+  "birthYear": 1961,
+  "deathYear": null,
+  "wikidataId": "Q63764766",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de l'Oise"
+   },
+   {
+    "period": "2017",
+    "title": "Conseiller communautaire du Beauvaisis"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Beauvais"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Beauvais"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 108,
+  "views": 0
+ },
+ {
+  "slug": "juliana-m-doihoma",
+  "name": "Juliana M'Doihoma",
+  "shortName": "M'Doihoma",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Saint-Louis",
+  "biography": "Juliana M'Doihoma, née en 1984, est maire de Saint-Louis. Élue en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, elle dirige une commune de 54 941 habitants.",
+  "birthYear": 1984,
+  "deathYear": null,
+  "wikidataId": "Q63607721",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseillère communautaire de la communauté Intercommunale des Villes Solidaires"
+   },
+   {
+    "period": "2015",
+    "title": "Conseillère régionale de La Réunion"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseillère municipale de Saint-Louis"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Louis"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 109,
+  "views": 0
+ },
+ {
+  "slug": "romain-bossis",
+  "name": "Romain Bossis",
+  "shortName": "Bossis",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers gauche",
+  "tagline": "Maire de La Roche-sur-Yon",
+  "biography": "Romain Bossis, né en 1989, est maire de La Roche-sur-Yon. Élu en 2026 sur une liste classée « Divers gauche » par le ministère de l’Intérieur, il dirige une commune de 54 849 habitants.",
+  "birthYear": 1989,
+  "deathYear": null,
+  "wikidataId": "Q139617200",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de La Roche-sur-Yon"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de La Roche-sur-Yon"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 110,
+  "views": 0
+ },
+ {
+  "slug": "brice-rabaste",
+  "name": "Brice Rabaste",
+  "shortName": "Rabaste",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la droite",
+  "tagline": "Maire de Chelles",
+  "biography": "Brice Rabaste, né en 1981, est maire de Chelles. Élu en 2026 sur une liste classée « Union de la droite » par le ministère de l’Intérieur, il dirige une commune de 54 620 habitants.",
+  "birthYear": 1981,
+  "deathYear": null,
+  "wikidataId": "Q33102966",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Chelles"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de Seine-et-Marne"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller communautaire de Paris - Vallée de la Marne"
+   },
+   {
+    "period": "2021",
+    "title": "Vice-président du conseil départemental de Seine-et-Marne"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Chelles"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 111,
+  "views": 0
+ },
+ {
+  "slug": "samira-ketfi",
+  "name": "Samira Ketfi",
+  "shortName": "Ketfi",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Corbeil-Essonnes",
+  "biography": "Samira Ketfi, née en 1980, est maire de Corbeil-Essonnes. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 54 471 habitants.",
+  "birthYear": 1980,
+  "deathYear": null,
+  "wikidataId": "Q127336062",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2026",
+    "title": "Conseillère municipale de Corbeil-Essonnes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Corbeil-Essonnes"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 112,
+  "views": 0
+ },
+ {
+  "slug": "lenaick-adam",
+  "name": "Lénaïck Adam",
+  "shortName": "Adam",
+  "set": "MAIRES",
+  "side": "HORS_CLIVAGE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers",
+  "tagline": "Maire de Saint-Laurent-du-Maroni",
+  "biography": "Lénaïck Adam, né en 1992, est maire de Saint-Laurent-du-Maroni. Élu en 2026 sur une liste classée « Divers » par le ministère de l’Intérieur, il dirige une commune de 54 429 habitants.",
+  "birthYear": 1992,
+  "deathYear": null,
+  "wikidataId": "Q30331583",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/L%C3%A9na%C3%AFck_Adam",
+  "imageUrl": "/cartes/lenaick-adam.webp",
+  "imageCredit": "Antoine Lamielle — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 2,
+  "career": [
+   {
+    "period": "2017–2022",
+    "title": "Député de la Guyane"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Saint-Laurent-du-Maroni"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Laurent-du-Maroni"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 113,
+  "views": 562
+ },
+ {
+  "slug": "isabelle-leroy",
+  "name": "Isabelle Leroy",
+  "shortName": "Leroy",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Cholet",
+  "biography": "Isabelle Leroy, née en 1967, est maire de Cholet. Élue en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, elle dirige une commune de 54 404 habitants.",
+  "birthYear": 1967,
+  "deathYear": null,
+  "wikidataId": "Q63455935",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/isabelle-leroy.webp",
+  "imageCredit": "ActuaLitté — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 2.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseillère régionale des Pays de la Loire"
+   },
+   {
+    "period": "2017",
+    "title": "Conseillère communautaire de l'Agglomération du Choletais"
+   },
+   {
+    "period": "2026",
+    "title": "Conseillère municipale de Cholet"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cholet"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 114,
+  "views": 0
+ },
+ {
+  "slug": "jean-rene-etchegaray",
+  "name": "Jean-René Etchegaray",
+  "shortName": "Etchegaray",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire de Bayonne",
+  "biography": "Jean-René Etchegaray, né en 1952, est maire de Bayonne. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 54 306 habitants.",
+  "birthYear": 1952,
+  "deathYear": null,
+  "wikidataId": "Q20742528",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Jean-Ren%C3%A9_Etchegaray",
+  "imageUrl": "/cartes/jean-rene-etchegaray.webp",
+  "imageCredit": "Irekia — Wikimedia Commons",
+  "imageLicense": "CC BY 2.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Bayonne"
+   },
+   {
+    "period": "2017–2026",
+    "title": "Président de la Communauté d'agglomération du Pays basque"
+   },
+   {
+    "period": "2017",
+    "title": "Conseiller communautaire du Pays basque"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Bayonne"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 115,
+  "views": 1598
+ },
+ {
+  "slug": "jean-philippe-gautrais",
+  "name": "Jean-Philippe Gautrais",
+  "shortName": "Gautrais",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Fontenay-sous-Bois",
+  "biography": "Jean-Philippe Gautrais, né en 1980, est maire de Fontenay-sous-Bois. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 53 757 habitants.",
+  "birthYear": 1980,
+  "deathYear": null,
+  "wikidataId": "Q62078132",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/jean-philippe-gautrais.webp",
+  "imageCredit": "Vivrefontenay — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Fontenay-sous-Bois"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Fontenay-sous-Bois"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 116,
+  "views": 0
+ },
+ {
+  "slug": "karim-bouamrane",
+  "name": "Karim Bouamrane",
+  "shortName": "Bouamrane",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Saint-Ouen-sur-Seine",
+  "biography": "Karim Bouamrane, né en 1973, est maire de Saint-Ouen-sur-Seine. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 53 615 habitants.",
+  "birthYear": 1973,
+  "deathYear": null,
+  "wikidataId": "Q98251165",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Karim_Bouamrane",
+  "imageUrl": "/cartes/karim-bouamrane.webp",
+  "imageCredit": "Oumma — Wikimedia Commons",
+  "imageLicense": "CC BY 4.0",
+  "notoriety": 4,
+  "career": [
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Saint-Ouen-sur-Seine"
+   },
+   {
+    "period": "2021",
+    "title": "Vice-président du conseil départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "2021",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "2022",
+    "title": "Président du conseil de surveillance"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Ouen-sur-Seine"
+   }
+  ],
+  "rarity": "EPIQUE",
+  "seatOrder": 117,
+  "views": 94319
+ },
+ {
+  "slug": "bryan-masson",
+  "name": "Bryan Masson",
+  "shortName": "Masson",
+  "set": "MAIRES",
+  "side": "EXTREME_DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union à l’extrême droite",
+  "tagline": "Maire de Cagnes-sur-Mer",
+  "biography": "Bryan Masson, né en 1996, est maire de Cagnes-sur-Mer. Élu en 2026 sur une liste classée « Union à l’extrême droite » par le ministère de l’Intérieur, il dirige une commune de 53 354 habitants.",
+  "birthYear": 1996,
+  "deathYear": null,
+  "wikidataId": "Q112639241",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Bryan_Masson",
+  "imageUrl": "/cartes/bryan-masson.webp",
+  "imageCredit": "RafaelQuessada — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2021",
+    "title": "Conseiller régional de Provence-Alpes-Côte d'Azur"
+   },
+   {
+    "period": "2022–2026",
+    "title": "Député des Alpes-Maritimes"
+   },
+   {
+    "period": "2026",
+    "title": "Conseiller municipal de Cagnes-sur-Mer"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Cagnes-sur-Mer"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 118,
+  "views": 3609
+ },
+ {
+  "slug": "herve-chevreau",
+  "name": "Hervé Chevreau",
+  "shortName": "Chevreau",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire d’Épinay-sur-Seine",
+  "biography": "Hervé Chevreau, né en 1959, est maire d’Épinay-sur-Seine. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 52 833 habitants.",
+  "birthYear": 1959,
+  "deathYear": null,
+  "wikidataId": "Q3134458",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 1,
+  "career": [
+   {
+    "period": "2001–2026",
+    "title": "Conseiller municipal d'Épinay-sur-Seine"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Épinay-sur-Seine"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 119,
+  "views": 0
+ },
+ {
+  "slug": "frederique-macarez",
+  "name": "Frédérique Macarez",
+  "shortName": "Macarez",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Saint-Quentin",
+  "biography": "Frédérique Macarez, née en 1977, est maire de Saint-Quentin. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 52 813 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q63975159",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Fr%C3%A9d%C3%A9rique_Macarez",
+  "imageUrl": "/cartes/frederique-macarez.webp",
+  "imageCredit": "In Arcadia — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "2004–2010",
+    "title": "Directeur de cabinet"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale de Saint-Quentin"
+   },
+   {
+    "period": "2017",
+    "title": "Conseillère communautaire de l'Agglo du Saint-Quentinois"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Quentin"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 120,
+  "views": 1088
+ },
+ {
+  "slug": "pierre-fond",
+  "name": "Pierre Fond",
+  "shortName": "Fond",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Sartrouville",
+  "biography": "Pierre Fond, né en 1963, est maire de Sartrouville. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 52 763 habitants.",
+  "birthYear": 1963,
+  "deathYear": null,
+  "wikidataId": "Q3385014",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Sartrouville"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental des Yvelines"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller communautaire de Saint-Germain Boucles de Seine"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Sartrouville"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 121,
+  "views": 0
+ },
+ {
+  "slug": "stephane-blanchet",
+  "name": "Stéphane Blanchet",
+  "shortName": "Blanchet",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Sevran",
+  "biography": "Stéphane Blanchet, né en 1970, est maire de Sevran. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 52 535 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q62078117",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Sevran"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Sevran"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 122,
+  "views": 0
+ },
+ {
+  "slug": "patrick-de-carolis",
+  "name": "Patrick de Carolis",
+  "shortName": "De Carolis",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers centre",
+  "tagline": "Maire d’Arles",
+  "biography": "Patrick de Carolis, né en 1953, est maire d’Arles. Élu en 2026 sur une liste classée « Divers centre » par le ministère de l’Intérieur, il dirige une commune de 51 811 habitants.",
+  "birthYear": 1953,
+  "deathYear": null,
+  "wikidataId": "Q3369970",
+  "wikipediaUrl": "https://fr.wikipedia.org/wiki/Patrick_de_Carolis",
+  "imageUrl": "/cartes/patrick-de-carolis.webp",
+  "imageCredit": "Siren-Com — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 3.0",
+  "notoriety": 3,
+  "career": [
+   {
+    "period": "1992–1997",
+    "title": "Directeur de l'information"
+   },
+   {
+    "period": "2001–2004",
+    "title": "Directeur général"
+   },
+   {
+    "period": "2005–2010",
+    "title": "Président-directeur général"
+   },
+   {
+    "period": "2013–2020",
+    "title": "Directeur"
+   },
+   {
+    "period": "2018",
+    "title": "Président de l'Académie des Beaux-Arts"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Arles"
+   }
+  ],
+  "rarity": "RARE",
+  "seatOrder": 123,
+  "views": 10193
+ },
+ {
+  "slug": "nicolas-samsoen",
+  "name": "Nicolas Samsoen",
+  "shortName": "Samsoen",
+  "set": "MAIRES",
+  "side": "CENTRE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union du centre",
+  "tagline": "Maire de Massy",
+  "biography": "Nicolas Samsoen, né en 1970, est maire de Massy. Élu en 2026 sur une liste classée « Union du centre » par le ministère de l’Intérieur, il dirige une commune de 51 729 habitants.",
+  "birthYear": 1970,
+  "deathYear": null,
+  "wikidataId": "Q48322082",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Massy"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller communautaire de la Communauté Paris-Saclay"
+   },
+   {
+    "period": "2017",
+    "title": "Conseiller régional d'Île-de-France"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Massy"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 124,
+  "views": 0
+ },
+ {
+  "slug": "stephanie-guiraud-chaumeil",
+  "name": "Stéphanie Guiraud-Chaumeil",
+  "shortName": "Guiraud-Chaumeil",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire d’Albi",
+  "biography": "Stéphanie Guiraud-Chaumeil, née en 1971, est maire d’Albi. Élue en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, elle dirige une commune de 51 290 habitants.",
+  "birthYear": 1971,
+  "deathYear": null,
+  "wikidataId": "Q65584685",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseillère communautaire du Grand Albigeois"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseillère municipale d'Albi"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire d’Albi"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 125,
+  "views": 0
+ },
+ {
+  "slug": "patrice-leclerc",
+  "name": "Patrice Leclerc",
+  "shortName": "Leclerc",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Gennevilliers",
+  "biography": "Patrice Leclerc, né en 1963, est maire de Gennevilliers. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 50 979 habitants.",
+  "birthYear": 1963,
+  "deathYear": null,
+  "wikidataId": "Q33260177",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/patrice-leclerc.webp",
+  "imageCredit": "Jeffboyevanneroy — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Gennevilliers"
+   },
+   {
+    "period": "2016",
+    "title": "Conseiller de la Métropole du Grand Paris"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Gennevilliers"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 126,
+  "views": 0
+ },
+ {
+  "slug": "bertrand-affile",
+  "name": "Bertrand Affilé",
+  "shortName": "Affilé",
+  "set": "MAIRES",
+  "side": "GAUCHE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Union de la gauche",
+  "tagline": "Maire de Saint-Herblain",
+  "biography": "Bertrand Affilé, né en 1965, est maire de Saint-Herblain. Élu en 2026 sur une liste classée « Union de la gauche » par le ministère de l’Intérieur, il dirige une commune de 50 973 habitants.",
+  "birthYear": 1965,
+  "deathYear": null,
+  "wikidataId": "Q33286993",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller de Nantes Métropole"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Saint-Herblain"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Saint-Herblain"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 127,
+  "views": 0
+ },
+ {
+  "slug": "jerome-viaud",
+  "name": "Jérôme Viaud",
+  "shortName": "Viaud",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Les Républicains",
+  "tagline": "Maire de Grasse",
+  "biography": "Jérôme Viaud, né en 1977, est maire de Grasse. Élu en 2026 sur une liste classée « Les Républicains » par le ministère de l’Intérieur, il dirige une commune de 50 970 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q33166415",
+  "wikipediaUrl": null,
+  "imageUrl": null,
+  "imageCredit": null,
+  "imageLicense": null,
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2014",
+    "title": "Conseiller communautaire du Pays de Grasse"
+   },
+   {
+    "period": "2014–2026",
+    "title": "Conseiller municipal de Grasse"
+   },
+   {
+    "period": "2015",
+    "title": "Conseiller départemental des Alpes-Maritimes"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Grasse"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 128,
+  "views": 0
+ },
+ {
+  "slug": "stephen-herve",
+  "name": "Stephen Hervé",
+  "shortName": "Hervé",
+  "set": "MAIRES",
+  "side": "DROITE",
+  "country": "FRANCE",
+  "era": "CINQUIEME_REPUBLIQUE",
+  "party": "Divers droite",
+  "tagline": "Maire de Bondy",
+  "biography": "Stephen Hervé, né en 1977, est maire de Bondy. Élu en 2026 sur une liste classée « Divers droite » par le ministère de l’Intérieur, il dirige une commune de 50 595 habitants.",
+  "birthYear": 1977,
+  "deathYear": null,
+  "wikidataId": "Q63765401",
+  "wikipediaUrl": null,
+  "imageUrl": "/cartes/stephen-herve.webp",
+  "imageCredit": "JérémyLatraye — Wikimedia Commons",
+  "imageLicense": "CC BY-SA 4.0",
+  "notoriety": 0,
+  "career": [
+   {
+    "period": "2015",
+    "title": "Conseiller départemental de la Seine-Saint-Denis"
+   },
+   {
+    "period": "2020–2026",
+    "title": "Conseiller municipal de Bondy"
+   },
+   {
+    "period": "depuis 2026",
+    "title": "Maire de Bondy"
+   }
+  ],
+  "rarity": "COMMUNE",
+  "seatOrder": 129,
+  "views": 0
+ }
+]
