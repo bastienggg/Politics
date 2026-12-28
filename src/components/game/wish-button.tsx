@@ -10,6 +10,12 @@ import { button } from "./chrome";
 /** Ajoute ou retire une carte de la wishlist : bouton large ou simple cœur. */
 export function WishButton({ id, name, wished: initial, compact = false }: { id: string; name: string; wished: boolean; compact?: boolean }) {
   const [wished, setWished] = useState(initial);
+  // La page a relu la wishlist : le cœur suit.
+  const [seen, setSeen] = useState(initial);
+  if (seen !== initial) {
+    setSeen(initial);
+    setWished(initial);
+  }
   const [error, setError] = useState<string>();
   const [pending, start] = useTransition();
 

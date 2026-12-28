@@ -97,7 +97,7 @@ export async function openBoosterAction(kind: unknown = "CLASSIQUE"): Promise<{ 
 
 const quickSellSchema = z
   .array(z.object({ personalityId: z.string().regex(/^[a-z0-9]{10,40}$/), quantity: z.number().int().min(0).max(999) }))
-  .max(200);
+  .max(2000);
 
 export async function quickSellAction(items: unknown): Promise<GameActionState> {
   const user = await requireOnboardedUser();

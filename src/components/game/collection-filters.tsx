@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -18,12 +18,14 @@ import {
   filtersToQuery,
   matches,
 } from "@/lib/game/filters";
+import { LinkHint } from "@/components/shared/link-hint";
+import { useResetOnLeave, useSheet } from "@/components/shared/use-sheet";
 import { cn } from "@/lib/utils";
 import { button } from "./chrome";
 
 const chip = (active: boolean) =>
   cn(
-    "inline-flex h-10 shrink-0 items-center rounded-full px-4 text-libelle-m transition",
+    "inline-flex h-10 shrink-0 items-center rounded-full px-4 text-libelle-m transition lg:px-3.5",
     active
       ? "bg-encre-900 text-white"
       : "border-[1.5px] border-bordure bg-white text-encre-900",
@@ -38,6 +40,7 @@ export function CollectionFilters({
   cards: FilterableCard[];
 }) {
   const [open, setOpen] = useState(false);
+  useResetOnLeave(() => setOpen(false));
   const active =
     filters.bord.length +
     filters.rarete.length +
@@ -47,12 +50,12 @@ export function CollectionFilters({
 
   return (
     <>
-      <div className="-mx-6 flex gap-2 overflow-x-auto px-6 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:px-0">
+      <div className="-mx-6 flex gap-2 overflow-x-auto px-6 [scrollbar-width:none] lg:mx-0 lg:flex-wrap lg:gap-1.5 lg:px-0">
         <button
           type="button"
           onClick={() => setOpen(true)}
           aria-label="Filtres"
-          className={cn(chip(active > 0), "relative w-10 justify-center px-0")}
+          className={cn(chip(active > 0), "relative w-10 justify-center px-0 lg:px-0")}
         >
           <SlidersHorizontal className="size-5" />
           {active > 0 && (
@@ -69,6 +72,7 @@ export function CollectionFilters({
             className={chip(filters.vue === vue)}
           >
             {vue[0].toUpperCase() + vue.slice(1)}
+            <LinkHint />
           </Link>
         ))}
       </div>
@@ -107,11 +111,8 @@ function FilterSheet({
     onClose();
   }
 
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  const panel = useRef<HTMLDivElement>(null);
+  useSheet(panel, true, onClose);
 
   // Rendue à la racine du document : la colonne collante de l'ordinateur ne doit pas la contenir.
   return createPortal(
@@ -120,11 +121,13 @@ function FilterSheet({
       onClick={onClose}
     >
       <div
+        ref={panel}
+        tabIndex={-1}
         role="dialog"
         aria-modal="true"
         aria-label="Filtrer la collection"
         onClick={(e) => e.stopPropagation()}
-        className="flex max-h-[90dvh] w-full max-w-[430px] flex-col rounded-t-[28px] bg-papier md:max-w-[520px] lg:max-h-[85dvh] lg:rounded-[28px] lg:shadow-2xl"
+        className="flex max-h-[90dvh] w-full max-w-[430px] flex-col rounded-t-[28px] bg-papier outline-none md:max-w-[520px] lg:max-h-[85dvh] lg:rounded-[28px] lg:shadow-2xl"
       >
         <div className="flex items-center justify-between px-6 pt-5 pb-3">
           <h2 className="text-titre-l text-encre-900">Filtrer</h2>
@@ -137,7 +140,7 @@ function FilterSheet({
             <X className="size-5" />
           </button>
         </div>
-        <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto px-6 pb-4">
+        <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto overscroll-contain px-6 pb-4">
           {f.serie === "FIGURES" && <Group title="Pays">
             {(Object.keys(COUNTRIES) as Country[]).map((c) => (
               <button

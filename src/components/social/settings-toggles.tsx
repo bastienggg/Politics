@@ -3,6 +3,7 @@
 import { useEffect, useState, useTransition } from "react";
 import { BellRing, Volume2 } from "lucide-react";
 import { deletePushSubscriptionAction, savePushSubscriptionAction, setNotificationPrefAction } from "@/lib/social/actions";
+import { safely } from "@/lib/safely";
 import { play, setSoundEnabled, useSoundEnabled } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -16,7 +17,7 @@ function Switch({ checked, disabled, onChange, label }: { checked: boolean; disa
       disabled={disabled}
       onClick={() => onChange(!checked)}
       className={cn(
-        "relative h-7 w-12 shrink-0 rounded-full transition after:absolute after:top-0.5 after:left-0.5 after:size-6 after:rounded-full after:bg-white after:transition disabled:opacity-50",
+        "relative h-7 w-12 shrink-0 before:absolute before:-inset-2.5 rounded-full transition after:absolute after:top-0.5 after:left-0.5 after:size-6 after:rounded-full after:bg-white after:transition disabled:opacity-50",
         checked ? "bg-tampon-500 after:translate-x-5" : "bg-creux",
       )}
     />
@@ -160,7 +161,7 @@ export function PrefToggle({
           setOn(v);
           play("tap");
           start(async () => {
-            const r = await setNotificationPrefAction(pref, v);
+            const r = await safely(() => setNotificationPrefAction(pref, v), { ok: false });
             if (!r.ok) setOn(!v);
           });
         }}

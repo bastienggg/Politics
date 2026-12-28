@@ -33,7 +33,7 @@ COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
 # Dossier où Next écrit son cache de rendu (sinon une erreur ENOENT à chaque page).
-RUN mkdir -p .next/server/route-cache && chown -R nextjs:nodejs .next
+RUN mkdir -p .next/server/route-cache .next/cache/images && chown -R nextjs:nodejs .next
 USER nextjs
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \

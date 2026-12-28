@@ -1,5 +1,5 @@
 import { Heart } from "lucide-react";
-import type { CardData } from "@/lib/game/cards";
+import type { MiniCard } from "@/lib/game/cards";
 import { cn } from "@/lib/utils";
 import { RARITIES } from "@/lib/game/config";
 import { CardArt, CountryFlag, frameStyle, RARITY_PILL, SIDE_BG } from "./card";
@@ -11,7 +11,7 @@ export function CardMini({
   width = 108,
   className,
 }: {
-  card: CardData;
+  card: MiniCard;
   /** Affiche « ×2 » quand l'utilisateur possède plusieurs exemplaires. */
   quantity?: number;
   width?: number;
@@ -23,7 +23,7 @@ export function CardMini({
       <div
         style={{ zoom: width / 108, ...frame.style }}
         className={cn(
-          "relative flex h-[150px] w-[108px] flex-col rounded-[11px] p-1 text-left drop-shadow-[0_3px_4px_#1e123829]",
+          "relative flex h-[150px] w-[108px] flex-col rounded-[11px] p-1 text-left shadow-[0_3px_8px_#1e123829]",
           frame.className,
         )}
       >

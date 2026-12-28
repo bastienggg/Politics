@@ -26,6 +26,16 @@ export type CardData = {
   imageUrl: string | null;
 };
 
+/** Le strict nécessaire pour une carte mini : c'est ce que reçoivent les longues grilles. */
+export type MiniCard = Pick<
+  CardData,
+  "id" | "slug" | "name" | "firstName" | "lastName" | "shortName" | "side" | "country" | "rarity" | "imageUrl"
+>;
+
+export const toMini = ({ id, slug, name, firstName, lastName, shortName, side, country, rarity, imageUrl }: CardData): MiniCard => ({
+  id, slug, name, firstName, lastName, shortName, side, country, rarity, imageUrl,
+});
+
 /** Importance d'une fonction : la plus haute s'affiche sur la carte. */
 function weight(title: string) {
   const t = title.toLowerCase();

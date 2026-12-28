@@ -24,7 +24,11 @@ function useRemaining(target: number) {
 function useRefreshAtZero(remaining: number | null) {
   const router = useRouter();
   useEffect(() => {
-    if (remaining === 0) router.refresh();
+    if (remaining !== 0) return;
+    router.refresh();
+    // L'horloge du téléphone peut avancer sur celle du serveur : on redemande jusqu'au booster.
+    const t = setInterval(() => router.refresh(), 5000);
+    return () => clearInterval(t);
   }, [remaining, router]);
 }
 

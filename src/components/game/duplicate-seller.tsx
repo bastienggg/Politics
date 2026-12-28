@@ -1,34 +1,41 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { Minus, Plus } from "lucide-react";
 import { quickSellAction } from "@/lib/game/actions";
-import type { CardData } from "@/lib/game/cards";
+import type { MiniCard } from "@/lib/game/cards";
+import { useProgressive } from "@/components/shared/progressive";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 import { CardMini } from "./card-mini";
 import { button, TokenIcon } from "./chrome";
 
-type Row = { card: CardData; extra: number; price: number };
+type Row = { card: MiniCard; extra: number; price: number };
 
 /** Liste des doublons avec un sélecteur −/+ et le total à recevoir. */
 export function DuplicateSeller({ rows }: { rows: Row[] }) {
-  const router = useRouter();
-  const [qty, setQty] = useState<Record<string, number>>(() => Object.fromEntries(rows.map((r) => [r.card.id, r.extra])));
+  const [qty, setQty] = useState<Record<string, number>>({});
+  // Tout est sélectionné au départ ; `qty` ne retient que les choix du joueur.
+  const chosen = (r: Row) => Math.min(r.extra, qty[r.card.id] ?? r.extra);
+  const { shown, mark } = useProgressive(rows.length);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const [pending, startTransition] = useTransition();
 
-  const count = rows.reduce((n, r) => n + (qty[r.card.id] ?? 0), 0);
-  const total = rows.reduce((n, r) => n + (qty[r.card.id] ?? 0) * r.price, 0);
+  const count = rows.reduce((n, r) => n + chosen(r), 0);
+  const total = rows.reduce((n, r) => n + chosen(r) * r.price, 0);
 
   function sell() {
     setMessage(null);
     startTransition(async () => {
-      const res = await quickSellAction(rows.map((r) => ({ personalityId: r.card.id, quantity: qty[r.card.id] ?? 0 })));
+      const res = await safely(
+        () => quickSellAction(rows.map((r) => ({ personalityId: r.card.id, quantity: chosen(r) })).filter((i) => i.quantity > 0)),
+        { ok: false, message: OFFLINE },
+      );
       setMessage({ ok: !!res.ok, text: res.message ?? "" });
       play(res.ok ? "coin" : "error");
-      if (res.ok) router.refresh();
+      if (res.ok) setQty({});
     });
   }
 
@@ -41,6 +48,9 @@ export function DuplicateSeller({ rows }: { rows: Row[] }) {
           </p>
         )}
         <p className="text-corps-m text-encre-600">Aucun doublon pour le moment. Ils apparaîtront ici après tes prochains boosters.</p>
+        <Link href="/boosters" className={cn(button.base, button.primary, button.l)}>
+          Ouvrir un booster
+        </Link>
       </div>
     );
   }
@@ -48,8 +58,9 @@ export function DuplicateSeller({ rows }: { rows: Row[] }) {
   return (
     <div className="flex flex-1 flex-col">
       <ul className="flex flex-col gap-2.5 px-6 pt-2">
-        {rows.map(({ card, extra, price }) => {
-          const n = qty[card.id] ?? 0;
+        {rows.slice(0, shown).map((row) => {
+          const { card, extra, price } = row;
+          const n = chosen(row);
           const set = (v: number) => setQty((q) => ({ ...q, [card.id]: Math.max(0, Math.min(extra, v)) }));
           return (
             <li key={card.id} className="flex items-center gap-3 rounded-[14px] bg-white p-2.5">
@@ -75,8 +86,9 @@ export function DuplicateSeller({ rows }: { rows: Row[] }) {
           );
         })}
       </ul>
+      {mark}
       <p className="px-6 pt-3 text-corps-s text-encre-600">Tu gardes toujours un exemplaire de chaque carte.</p>
-      <div className="mt-auto flex flex-col gap-3 px-6 pt-5">
+      <div className="sticky bottom-[70px] mt-auto flex flex-col gap-3 bg-gradient-to-t from-papier from-85% to-transparent px-6 pt-5 pb-5 lg:pb-3 lg:bottom-0">
         {message && (
           <p role="status" className={cn("rounded-[14px] px-4 py-3 text-libelle-s", message.ok ? "bg-succes-fond text-succes" : "bg-erreur-fond text-erreur")}>
             {message.text}

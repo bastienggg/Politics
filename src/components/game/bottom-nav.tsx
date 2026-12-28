@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bell, Layers, Mail, Store, User, Users } from "lucide-react";
+import { LinkHint } from "@/components/shared/link-hint";
 import { cn } from "@/lib/utils";
 import { Logo } from "./chrome";
 
@@ -37,12 +38,13 @@ export function BottomNav() {
             key={href}
             href={href}
             aria-current={active ? "page" : undefined}
-            className="flex flex-1 flex-col items-center justify-center gap-[3px]"
+            className="flex flex-1 flex-col items-center justify-center gap-[3px] transition"
           >
             <span className={cn("rounded-full px-4 py-1", active ? "bg-tampon-100 text-tampon-700" : "text-encre-600")}>
               <Icon className="size-6" strokeWidth={2} />
             </span>
             <span className={cn("text-libelle-xs", active ? "text-tampon-700" : "text-encre-600")}>{label}</span>
+            <LinkHint />
           </Link>
         );
       })}
@@ -82,6 +84,7 @@ export function SideNav({ unread = 0 }: { unread?: number }) {
               >
                 <Icon className="size-[22px]" strokeWidth={2} />
                 <span className="flex-1">{label}</span>
+                <LinkHint />
                 {href === "/notifications" && unread > 0 && (
                   <span className="rounded-full bg-erreur px-2 py-0.5 text-libelle-xs text-white">{unread}</span>
                 )}

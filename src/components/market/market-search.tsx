@@ -9,8 +9,15 @@ export function MarketSearch({ initial, sort = "recentes", path = "/marche" }: {
   const router = useRouter();
   const [value, setValue] = useState(initial);
 
+  // La recherche a changé ailleurs que dans ce champ (« Voir toutes les annonces ») : il suit.
+  const [seen, setSeen] = useState(initial);
+  if (seen !== initial) {
+    setSeen(initial);
+    if (value.trim() === seen) setValue(initial);
+  }
+
   useEffect(() => {
-    if (value === initial) return;
+    if (value.trim() === initial) return;
     const t = setTimeout(() => {
       const p = new URLSearchParams();
       if (value.trim()) p.set("q", value.trim());
@@ -34,7 +41,7 @@ export function MarketSearch({ initial, sort = "recentes", path = "/marche" }: {
         className="min-w-0 flex-1 bg-transparent text-corps-l text-encre-900 outline-none placeholder:text-encre-400 [&::-webkit-search-cancel-button]:hidden"
       />
       {value && (
-        <button type="button" onClick={() => setValue("")} aria-label="Effacer la recherche" className="text-encre-600">
+        <button type="button" onClick={() => setValue("")} aria-label="Effacer la recherche" className="-mr-3 flex size-11 shrink-0 items-center justify-center text-encre-600">
           <X className="size-5" />
         </button>
       )}

@@ -4,10 +4,12 @@ import { Check, Plus, SearchX } from "lucide-react";
 import { CardMini } from "@/components/game/card-mini";
 import { button, TabHeader } from "@/components/game/chrome";
 import { CancelListingButton } from "@/components/market/cancel-listing";
+import { OfferGrid } from "@/components/market/offer-grid";
 import { MarketSearch } from "@/components/market/market-search";
 import { expiresIn, MarketTabs, Price } from "@/components/market/market-ui";
+import { LinkHint } from "@/components/shared/link-hint";
 import { db } from "@/lib/db";
-import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { getCatalogue, getOwned, toMini } from "@/lib/game/cards";
 import { getOffers, settleExpiredListings } from "@/lib/game/market";
 import { getPlayer } from "@/lib/game/player";
 import { getWishlist } from "@/lib/game/wishlist";
@@ -89,6 +91,7 @@ async function BuyTab({ userId, q, sort }: { userId: string; q: string; sort: So
         {(Object.keys(SORTS) as Sort[]).map((s) => (
           <Link key={s} href={href(s)} scroll={false} className={chip(sort === s)}>
             {SORTS[s]}
+            <LinkHint />
           </Link>
         ))}
       </div>
@@ -114,21 +117,7 @@ async function BuyTab({ userId, q, sort }: { userId: string; q: string; sort: So
           )}
         </div>
       ) : (
-        <ul className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-[repeat(auto-fill,minmax(190px,1fr))] lg:gap-4">
-          {rows.map((r) => (
-            <li key={r.personalityId}>
-              <Link href={`/marche/${r.card.slug}`} className="flex flex-col items-center gap-2.5 rounded-[20px] bg-white px-3 pt-3.5 pb-3">
-                <CardMini card={r.card} width={116} />
-                <span className="flex w-full items-center justify-between gap-1">
-                  <Price value={r.price} />
-                  <span className="text-corps-s text-encre-600">
-                    {r.count} offre{r.count > 1 ? "s" : ""}
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <OfferGrid key={`${q} ${sort}`} offers={rows.map((r) => ({ card: toMini(r.card), price: r.price, count: r.count }))} />
       )}
     </>
   );

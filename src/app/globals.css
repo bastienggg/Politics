@@ -169,6 +169,21 @@
   }
 }
 
+/* Lien touché, page suivante en route (composant LinkHint). */
+a:has([data-pending]) {
+  opacity: 0.55;
+  transform: scale(0.97);
+}
+/* Dans les barres de navigation, l'onglet touché s'allume tout de suite. */
+nav[aria-label="Navigation principale"] a:has([data-pending]) {
+  opacity: 1;
+  color: var(--color-tampon-700);
+}
+nav[aria-label="Navigation principale"] a:has([data-pending]) > span:first-child {
+  background: var(--color-tampon-100);
+  color: var(--color-tampon-700);
+}
+
 /* Doigt qui montre le geste pour déchirer le booster. */
 @keyframes glisser {
   0% { transform: translateX(0); opacity: 0; }

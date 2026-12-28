@@ -5,21 +5,27 @@ import { useRouter } from "next/navigation";
 import { Search } from "lucide-react";
 import { CardMini } from "@/components/game/card-mini";
 import { button, cardGrid } from "@/components/game/chrome";
-import type { CardData } from "@/lib/game/cards";
+import type { MiniCard } from "@/lib/game/cards";
 import { saveShowcaseAction } from "@/lib/social/actions";
+import { useProgressive } from "@/components/shared/progressive";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
+/** Sans accents ni majuscules : « melenchon » trouve Mélenchon. */
+const fold = (s: string) => s.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+
 /** Choix des cartes de la vitrine : toucher pour ajouter, retoucher pour retirer. */
-export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; initial: string[]; max: number }) {
+export function ShowcaseEditor({ cards, initial, max }: { cards: MiniCard[]; initial: string[]; max: number }) {
   const router = useRouter();
   const [picked, setPicked] = useState(initial);
   const [query, setQuery] = useState("");
   const [message, setMessage] = useState<{ ok: boolean; text: string }>();
   const [pending, start] = useTransition();
   const byId = new Map(cards.map((c) => [c.id, c]));
-  const q = query.trim().toLowerCase();
-  const list = q ? cards.filter((c) => c.name.toLowerCase().includes(q)) : cards;
+  const q = fold(query.trim());
+  const list = q ? cards.filter((c) => fold(c.name).includes(q)) : cards;
+  const { shown, mark } = useProgressive(list.length);
 
   function toggle(id: string) {
     setMessage(undefined);
@@ -37,7 +43,7 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
 
   function save() {
     start(async () => {
-      const r = await saveShowcaseAction(picked);
+      const r = await safely(() => saveShowcaseAction(picked), { ok: false, message: OFFLINE });
       setMessage({ ok: !!r.ok, text: r.message ?? "" });
       play(r.ok ? "success" : "error");
       if (r.ok) router.push("/profil");
@@ -50,7 +56,7 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
         <p className="text-libelle-s text-encre-600">
           Ta vitrine · {picked.length}/{max}
         </p>
-        <ol className="grid grid-cols-6 gap-1.5">
+        <ol className="grid grid-cols-6 justify-items-center gap-1.5 max-[359px]:[zoom:0.8]">
           {Array.from({ length: max }, (_, i) => {
             const card = byId.get(picked[i] ?? "");
             return (
@@ -84,7 +90,7 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
         <p className="text-center text-corps-m text-encre-600">Ouvre des boosters pour remplir ta vitrine.</p>
       ) : (
         <ul className={cardGrid}>
-          {list.map((card) => {
+          {list.slice(0, shown).map((card) => {
             const rank = picked.indexOf(card.id);
             return (
               <li key={card.id}>
@@ -101,9 +107,11 @@ export function ShowcaseEditor({ cards, initial, max }: { cards: CardData[]; ini
           })}
         </ul>
       )}
+      {mark}
+      {q && list.length === 0 && <p className="text-center text-corps-m text-encre-600">Aucune de tes cartes ne correspond.</p>}
 
       <div
-        className="sticky bottom-[100px] -mx-6 lg:bottom-0 flex flex-col items-center gap-1 bg-papier/95 px-6 pt-3 pb-3 backdrop-blur"
+        className="sticky bottom-[70px] -mx-6 lg:bottom-0 flex flex-col items-center gap-1 bg-papier/95 px-6 pt-3 pb-5 lg:pb-3 backdrop-blur"
       >
         {message && (
           <p role="status" className={cn("text-corps-s", message.ok ? "text-succes" : "text-erreur")}>

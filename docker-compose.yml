@@ -21,6 +21,10 @@ services:
     tmpfs:
       - /tmp
       - /app/.next/cache
+      - /app/.next/server/route-cache
+    # Portraits déjà redimensionnés : gardés d'une version à l'autre.
+    volumes:
+      - image_cache:/app/.next/cache/images
     security_opt:
       - no-new-privileges:true
     cap_drop: [ALL]
@@ -61,6 +65,7 @@ services:
 
 volumes:
   db_data:
+  image_cache:
 
 networks:
   web:

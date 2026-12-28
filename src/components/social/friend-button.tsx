@@ -5,6 +5,7 @@ import { Check, Clock, UserMinus, UserPlus, X } from "lucide-react";
 import { button } from "@/components/game/chrome";
 import { acceptFriendAction, removeFriendAction, requestFriendAction, type SocialState } from "@/lib/social/actions";
 import type { Relation } from "@/lib/social/friends";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -18,7 +19,7 @@ export function FriendButton({ targetId, relation: initial }: { targetId: string
   function run(fn: () => Promise<SocialState>, next: (r: SocialState) => Relation) {
     setError(undefined);
     start(async () => {
-      const r = await fn();
+      const r = await safely(fn, { ok: false, message: OFFLINE } as SocialState);
       if (!r.ok) {
         setError(r.message);
         play("error");
@@ -118,7 +119,7 @@ export function RequestActions({ friendshipId, kind }: { friendshipId: string; k
           aria-label="Accepter"
           onClick={() =>
             start(async () => {
-              const r = await acceptFriendAction(friendshipId);
+              const r = await safely(() => acceptFriendAction(friendshipId), { ok: false, message: "Réessaie" });
               setDone(r.ok ? "Amis !" : (r.message ?? "Erreur"));
               play(r.ok ? "success" : "error");
             })
@@ -134,7 +135,8 @@ export function RequestActions({ friendshipId, kind }: { friendshipId: string; k
         aria-label={kind === "received" ? "Refuser" : "Annuler la demande"}
         onClick={() =>
           start(async () => {
-            await removeFriendAction(friendshipId);
+            const r = await safely(() => removeFriendAction(friendshipId), { ok: false });
+            if (!r.ok) return setDone("Réessaie");
             setDone(kind === "received" ? "Refusée" : "Annulée");
             play("tap");
           })

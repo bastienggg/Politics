@@ -90,7 +90,7 @@ export default async function ProfilPage() {
             <h2 className="text-titre-s text-encre-900">Ma vitrine</h2>
             <Link
               href="/profil/vitrine"
-              className="text-libelle-m text-tampon-500"
+              className="-my-3 -mr-3 p-3 text-libelle-m text-tampon-500"
             >
               {showcase.length ? "Modifier" : "Composer"}
             </Link>
