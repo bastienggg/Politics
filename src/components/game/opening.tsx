@@ -6,8 +6,10 @@ import { Pointer, X } from "lucide-react";
 import type { BoosterKind } from "@/generated/prisma/enums";
 import { openBoosterAction } from "@/lib/game/actions";
 import { BOOSTERS } from "@/lib/game/config";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
+import { LinkHint } from "@/components/shared/link-hint";
 import { BoosterEnvelope } from "./booster";
 
 const W = 260;
@@ -64,7 +66,7 @@ export function OpeningScreen({ stock, kind }: { stock: number; kind: BoosterKin
     setError(null);
     play("tear");
     startTransition(async () => {
-      const res = await openBoosterAction(kind);
+      const res = await safely(() => openBoosterAction(kind), { error: OFFLINE });
       if (res?.error) {
         setError(res.error);
         play("error");
@@ -104,6 +106,7 @@ export function OpeningScreen({ stock, kind }: { stock: number; kind: BoosterKin
         </span>
         <Link href="/boosters" aria-label="Fermer" className="flex size-11 items-center justify-center rounded-full bg-scene-2">
           <X className="size-[22px]" />
+          <LinkHint />
         </Link>
       </header>
       <div className="flex flex-1 flex-col items-center justify-center gap-8 px-6">

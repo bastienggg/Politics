@@ -4,6 +4,7 @@ import { useActionState, useState } from "react";
 import { Minus, Plus } from "lucide-react";
 import { button, formatTokens, TokenIcon } from "@/components/game/chrome";
 import { createListingAction, type GameActionState } from "@/lib/game/actions";
+import { OFFLINE, safely } from "@/lib/safely";
 import { cn } from "@/lib/utils";
 import { Price } from "./market-ui";
 
@@ -27,7 +28,10 @@ export function PriceForm({
   min: number;
   max: number;
 }) {
-  const [state, action, pending] = useActionState<GameActionState, FormData>(createListingAction, {});
+  const [state, action, pending] = useActionState<GameActionState, FormData>(
+    (prev, form) => safely(() => createListingAction(prev, form), { message: OFFLINE }),
+    {},
+  );
   const [price, setPrice] = useState(initial);
   const [days, setDays] = useState(durations[1] ?? durations[0]);
   const clamp = (n: number) => Math.min(max, Math.max(min, Math.round(n) || min));

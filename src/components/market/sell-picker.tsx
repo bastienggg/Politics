@@ -4,14 +4,20 @@ import { useState } from "react";
 import Link from "next/link";
 import { CardMini } from "@/components/game/card-mini";
 import { button, cardGrid } from "@/components/game/chrome";
-import type { CardData } from "@/lib/game/cards";
+import type { MiniCard } from "@/lib/game/cards";
+import { LinkHint } from "@/components/shared/link-hint";
+import { useProgressive } from "@/components/shared/progressive";
 import { cn } from "@/lib/utils";
 
-type Item = { card: CardData; quantity: number };
+type Item = { card: MiniCard; quantity: number };
 
 /** Choix de la carte à vendre : doublons d'abord, puis cartes uniques. */
 export function SellPicker({ doubles, singles }: { doubles: Item[]; singles: Item[] }) {
-  const [chosen, setChosen] = useState<string | null>(doubles[0]?.card.slug ?? null);
+  const [picked, setChosen] = useState<string | null>(null);
+  // Une carte vendue entre-temps ne peut plus être choisie.
+  const has = [...doubles, ...singles].some((i) => i.card.slug === picked);
+  const chosen = has ? picked : (doubles[0]?.card.slug ?? null);
+  const { shown, mark } = useProgressive(doubles.length + singles.length);
 
   const grid = (items: Item[]) => (
     <ul className={cn("-mx-2 md:mx-0", cardGrid)}>
@@ -51,21 +57,23 @@ export function SellPicker({ doubles, singles }: { doubles: Item[]; singles: Ite
         {doubles.length > 0 && (
           <section className="flex flex-col gap-3">
             <h2 className="text-titre-s text-encre-900">Tes doublons</h2>
-            {grid(doubles)}
+            {grid(doubles.slice(0, shown))}
           </section>
         )}
-        {singles.length > 0 && (
+        {singles.length > 0 && shown > doubles.length && (
           <section className="flex flex-col gap-3">
             <h2 className="text-titre-s text-encre-900">Tes cartes uniques</h2>
             <p className="-mt-1 text-corps-s text-encre-600">Vendue, elle quitte ton hémicycle.</p>
-            {grid(singles)}
+            {grid(singles.slice(0, shown - doubles.length))}
           </section>
         )}
+        {mark}
       </div>
-      <div className="sticky bottom-[100px] mt-auto lg:bottom-0 bg-gradient-to-t from-papier from-70% to-transparent px-6 pt-6 pb-3">
+      <div className="sticky bottom-[70px] mt-auto lg:bottom-0 bg-gradient-to-t from-papier from-80% to-transparent px-6 pt-6 pb-5 lg:pb-3">
         {chosen ? (
           <Link href={`/marche/vendre/${chosen}`} className={cn(button.base, button.primary, button.l)}>
             Fixer le prix
+            <LinkHint />
           </Link>
         ) : (
           <button type="button" disabled className={cn(button.base, button.primary, button.l)}>

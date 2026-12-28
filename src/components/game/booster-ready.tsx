@@ -7,6 +7,7 @@ import { Mail } from "lucide-react";
 import type { BoosterKind } from "@/generated/prisma/enums";
 import { BOOSTERS, GAME } from "@/lib/game/config";
 import { cn } from "@/lib/utils";
+import { LinkHint } from "@/components/shared/link-hint";
 import { BoosterEnvelope } from "./booster";
 import { button } from "./chrome";
 import { NextBoosterIn } from "./countdown";
@@ -36,7 +37,7 @@ export function BoosterReady({ stock, nextAt, initialKind }: { stock: number; ne
   const href = `/boosters/ouverture?type=${kind}`;
   return (
     <div className="flex flex-col gap-3.5 lg:flex-row lg:items-center lg:gap-12 lg:rounded-[28px] lg:bg-white lg:p-8">
-      <div className="relative -mx-6 flex h-[372px] items-start justify-center overflow-hidden pt-3 lg:mx-0 lg:h-[392px] lg:min-w-0 lg:flex-1">
+      <div className="relative -mx-6 flex h-[372px] items-start justify-center overflow-hidden pt-3 max-lg:[@media(max-height:740px)]:[zoom:0.74] lg:mx-0 lg:h-[392px] lg:min-w-0 lg:flex-1">
         <img
           src="/ui/hemicycle-fond.svg"
           alt=""
@@ -44,6 +45,7 @@ export function BoosterReady({ stock, nextAt, initialKind }: { stock: number; ne
         />
         <Link href={href} aria-label="Ouvrir un booster" className="relative transition active:scale-95">
           <BoosterEnvelope kind={kind} />
+          <LinkHint />
         </Link>
       </div>
       <div className="flex min-w-0 flex-col gap-3.5 lg:w-[400px] lg:shrink-0 lg:gap-5">
@@ -73,6 +75,7 @@ export function BoosterReady({ stock, nextAt, initialKind }: { stock: number; ne
         <Link href={href} className={cn(button.base, button.primary, button.l)}>
           <Mail className="size-[22px]" strokeWidth={2} />
           Dépouiller un booster
+          <LinkHint />
         </Link>
         <div className="flex items-center justify-between">
           <div className="flex flex-col gap-0.5">

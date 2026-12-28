@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BackHeader } from "@/components/game/chrome";
 import { DuplicateSeller } from "@/components/game/duplicate-seller";
-import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { getCatalogue, getOwned, toMini } from "@/lib/game/cards";
 import { RARITIES } from "@/lib/game/config";
 import { getPlayer } from "@/lib/game/player";
 
@@ -16,7 +16,7 @@ export default async function DoublonsPage() {
   const [catalogue, owned] = await Promise.all([getCatalogue(), getOwned(user.id)]);
   const rows = catalogue.flatMap((card) => {
     const q = owned.get(card.id)?.quantity ?? 0;
-    return q > 1 ? [{ card, extra: q - 1, price: RARITIES[card.rarity].quickSellPrice }] : [];
+    return q > 1 ? [{ card: toMini(card), extra: q - 1, price: RARITIES[card.rarity].quickSellPrice }] : [];
   });
 
   return (

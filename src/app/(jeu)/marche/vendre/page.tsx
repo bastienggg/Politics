@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { BackHeader, narrow } from "@/components/game/chrome";
 import { SellPicker } from "@/components/market/sell-picker";
-import { getCatalogue, getOwned } from "@/lib/game/cards";
+import { getCatalogue, getOwned, toMini } from "@/lib/game/cards";
 import { getPlayer } from "@/lib/game/player";
 
 // Données propres au joueur : rendu à chaque requête.
@@ -15,7 +15,7 @@ export default async function VendrePage() {
   const [catalogue, owned] = await Promise.all([getCatalogue(), getOwned(user.id)]);
   const mine = catalogue.flatMap((card) => {
     const q = owned.get(card.id)?.quantity ?? 0;
-    return q > 0 ? [{ card, quantity: q }] : [];
+    return q > 0 ? [{ card: toMini(card), quantity: q }] : [];
   });
   return (
     <div className={narrow}>

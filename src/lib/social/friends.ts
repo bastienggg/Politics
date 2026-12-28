@@ -59,20 +59,28 @@ export async function requestFriend(userId: string, targetId: string) {
   const pending = await db.friendship.count({ where: { requesterId: userId, status: "PENDING" } });
   if (pending >= 50) throw new FriendError("Trop de demandes en attente. Patiente un peu.");
 
-  const [created] = await db.$transaction([
-    db.friendship.create({ data: { requesterId: userId, addresseeId: targetId }, select: { id: true } }),
-    db.notification.create({
-      data: {
-        userId: targetId,
-        type: "FRIEND_REQUEST",
-        title: `${me.username} veut être ton ami`,
-        body: "Accepte sa demande pour voir sa vitrine et sa progression.",
-        href: "/amis",
-      },
-    }),
-  ]);
+  const title = `${me.username} veut être ton ami`;
+  const created = await db.friendship.create({
+    data: { requesterId: userId, addresseeId: targetId },
+    select: { id: true },
+  });
+  // Demander puis annuler en boucle ne doit pas inonder l'autre joueur : une alerte par jour.
+  const alreadyTold = await db.notification.findFirst({
+    where: { userId: targetId, type: "FRIEND_REQUEST", title, createdAt: { gt: new Date(Date.now() - 24 * 60 * 60 * 1000) } },
+    select: { id: true },
+  });
+  if (alreadyTold) return { status: "sent" as const, id: created.id };
+  await db.notification.create({
+    data: {
+      userId: targetId,
+      type: "FRIEND_REQUEST",
+      title,
+      body: "Accepte sa demande pour voir sa vitrine et sa progression.",
+      href: "/amis",
+    },
+  });
   await sendPush(targetId, "amis", {
-    title: `${me.username} veut être ton ami`,
+    title,
     body: "Touche pour répondre.",
     href: "/amis",
     tag: `ami-${userId}`,

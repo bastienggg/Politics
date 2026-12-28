@@ -3,6 +3,8 @@
 import { useState, useTransition } from "react";
 import { cancelListingAction } from "@/lib/game/actions";
 import { button } from "@/components/game/chrome";
+import { useResetOnLeave } from "@/components/shared/use-sheet";
+import { OFFLINE, safely } from "@/lib/safely";
 import { play } from "@/lib/sound";
 import { cn } from "@/lib/utils";
 
@@ -11,6 +13,7 @@ export function CancelListingButton({ id }: { id: string }) {
   const [confirm, setConfirm] = useState(false);
   const [pending, start] = useTransition();
   const [error, setError] = useState<string>();
+  useResetOnLeave(() => setConfirm(false));
 
   if (!confirm) {
     return (
@@ -26,7 +29,7 @@ export function CancelListingButton({ id }: { id: string }) {
         disabled={pending}
         onClick={() =>
           start(async () => {
-            const r = await cancelListingAction(id);
+            const r = await safely(() => cancelListingAction(id), { ok: false, message: OFFLINE });
             if (!r.ok) setError(r.message);
             else play("tap");
           })
@@ -35,7 +38,7 @@ export function CancelListingButton({ id }: { id: string }) {
       >
         {pending ? "…" : "Confirmer"}
       </button>
-      <button type="button" onClick={() => setConfirm(false)} className="text-libelle-s text-encre-600">
+      <button type="button" onClick={() => setConfirm(false)} className="px-3 py-2 text-libelle-s text-encre-600">
         Annuler
       </button>
       {error && <span className="text-corps-s text-erreur">{error}</span>}
