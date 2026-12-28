@@ -11,7 +11,7 @@
   /* Encre (texte) */
   --color-encre-900: #1e1238;
   --color-encre-600: #5a4e77;
-  --color-encre-400: #7d7396;
+  --color-encre-400: #6e6487;
 
   /* Tampon (violet de marque) */
   --color-tampon-100: #e0d6fa;
@@ -21,7 +21,7 @@
   /* Kraft (enveloppes des boosters) */
   --color-kraft-300: #efcf9f;
   --color-kraft-500: #d9a866;
-  --color-kraft-700: #8f6130;
+  --color-kraft-700: #8a5d2d;
 
   /* Fonds et bordures */
   --color-papier: #ece9f4;
@@ -34,7 +34,7 @@
   /* États */
   --color-erreur: #b3261e;
   --color-erreur-fond: #fadcd9;
-  --color-succes: #1c7c4c;
+  --color-succes: #187044;
   --color-succes-fond: #d3efdf;
 
   /* Bords politiques */

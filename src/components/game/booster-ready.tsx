@@ -43,8 +43,9 @@ export function BoosterReady({ stock, nextAt, initialKind }: { stock: number; ne
           alt=""
           className="pointer-events-none absolute top-[-10px] left-1/2 h-[287.5px] w-[560px] max-w-none -translate-x-1/2"
         />
-        <Link href={href} aria-label="Ouvrir un booster" className="relative transition active:scale-95">
+        <Link href={href} className="relative transition active:scale-95">
           <BoosterEnvelope kind={kind} />
+          <span className="sr-only"> Ouvrir un booster</span>
           <LinkHint />
         </Link>
       </div>

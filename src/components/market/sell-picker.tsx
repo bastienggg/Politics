@@ -29,7 +29,6 @@ export function SellPicker({ doubles, singles }: { doubles: Item[]; singles: Ite
               type="button"
               onClick={() => setChosen(card.slug)}
               aria-pressed={on}
-              aria-label={`${card.name}${quantity > 1 ? `, ${quantity} exemplaires` : ""}`}
               className={cn("rounded-[14px] p-[3px] ring-[3px] transition", on ? "ring-tampon-500" : "ring-transparent")}
             >
               <CardMini card={card} quantity={quantity} width={102} />

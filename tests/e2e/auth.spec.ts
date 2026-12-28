@@ -47,7 +47,7 @@ test("inscription complète : formulaire, code e-mail, pseudo, premier booster",
   await expect(page).toHaveURL(/\/boosters/);
 
   // Les boosters de bienvenue : on en ouvre un.
-  await page.getByRole("link", { name: "Ouvrir un booster" }).click();
+  await page.getByRole("link", { name: /ouvrir un booster/i }).click();
   await expect(page).toHaveURL(/\/boosters\/ouverture/);
   await page.getByRole("button", { name: "Ouvrir sans glisser" }).click();
   await expect(page).toHaveURL(/\/boosters\/[a-z0-9]+$/, { timeout: 20_000 });
