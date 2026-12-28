@@ -30,3 +30,20 @@ test("sur ordinateur : navigation latérale, grille large et fenêtre de filtres
   await page.keyboard.press("Escape");
   await expect(dialog).toBeHidden();
 });
+
+test("à la souris, le geste lent n'est pas pris pour un glisser-déposer d'image", async ({ page }) => {
+  const player = await createPlayer(page, "Souris");
+  await signIn(page, player.email);
+  await page.goto("/boosters/ouverture");
+  const box = (await page.getByTestId("booster").boundingBox())!;
+  const x = box.x + box.width / 2 - 110;
+  const y = box.y + 230; // Sur l’image de l’enveloppe, sous la ligne à déchirer.
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  for (let d = 0; d <= 240; d += 8) {
+    await page.mouse.move(x + d, y);
+    await page.waitForTimeout(12);
+  }
+  await page.mouse.up();
+  await expect(page).toHaveURL(/\/boosters\/[a-z0-9]{20,}$/, { timeout: 15_000 });
+});

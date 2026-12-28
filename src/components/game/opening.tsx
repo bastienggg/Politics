@@ -133,6 +133,8 @@ export function OpeningScreen({ stock, kind }: { stock: number; kind: BoosterKin
             // Presque au bout : le dernier morceau cède tout seul.
             if (pulled && progress.current > 0.7) autoTear();
           }}
+          // À la souris, le navigateur croirait qu'on déplace l'image de l'enveloppe et couperait le geste.
+          onDragStart={(e) => e.preventDefault()}
           onPointerCancel={() => {
             drag.current = null;
           }}
